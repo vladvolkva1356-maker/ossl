@@ -1,0 +1,468 @@
+{"items": [
+{"id": "pl-d01", "level": 1, "emoji": "👋", "title": "Знакомство с девушкой", "reg": "i", "intro": "На вечеринке к тебе подходит девушка твоего возраста. Общаемся на «ты».", "steps": [
+ {"who": "them", "t": "Cześć! Jestem Kasia. A ty?", "ru": "Привет! Я Кася. А ты?"},
+ {"who": "me", "choices": [
+  {"t": "Cześć! Jestem Ola.", "ru": "Привет! Я Оля.", "ok": true},
+  {"t": "Dzień dobry pani, nazywam się Ola.", "ru": "Здравствуйте, пани, меня зовут Оля.", "why": "Слишком официально для ровесницы на вечеринке."},
+  {"t": "Do widzenia!", "ru": "До свидания!", "why": "Это прощание, а вы только знакомитесь."}]},
+ {"who": "them", "t": "Miło mi! Skąd jesteś?", "ru": "Приятно! Откуда ты?"},
+ {"who": "me", "choices": [
+  {"t": "Jestem z Rosji.", "ru": "Я из России.", "ok": true},
+  {"t": "Mam dwadzieścia lat.", "ru": "Мне двадцать лет.", "why": "Спросили, откуда ты, а не сколько тебе лет."},
+  {"t": "Jestem z domu.", "ru": "Я из дома.", "why": "Звучит странно: спросили про страну."}]},
+ {"who": "them", "t": "Super! Mówisz po polsku?", "ru": "Супер! Ты говоришь по-польски?"},
+ {"who": "me", "choices": [
+  {"t": "Trochę. Uczę się.", "ru": "Немного. Я учусь.", "ok": true},
+  {"t": "Nie, dziękuję.", "ru": "Нет, спасибо.", "why": "Так отказываются от предложения, а не отвечают на вопрос."},
+  {"t": "Tak, jestem głodna.", "ru": "Да, я голодна.", "why": "Ответ не про язык."}]}]},
+{"id": "pl-d02", "level": 1, "emoji": "☕", "title": "В кафе", "reg": "f", "intro": "Ты в кафе. Официант — незнакомый человек, говорим вежливо.", "steps": [
+ {"who": "them", "t": "Dzień dobry! Co podać?", "ru": "Здравствуйте! Что вам подать?"},
+ {"who": "me", "choices": [
+  {"t": "Poproszę kawę z mlekiem.", "ru": "Кофе с молоком, пожалуйста.", "ok": true},
+  {"t": "Siema, dawaj kawę.", "ru": "Здоро́во, давай кофе.", "why": "Слишком фамильярно для официанта."},
+  {"t": "Dobranoc!", "ru": "Спокойной ночи!", "why": "Это говорят перед сном."}]},
+ {"who": "them", "t": "Coś jeszcze?", "ru": "Что-нибудь ещё?"},
+ {"who": "me", "choices": [
+  {"t": "Tak, jeszcze kawałek ciasta.", "ru": "Да, ещё кусочек пирога.", "ok": true},
+  {"t": "Nie mam czasu.", "ru": "У меня нет времени.", "why": "Невпопад: спросили, нужно ли что-то ещё."},
+  {"t": "Jestem w kawiarni.", "ru": "Я в кафе.", "why": "Это и так понятно."}]},
+ {"who": "them", "t": "Proszę bardzo. Smacznego!", "ru": "Пожалуйста. Приятного аппетита!"},
+ {"who": "me", "choices": [
+  {"t": "Dziękuję!", "ru": "Спасибо!", "ok": true},
+  {"t": "Smacznego!", "ru": "Приятного аппетита!", "why": "Официант не ест — ему говорим «спасибо»."},
+  {"t": "Przepraszam!", "ru": "Извините!", "why": "Извиняться не за что."}]}]},
+{"id": "pl-d03", "level": 1, "emoji": "🥖", "title": "В пекарне", "reg": "f", "intro": "Ты покупаешь хлеб. Продавщица — незнакомая женщина.", "steps": [
+ {"who": "them", "t": "Dzień dobry, słucham pani.", "ru": "Здравствуйте, слушаю вас."},
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry, poproszę chleb i dwie bułki.", "ru": "Здравствуйте, мне хлеб и две булочки.", "ok": true},
+  {"t": "Cześć, chleb!", "ru": "Привет, хлеб!", "why": "«Cześć» — только для своих, и без «пожалуйста» звучит грубо."},
+  {"t": "Dzień dobry, jestem chleb.", "ru": "Здравствуйте, я хлеб.", "why": "«Jestem» — «я есть». Получилось «я — хлеб» 😄"}]},
+ {"who": "them", "t": "Osiem złotych.", "ru": "Восемь злотых."},
+ {"who": "me", "choices": [
+  {"t": "Czy mogę zapłacić kartą?", "ru": "Можно оплатить картой?", "ok": true},
+  {"t": "Mam osiem lat.", "ru": "Мне восемь лет.", "why": "Восемь — это цена, а не возраст."},
+  {"t": "Nie lubię chleba.", "ru": "Я не люблю хлеб.", "why": "Ты же его покупаешь!"}]},
+ {"who": "them", "t": "Oczywiście. Dziękuję, do widzenia!", "ru": "Конечно. Спасибо, до свидания!"},
+ {"who": "me", "choices": [
+  {"t": "Dziękuję, do widzenia!", "ru": "Спасибо, до свидания!", "ok": true},
+  {"t": "Na razie, misiu!", "ru": "Пока, мишка!", "why": "Ласковое обращение — только для любимого человека."},
+  {"t": "Dzień dobry!", "ru": "Здравствуйте!", "why": "Это приветствие, а вы прощаетесь."}]}]},
+{"id": "pl-d04", "level": 1, "emoji": "🏠", "title": "Соседка на лестнице", "reg": "f", "intro": "Ты встречаешь пожилую соседку. С ней на «вы»: pani.", "steps": [
+ {"who": "them", "t": "Dzień dobry! Pani tu mieszka?", "ru": "Здравствуйте! Вы здесь живёте?"},
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry! Tak, mieszkam na trzecim piętrze.", "ru": "Здравствуйте! Да, я живу на третьем этаже.", "ok": true},
+  {"t": "Cześć! No, mieszkam tu.", "ru": "Привет! Ну, живу тут.", "why": "Пожилой соседке «cześć» не говорят."},
+  {"t": "Nie, jestem kotem.", "ru": "Нет, я кот.", "why": "Невпопад 🙂"}]},
+ {"who": "them", "t": "Bardzo mi miło. Jak się pani nazywa?", "ru": "Очень приятно. Как вас зовут?"},
+ {"who": "me", "choices": [
+  {"t": "Nazywam się Ola. A pani?", "ru": "Меня зовут Оля. А вас?", "ok": true},
+  {"t": "Jak się masz?", "ru": "Как дела?", "why": "Это вопрос, а надо ответить, как тебя зовут. И он на «ты»."},
+  {"t": "Ile to kosztuje?", "ru": "Сколько это стоит?", "why": "Вопрос из магазина."}]},
+ {"who": "them", "t": "Anna Nowak. Miłego dnia!", "ru": "Анна Новак. Хорошего дня!"},
+ {"who": "me", "choices": [
+  {"t": "Dziękuję, nawzajem!", "ru": "Спасибо, и вам!", "ok": true},
+  {"t": "Dzięki, siema!", "ru": "Спасибки, давай!", "why": "Сленг — не для пожилой соседки."},
+  {"t": "Smacznego!", "ru": "Приятного аппетита!", "why": "Она не ест."}]}]},
+{"id": "pl-d05", "level": 1, "emoji": "🗺️", "title": "Спросить дорогу", "reg": "f", "intro": "Ты ищешь вокзал и обращаешься к прохожему мужчине.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Przepraszam, gdzie jest dworzec?", "ru": "Извините, где вокзал?", "ok": true},
+  {"t": "Hej, gdzie dworzec?", "ru": "Эй, где вокзал?", "why": "К незнакомому так грубовато. Начни с «przepraszam»."},
+  {"t": "Przepraszam, gdzie jest pałac?", "ru": "Извините, где дворец?", "why": "Вокзал — «dworzec», а «pałac» — это дворец."}]},
+ {"who": "them", "t": "Proszę iść prosto, a potem w lewo.", "ru": "Идите прямо, а потом налево."},
+ {"who": "me", "choices": [
+  {"t": "Czy to daleko?", "ru": "Это далеко?", "ok": true},
+  {"t": "Czy to drogie?", "ru": "Это дорого?", "why": "Спросила про цену, а не про расстояние."},
+  {"t": "Gdzie jest lewo?", "ru": "Где лево?", "why": "Смешно, но странно 🙂"}]},
+ {"who": "them", "t": "Nie, pięć minut pieszo.", "ru": "Нет, пять минут пешком."},
+ {"who": "me", "choices": [
+  {"t": "Dziękuję bardzo!", "ru": "Большое спасибо!", "ok": true},
+  {"t": "Nie ma za co!", "ru": "Не за что!", "why": "Это отвечают на «спасибо», а благодарить должна ты."},
+  {"t": "Proszę bardzo!", "ru": "Пожалуйста!", "why": "Это ответ на «спасибо», а не благодарность."}]}]},
+{"id": "pl-d06", "level": 1, "emoji": "💬", "title": "Подруга пишет", "reg": "i", "intro": "Твоя подруга Магда звонит тебе. На «ты», по-дружески.", "steps": [
+ {"who": "them", "t": "Hej! Co słychać?", "ru": "Привет! Что нового?"},
+ {"who": "me", "choices": [
+  {"t": "Hej! Wszystko dobrze. A u ciebie?", "ru": "Привет! Всё хорошо. А у тебя?", "ok": true},
+  {"t": "Dzień dobry pani, dziękuję, dobrze.", "ru": "Здравствуйте, спасибо, хорошо.", "why": "С подругой на «вы» — странно и холодно."},
+  {"t": "Słychać muzykę.", "ru": "Слышно музыку.", "why": "«Co słychać?» значит «что нового?», а не «что слышно» буквально."}]},
+ {"who": "them", "t": "Też dobrze! Idziemy jutro do kina?", "ru": "Тоже хорошо! Пойдём завтра в кино?"},
+ {"who": "me", "choices": [
+  {"t": "Jasne! O której?", "ru": "Конечно! Во сколько?", "ok": true},
+  {"t": "Wczoraj byłam w domu.", "ru": "Вчера я была дома.", "why": "Спросили про завтра."},
+  {"t": "Oczywiście, proszę pana.", "ru": "Конечно, сударь.", "why": "Подруга — не «pan»."}]},
+ {"who": "them", "t": "O siódmej. Pa pa!", "ru": "В семь. Пока-пока!"},
+ {"who": "me", "choices": [
+  {"t": "Super, pa!", "ru": "Супер, пока!", "ok": true},
+  {"t": "Do widzenia pani!", "ru": "До свидания!", "why": "Слишком официально для подруги."},
+  {"t": "Dobranoc, jest rano.", "ru": "Спокойной ночи, сейчас утро.", "why": "Невпопад."}]}]},
+{"id": "pl-d07", "level": 1, "emoji": "🚌", "title": "Билет на автобус", "reg": "f", "intro": "Ты покупаешь билет в киоске.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry, poproszę jeden bilet.", "ru": "Здравствуйте, один билет, пожалуйста.", "ok": true},
+  {"t": "Daj bilet.", "ru": "Дай билет.", "why": "Приказ на «ты» — невежливо."},
+  {"t": "Dzień dobry, poproszę jeden list.", "ru": "Здравствуйте, одно письмо, пожалуйста.", "why": "«List» — это письмо, а билет — «bilet»."}]},
+ {"who": "them", "t": "Normalny czy ulgowy?", "ru": "Обычный или льготный?"},
+ {"who": "me", "choices": [
+  {"t": "Normalny, proszę.", "ru": "Обычный, пожалуйста.", "ok": true},
+  {"t": "Tak.", "ru": "Да.", "why": "Спросили «или — или», «да» не подходит."},
+  {"t": "Jestem studentką.", "ru": "Я студентка.", "why": "Тогда нужен льготный: «ulgowy, jestem studentką» — но ответ неполный."}]},
+ {"who": "them", "t": "Cztery złote.", "ru": "Четыре злотых."},
+ {"who": "me", "choices": [
+  {"t": "Proszę. Dziękuję!", "ru": "Вот, пожалуйста. Спасибо!", "ok": true},
+  {"t": "To za drogo, nie!", "ru": "Это слишком дорого, нет!", "why": "Торговаться в киоске не принято."},
+  {"t": "Cztery lata.", "ru": "Четыре года.", "why": "Невпопад."}]}]},
+{"id": "pl-d08", "level": 1, "emoji": "🍽️", "title": "Обед у его родителей", "reg": "f", "intro": "Ты в гостях у родителей парня. С ними на «вы»: pan и pani.", "steps": [
+ {"who": "them", "t": "Proszę, siadaj! Smacznego!", "ru": "Садись, пожалуйста! Приятного аппетита!"},
+ {"who": "me", "choices": [
+  {"t": "Dziękuję, wzajemnie!", "ru": "Спасибо, и вам!", "ok": true},
+  {"t": "Dzięki, siema!", "ru": "Спасибки, здоро́во!", "why": "Сленг — не для родителей парня."},
+  {"t": "Dobranoc!", "ru": "Спокойной ночи!", "why": "Невпопад."}]},
+ {"who": "them", "t": "Smakuje ci zupa?", "ru": "Тебе нравится суп?"},
+ {"who": "me", "choices": [
+  {"t": "Tak, jest pyszna! Czy mogę prosić o przepis?", "ru": "Да, очень вкусный! Можно попросить рецепт?", "ok": true},
+  {"t": "Tak, jest pyszna! Czy mogę prosić o receptę?", "ru": "Да, вкусный! Можно рецепт от врача?", "why": "«Recepta» — это рецепт от врача. Рецепт блюда — «przepis»."},
+  {"t": "Nie wiem.", "ru": "Не знаю.", "why": "Хозяйке обидно 🙂"}]},
+ {"who": "them", "t": "Oczywiście! Chcesz jeszcze?", "ru": "Конечно! Хочешь ещё?"},
+ {"who": "me", "choices": [
+  {"t": "Nie, dziękuję, jestem już najedzona.", "ru": "Нет, спасибо, я уже наелась.", "ok": true},
+  {"t": "Nie chcę.", "ru": "Не хочу.", "why": "Звучит резко. Добавь «dziękuję»."},
+  {"t": "Tak, jestem głodny.", "ru": "Да, я голодный.", "why": "Ты девушка: «głodna»."}]}]},
+{"id": "pl-d09", "level": 1, "emoji": "🎁", "title": "День рождения подруги", "reg": "i", "intro": "У подруги день рождения. Поздравляем по-дружески.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Wszystkiego najlepszego z okazji urodzin!", "ru": "Поздравляю с днём рождения!", "ok": true},
+  {"t": "Smacznego z okazji urodzin!", "ru": "Приятного аппетита с днём рождения!", "why": "«Smacznego» — только про еду."},
+  {"t": "Przepraszam za urodziny!", "ru": "Извини за день рождения!", "why": "Извиняться не за что 🙂"}]},
+ {"who": "them", "t": "Dziękuję! Jak miło!", "ru": "Спасибо! Как приятно!"},
+ {"who": "me", "choices": [
+  {"t": "To prezent dla ciebie.", "ru": "Это подарок для тебя.", "ok": true},
+  {"t": "To prezent dla pani.", "ru": "Это подарок для вас.", "why": "Подруге — «dla ciebie»."},
+  {"t": "To jest mój prezent, nie dla ciebie.", "ru": "Это мой подарок, не для тебя.", "why": "Невежливо 😄"}]},
+ {"who": "them", "t": "Ojej, jaki piękny! Dzięki!", "ru": "Ой, какой красивый! Спасибо!"},
+ {"who": "me", "choices": [
+  {"t": "Nie ma za co! Sto lat!", "ru": "Не за что! Долгих лет!", "ok": true},
+  {"t": "Do widzenia!", "ru": "До свидания!", "why": "Праздник только начался."},
+  {"t": "Proszę pani bardzo.", "ru": "Пожалуйста, пани.", "why": "Слишком официально."}]}]},
+{"id": "pl-d10", "level": 1, "emoji": "🙋", "title": "Не поняла", "reg": "f", "intro": "Мужчина в магазине что-то быстро говорит, а ты не поняла.", "steps": [
+ {"who": "them", "t": "Czy ma pani kartę lojalnościową?", "ru": "У вас есть карта лояльности?"},
+ {"who": "me", "choices": [
+  {"t": "Przepraszam, nie rozumiem. Może pan powtórzyć?", "ru": "Извините, не понимаю. Можете повторить?", "ok": true},
+  {"t": "Co?", "ru": "Чего?", "why": "Грубовато. Лучше «przepraszam, nie rozumiem»."},
+  {"t": "Tak, mam kota.", "ru": "Да, у меня есть кот.", "why": "Ответ наугад 🙂"}]},
+ {"who": "them", "t": "Czy ma pani kartę sklepu?", "ru": "У вас есть карта магазина?"},
+ {"who": "me", "choices": [
+  {"t": "Nie, nie mam.", "ru": "Нет, у меня нет.", "ok": true},
+  {"t": "Nie, nie mam kartę.", "ru": "Нет, у меня нет карту.", "why": "После «nie mam» нужен родительный падеж: «karty»."},
+  {"t": "Mam czas.", "ru": "У меня есть время.", "why": "Невпопад."}]},
+ {"who": "them", "t": "Dobrze. Mogę mówić wolniej, jeśli trzeba.", "ru": "Хорошо. Могу говорить медленнее, если нужно."},
+ {"who": "me", "choices": [
+  {"t": "Dziękuję, mówię trochę po polsku.", "ru": "Спасибо, я немного говорю по-польски.", "ok": true},
+  {"t": "Nie mówię po rosyjsku.", "ru": "Я не говорю по-русски.", "why": "Наоборот 🙂"},
+  {"t": "Szybko!", "ru": "Быстро!", "why": "Невежливо и невпопад."}]}]},
+{"id": "pl-d11", "level": 2, "emoji": "💊", "title": "В аптеке", "reg": "f", "intro": "У тебя насморк и болит горло. Фармацевт — женщина.", "steps": [
+ {"who": "them", "t": "Dzień dobry, w czym mogę pomóc?", "ru": "Здравствуйте, чем могу помочь?"},
+ {"who": "me", "choices": [
+  {"t": "Mam katar i boli mnie gardło.", "ru": "У меня насморк и болит горло.", "ok": true},
+  {"t": "Mam katar i boli mnie gardło, siema.", "ru": "У меня насморк и болит горло, здоро́во.", "why": "Сленг в аптеке — лишнее."},
+  {"t": "Mam gorączkę z lodami.", "ru": "У меня температура с мороженым.", "why": "Невпопад 🙂"}]},
+ {"who": "them", "t": "Ma pani gorączkę?", "ru": "У вас есть температура?"},
+ {"who": "me", "choices": [
+  {"t": "Nie, nie mam gorączki.", "ru": "Нет, температуры нет.", "ok": true},
+  {"t": "Nie, nie mam gorączka.", "ru": "Нет, нет температура.", "why": "После «nie mam» — родительный: «gorączki»."},
+  {"t": "Tak, jestem gorąca.", "ru": "Да, я горячая.", "why": "Звучит двусмысленно 😅 Температура — «gorączka»."}]},
+ {"who": "them", "t": "Polecam te tabletki. Trzy razy dziennie.", "ru": "Советую эти таблетки. Три раза в день."},
+ {"who": "me", "choices": [
+  {"t": "Czy potrzebuję recepty?", "ru": "Нужен ли рецепт?", "ok": true},
+  {"t": "Czy potrzebuję przepisu?", "ru": "Нужен ли рецепт блюда?", "why": "Рецепт от врача — «recepta»."},
+  {"t": "Trzy razy w roku?", "ru": "Три раза в год?", "why": "Сказали «dziennie» — в день."}]}]},
+{"id": "pl-d12", "level": 2, "emoji": "🩺", "title": "У врача", "reg": "f", "intro": "Ты у врача. Врач — мужчина: pan doktor.", "steps": [
+ {"who": "them", "t": "Co pani dolega?", "ru": "Что вас беспокоит?"},
+ {"who": "me", "choices": [
+  {"t": "Od wczoraj boli mnie brzuch.", "ru": "Со вчерашнего дня болит живот.", "ok": true},
+  {"t": "Wszystko dobrze, dziękuję.", "ru": "Всё хорошо, спасибо.", "why": "Зачем тогда пришла к врачу? 🙂"},
+  {"t": "Boli mnie brzuch, stary.", "ru": "Болит живот, старик.", "why": "Фамильярно с врачом."}]},
+ {"who": "them", "t": "Co pani jadła wczoraj?", "ru": "Что вы ели вчера?"},
+ {"who": "me", "choices": [
+  {"t": "Jadłam rybę w restauracji.", "ru": "Я ела рыбу в ресторане.", "ok": true},
+  {"t": "Jadłem rybę w restauracji.", "ru": "Я ел рыбу в ресторане.", "why": "Ты девушка: «jadłam»."},
+  {"t": "Zjem rybę jutro.", "ru": "Съем рыбу завтра.", "why": "Спросили про вчера."}]},
+ {"who": "them", "t": "Proszę pić dużo wody i odpoczywać.", "ru": "Пейте много воды и отдыхайте."},
+ {"who": "me", "choices": [
+  {"t": "Dobrze, dziękuję, panie doktorze.", "ru": "Хорошо, спасибо, доктор.", "ok": true},
+  {"t": "Dzięki, doktorek!", "ru": "Спасибки, докторишка!", "why": "Фамильярно."},
+  {"t": "Nie piję wody.", "ru": "Я не пью воду.", "why": "Врач же советует 🙂"}]}]},
+{"id": "pl-d13", "level": 2, "emoji": "🏨", "title": "В отеле", "reg": "f", "intro": "Ты заселяешься в отель.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Dobry wieczór, mam rezerwację na nazwisko Iwanowa.", "ru": "Добрый вечер, у меня бронь на фамилию Иванова.", "ok": true},
+  {"t": "Dobry wieczór, mam rezerwację na imię hotel.", "ru": "Добрый вечер, у меня бронь на имя отель.", "why": "Невпопад."},
+  {"t": "Cześć, jest pokój?", "ru": "Привет, комната есть?", "why": "Для ресепшена слишком просто и без брони."}]},
+ {"who": "them", "t": "Tak, pokój dwieście trzy. Śniadanie jest od siódmej.", "ru": "Да, номер 203. Завтрак с семи."},
+ {"who": "me", "choices": [
+  {"t": "Do której jest śniadanie?", "ru": "До скольки завтрак?", "ok": true},
+  {"t": "Gdzie jest mój spokój?", "ru": "Где мой покой?", "why": "«Spokój» — покой, а номер — «pokój» 🙂"},
+  {"t": "Ile kosztuje siódma?", "ru": "Сколько стоит седьмая?", "why": "Невпопад."}]},
+ {"who": "them", "t": "Do dziesiątej. Winda jest po prawej.", "ru": "До десяти. Лифт справа."},
+ {"who": "me", "choices": [
+  {"t": "Dziękuję. Czy jest tu Wi-Fi?", "ru": "Спасибо. Здесь есть Wi-Fi?", "ok": true},
+  {"t": "Nie lubię Windowsa.", "ru": "Я не люблю Windows.", "why": "«Winda» — это лифт 😄"},
+  {"t": "Dziękuję, nie ma za co.", "ru": "Спасибо, не за что.", "why": "«Nie ma za co» — ответ на «спасибо», вместе звучит странно."}]}]},
+{"id": "pl-d14", "level": 2, "emoji": "🍝", "title": "Счёт в ресторане", "reg": "f", "intro": "Ты поужинала в ресторане и хочешь заплатить.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Przepraszam, poproszę rachunek.", "ru": "Извините, счёт, пожалуйста.", "ok": true},
+  {"t": "Hej, kasa!", "ru": "Эй, касса!", "why": "Официанта так не зовут."},
+  {"t": "Przepraszam, poproszę rachunek, kochanie.", "ru": "Извините, счёт, любимый.", "why": "«Kochanie» — только своему парню 😄"}]},
+ {"who": "them", "t": "Proszę. Razem czy osobno?", "ru": "Пожалуйста. Вместе или раздельно?"},
+ {"who": "me", "choices": [
+  {"t": "Razem, kartą.", "ru": "Вместе, картой.", "ok": true},
+  {"t": "Razem jesteśmy.", "ru": "Мы вместе.", "why": "Спросили про оплату, а не про отношения 🙂"},
+  {"t": "Tak.", "ru": "Да.", "why": "На «или — или» не отвечают «да»."}]},
+ {"who": "them", "t": "Dziękuję. Czy wszystko smakowało?", "ru": "Спасибо. Всё было вкусно?"},
+ {"who": "me", "choices": [
+  {"t": "Tak, było pyszne! To dla pana napiwek.", "ru": "Да, было очень вкусно! Это вам чаевые.", "ok": true},
+  {"t": "Tak, było pyszne! To dla pana napój.", "ru": "Да, вкусно! Это вам напиток.", "why": "Чаевые — «napiwek», а «napój» — напиток."},
+  {"t": "Nie wiem, nie jadłam.", "ru": "Не знаю, я не ела.", "why": "Невпопад."}]}]},
+{"id": "pl-d15", "level": 2, "emoji": "📞", "title": "Записаться к парикмахеру", "reg": "f", "intro": "Ты звонишь в салон, чтобы записаться.", "steps": [
+ {"who": "them", "t": "Salon Bella, dzień dobry.", "ru": "Салон «Белла», здравствуйте."},
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry, chciałabym umówić się na strzyżenie.", "ru": "Здравствуйте, я бы хотела записаться на стрижку.", "ok": true},
+  {"t": "Dzień dobry, chciałbym umówić się na strzyżenie.", "ru": "Здравствуйте, я бы хотел записаться.", "why": "Ты девушка: «chciałabym»."},
+  {"t": "Siema, tnij mnie.", "ru": "Здоро́во, стриги меня.", "why": "Грубо и фамильярно."}]},
+ {"who": "them", "t": "Czy pasuje pani czwartek o piętnastej?", "ru": "Вам подходит четверг в 15:00?"},
+ {"who": "me", "choices": [
+  {"t": "Niestety nie. Czy może być w piątek?", "ru": "К сожалению, нет. Можно в пятницу?", "ok": true},
+  {"t": "Pasuje mi niedziela, czyli tydzień.", "ru": "Мне подходит неделя.", "why": "«Niedziela» — воскресенье, а не неделя."},
+  {"t": "Mam piętnaście lat.", "ru": "Мне пятнадцать лет.", "why": "Невпопад."}]},
+ {"who": "them", "t": "Tak, w piątek o dziesiątej. Na jakie nazwisko?", "ru": "Да, в пятницу в 10. На какую фамилию?"},
+ {"who": "me", "choices": [
+  {"t": "Iwanowa. Dziękuję, do widzenia!", "ru": "Иванова. Спасибо, до свидания!", "ok": true},
+  {"t": "Ola. Pa pa!", "ru": "Оля. Пока-пока!", "why": "Спросили фамилию, и «pa pa» — для своих."},
+  {"t": "Nie mam nazwiska.", "ru": "У меня нет фамилии.", "why": "Невпопад 🙂"}]}]},
+{"id": "pl-d16", "level": 2, "emoji": "🍅", "title": "На рынке", "reg": "f", "intro": "Ты покупаешь овощи и фрукты на рынке у пожилого продавца.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry, ile kosztują pomidory?", "ru": "Здравствуйте, сколько стоят помидоры?", "ok": true},
+  {"t": "Dzień dobry, ile kosztują owoce pomidory?", "ru": "Сколько стоят фрукты помидоры?", "why": "Помидоры — это warzywa (овощи), а «owoce» — фрукты."},
+  {"t": "Ile lat mają pomidory?", "ru": "Сколько лет помидорам?", "why": "😄"}]},
+ {"who": "them", "t": "Osiem złotych za kilogram.", "ru": "Восемь злотых за килограмм."},
+ {"who": "me", "choices": [
+  {"t": "Poproszę pół kilo pomidorów i kilo jabłek.", "ru": "Мне полкило помидоров и кило яблок.", "ok": true},
+  {"t": "Poproszę pół kilo pomidory.", "ru": "Полкило помидоры.", "why": "После «pół kilo» — родительный: «pomidorów»."},
+  {"t": "Za drogo, daj za darmo.", "ru": "Дорого, дай бесплатно.", "why": "Невежливо 🙂"}]},
+ {"who": "them", "t": "Dwanaście złotych. Coś jeszcze?", "ru": "Двенадцать злотых. Что-то ещё?"},
+ {"who": "me", "choices": [
+  {"t": "Nie, to wszystko. Dziękuję!", "ru": "Нет, это всё. Спасибо!", "ok": true},
+  {"t": "Nie, to wszyscy.", "ru": "Нет, это все (люди).", "why": "«Wszyscy» — про людей, про вещи — «wszystko»."},
+  {"t": "Tak, reszta.", "ru": "Да, сдача.", "why": "Невпопад."}]}]},
+{"id": "pl-d17", "level": 2, "emoji": "🚕", "title": "В такси", "reg": "f", "intro": "Ты садишься в такси. Водитель — мужчина.", "steps": [
+ {"who": "them", "t": "Dzień dobry, dokąd jedziemy?", "ru": "Здравствуйте, куда едем?"},
+ {"who": "me", "choices": [
+  {"t": "Na dworzec centralny, proszę.", "ru": "На центральный вокзал, пожалуйста.", "ok": true},
+  {"t": "Do pałacu kultury, czyli na dworzec.", "ru": "Во дворец культуры, то есть на вокзал.", "why": "«Dworzec» — вокзал, а дворец — «pałac». Это разные места!"},
+  {"t": "Jedź, szybko!", "ru": "Гони, быстро!", "why": "Грубо."}]},
+ {"who": "them", "t": "Jest duży korek. Może być dwadzieścia minut.", "ru": "Большая пробка. Может быть минут двадцать."},
+ {"who": "me", "choices": [
+  {"t": "Dobrze, nie ma problemu.", "ru": "Хорошо, без проблем.", "ok": true},
+  {"t": "Korek od wina?", "ru": "Пробка от вина?", "why": "Смешно, но тут «korek» — пробка на дороге 🙂"},
+  {"t": "Dwadzieścia lat?", "ru": "Двадцать лет?", "why": "Невпопад."}]},
+ {"who": "them", "t": "Jesteśmy. Czterdzieści złotych.", "ru": "Приехали. Сорок злотых."},
+ {"who": "me", "choices": [
+  {"t": "Proszę, reszty nie trzeba. Do widzenia!", "ru": "Пожалуйста, сдачи не надо. До свидания!", "ok": true},
+  {"t": "Proszę, reszta dla pana kochanie.", "ru": "Сдача вам, любимый.", "why": "«Kochanie» таксисту — странно 😄"},
+  {"t": "Nie mam czasu.", "ru": "У меня нет времени.", "why": "Невпопад."}]}]},
+{"id": "pl-d18", "level": 2, "emoji": "🎂", "title": "Приглашение в гости", "reg": "i", "intro": "Ты приглашаешь коллегу Марту на день рождения. С ней на «ты».", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Marta, w sobotę mam urodziny. Przyjdziesz?", "ru": "Марта, в субботу у меня день рождения. Придёшь?", "ok": true},
+  {"t": "Pani Marto, zapraszam panią na wesele.", "ru": "Пани Марта, приглашаю вас на свадьбу.", "why": "«Wesele» — свадьба, а не день рождения. И слишком официально."},
+  {"t": "Marta, w sobotę mam urodziny. Przyjdź albo nie.", "ru": "Приходи или нет.", "why": "Грубовато."}]},
+ {"who": "them", "t": "Chętnie! O której?", "ru": "С удовольствием! Во сколько?"},
+ {"who": "me", "choices": [
+  {"t": "O ósmej wieczorem, u mnie w domu.", "ru": "В восемь вечера, у меня дома.", "ok": true},
+  {"t": "O ósmej rano, w pracy.", "ru": "В восемь утра, на работе.", "why": "Странное время для праздника 🙂"},
+  {"t": "Jutro, czyli rano.", "ru": "Завтра, то есть утром.", "why": "«Jutro» — это «завтра», не «утро»."}]},
+ {"who": "them", "t": "Super! Co mam przynieść?", "ru": "Супер! Что мне принести?"},
+ {"who": "me", "choices": [
+  {"t": "Nic nie musisz. Wystarczy, że będziesz!", "ru": "Ничего не нужно. Главное — приходи!", "ok": true},
+  {"t": "Przynieś pieniądze.", "ru": "Принеси деньги.", "why": "Невежливо 😄"},
+  {"t": "Nic nie mam.", "ru": "У меня ничего нет.", "why": "Невпопад."}]}]},
+{"id": "pl-d19", "level": 2, "emoji": "📦", "title": "На почте", "reg": "f", "intro": "Ты отправляешь посылку маме.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry, chciałabym wysłać paczkę do Rosji.", "ru": "Здравствуйте, я бы хотела отправить посылку в Россию.", "ok": true},
+  {"t": "Dzień dobry, chciałabym wysłać sklep.", "ru": "Хочу отправить магазин.", "why": "Невпопад 🙂"},
+  {"t": "Dawaj, wyślij paczkę.", "ru": "Давай, отправь посылку.", "why": "Грубовато."}]},
+ {"who": "them", "t": "Proszę położyć paczkę na wagę.", "ru": "Положите посылку на весы."},
+ {"who": "me", "choices": [
+  {"t": "Ile to będzie kosztować?", "ru": "Сколько это будет стоить?", "ok": true},
+  {"t": "Ile waży pani?", "ru": "Сколько вы весите?", "why": "Очень невежливо 😄"},
+  {"t": "Nie mam wagi.", "ru": "У меня нет весов.", "why": "Весы есть на почте."}]},
+ {"who": "them", "t": "Osiemdziesiąt złotych. Paczka dojdzie za tydzień.", "ru": "Восемьдесят злотых. Посылка дойдёт через неделю."},
+ {"who": "me", "choices": [
+  {"t": "Dobrze. Płacę kartą.", "ru": "Хорошо. Плачу картой.", "ok": true},
+  {"t": "Za niedzielę? Dobrze.", "ru": "Через воскресенье?", "why": "«Tydzień» — неделя, «niedziela» — воскресенье."},
+  {"t": "Nie, dziękuję, nie chcę.", "ru": "Нет, спасибо, не хочу.", "why": "Ты же пришла отправить."}]}]},
+{"id": "pl-d20", "level": 2, "emoji": "🧑‍🍳", "title": "Вежливо отказаться", "reg": "f", "intro": "Мама парня предлагает ещё еды, а ты уже сыта.", "steps": [
+ {"who": "them", "t": "Weź jeszcze pierogów!", "ru": "Возьми ещё вареников!"},
+ {"who": "me", "choices": [
+  {"t": "Dziękuję, ale już nie mogę. Były pyszne!", "ru": "Спасибо, но я больше не могу. Было очень вкусно!", "ok": true},
+  {"t": "Nie chcę twoich pierogów.", "ru": "Не хочу твоих вареников.", "why": "Обидно и на «ты» к маме парня."},
+  {"t": "Nie, bo są brzydkie.", "ru": "Нет, они некрасивые.", "why": "Ужасно невежливо 😄"}]},
+ {"who": "them", "t": "To może kawy?", "ru": "Тогда, может, кофе?"},
+ {"who": "me", "choices": [
+  {"t": "Chętnie, poproszę.", "ru": "С удовольствием, пожалуйста.", "ok": true},
+  {"t": "Daj.", "ru": "Давай.", "why": "Резко."},
+  {"t": "Nie lubię kawiarni.", "ru": "Не люблю кафе.", "why": "Невпопад."}]},
+ {"who": "them", "t": "Z mlekiem czy bez?", "ru": "С молоком или без?"},
+ {"who": "me", "choices": [
+  {"t": "Z mlekiem, bez cukru. Dziękuję bardzo!", "ru": "С молоком, без сахара. Большое спасибо!", "ok": true},
+  {"t": "Z mleko, bez cukier.", "ru": "С молоко, без сахар.", "why": "Падежи: «z mlekiem», «bez cukru»."},
+  {"t": "Tak.", "ru": "Да.", "why": "На «или — или» не отвечают «да»."}]}]},
+{"id": "pl-d21", "level": 3, "emoji": "💼", "title": "Собеседование", "reg": "f", "intro": "Собеседование на работу. Директор — женщина.", "steps": [
+ {"who": "them", "t": "Proszę opowiedzieć coś o sobie.", "ru": "Расскажите что-нибудь о себе."},
+ {"who": "me", "choices": [
+  {"t": "Mam dwadzieścia pięć lat, od roku mieszkam w Polsce i uczę się polskiego.", "ru": "Мне 25 лет, год живу в Польше и учу польский.", "ok": true},
+  {"t": "No to słuchaj, stara…", "ru": "Ну слушай, старушка…", "why": "Фамильярно с директором."},
+  {"t": "Nie lubię mówić o sobie, nie wiem.", "ru": "Не люблю о себе говорить, не знаю.", "why": "На собеседовании так нельзя 🙂"}]},
+ {"who": "them", "t": "Jakie ma pani doświadczenie?", "ru": "Какой у вас опыт?"},
+ {"who": "me", "choices": [
+  {"t": "Trzy lata pracowałam jako kelnerka.", "ru": "Три года я работала официанткой.", "ok": true},
+  {"t": "Trzy lata pracowałem jako kelner.", "ru": "Три года работал официантом.", "why": "Ты девушка: «pracowałam», «kelnerka»."},
+  {"t": "Pracowałam na zawodzie.", "ru": "Работала на заводе.", "why": "«Zawód» — профессия, завод — «zakład» или «fabryka»."}]},
+ {"who": "them", "t": "Kiedy może pani zacząć?", "ru": "Когда вы можете начать?"},
+ {"who": "me", "choices": [
+  {"t": "Mogę zacząć od przyszłego poniedziałku.", "ru": "Могу начать со следующего понедельника.", "ok": true},
+  {"t": "Wczoraj.", "ru": "Вчера.", "why": "😄"},
+  {"t": "Nie wiem, może nigdy.", "ru": "Не знаю, может, никогда.", "why": "Так работу не получить."}]}]},
+{"id": "pl-d22", "level": 3, "emoji": "🔑", "title": "Снять квартиру", "reg": "f", "intro": "Ты звонишь по объявлению. Хозяин квартиры — мужчина.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry, dzwonię w sprawie mieszkania do wynajęcia.", "ru": "Здравствуйте, я звоню по поводу квартиры в аренду.", "ok": true},
+  {"t": "Cześć, masz chatę?", "ru": "Привет, есть хата?", "why": "Сленг с незнакомым хозяином."},
+  {"t": "Dzień dobry, dzwonię w sprawie pokoju na świecie.", "ru": "Звоню насчёт мира во всём мире.", "why": "😄"}]},
+ {"who": "them", "t": "Tak, jest wolne. Ile osób będzie mieszkać?", "ru": "Да, свободна. Сколько человек будет жить?"},
+ {"who": "me", "choices": [
+  {"t": "Dwie osoby, ja i mój chłopak.", "ru": "Двое: я и мой парень.", "ok": true},
+  {"t": "Dwie osoby i dwa koty, ale koty są grzeczne.", "ru": "Двое и два кота, но коты послушные.", "ok": true},
+  {"t": "Dwa lata.", "ru": "Два года.", "why": "Спросили, сколько людей."}]},
+ {"who": "them", "t": "Czynsz to dwa tysiące plus opłaty. Kaucja to jeden czynsz.", "ru": "Аренда 2000 плюс коммуналка. Залог — ещё одна месячная плата."},
+ {"who": "me", "choices": [
+  {"t": "Czy mogę obejrzeć mieszkanie jutro?", "ru": "Можно посмотреть квартиру завтра?", "ok": true},
+  {"t": "Nie mam emerytury.", "ru": "У меня нет пенсии.", "why": "Про пенсию никто не спрашивал 🙂 (и «emerytura» — пенсия, а «pensja» — зарплата)"},
+  {"t": "Dobrze, płacę od razu, bez oglądania.", "ru": "Плачу сразу, не глядя.", "why": "Так делать опасно!"}]}]},
+{"id": "pl-d23", "level": 3, "emoji": "🧾", "title": "Возврат в магазине", "reg": "f", "intro": "Ты купила платье, оно не подошло. Хочешь вернуть.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry, chciałabym zwrócić tę sukienkę. Jest za mała.", "ru": "Здравствуйте, я хотела бы вернуть это платье. Оно маловато.", "ok": true},
+  {"t": "Ta sukienka jest głupia, oddawaj kasę!", "ru": "Платье дурацкое, гони деньги!", "why": "Грубо, так ничего не вернут."},
+  {"t": "Dzień dobry, chciałabym kupić tę sukienkę drugi raz.", "ru": "Хочу купить это платье второй раз.", "why": "Ты же хочешь вернуть."}]},
+ {"who": "them", "t": "Czy ma pani paragon?", "ru": "У вас есть чек?"},
+ {"who": "me", "choices": [
+  {"t": "Tak, proszę, oto paragon.", "ru": "Да, вот чек.", "ok": true},
+  {"t": "Nie, mam tylko parasol.", "ru": "Нет, только зонт.", "why": "«Parasol» — зонт 🙂"},
+  {"t": "Tak, mam paragon w domu, ale nie przyniosłam.", "ru": "Чек дома, не взяла.", "why": "Без чека, скорее всего, не вернут."}]},
+ {"who": "them", "t": "Woli pani zwrot pieniędzy czy wymianę na większy rozmiar?", "ru": "Вы предпочитаете возврат денег или обмен на размер больше?"},
+ {"who": "me", "choices": [
+  {"t": "Wolę wymianę na rozmiar M, jeśli jest.", "ru": "Лучше обмен на размер M, если есть.", "ok": true},
+  {"t": "Wolność!", "ru": "Свобода!", "why": "«Woleć» — предпочитать, «wolność» — свобода 😄"},
+  {"t": "Tak.", "ru": "Да.", "why": "На «или — или» нужно выбрать."}]}]},
+{"id": "pl-d24", "level": 3, "emoji": "🏦", "title": "В банке", "reg": "f", "intro": "Ты хочешь открыть счёт в банке.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry, chciałabym założyć konto osobiste.", "ru": "Здравствуйте, я хотела бы открыть личный счёт.", "ok": true},
+  {"t": "Dzień dobry, chciałabym zamknąć bank.", "ru": "Хочу закрыть банк.", "why": "😄"},
+  {"t": "Daj konto.", "ru": "Дай счёт.", "why": "Грубо."}]},
+ {"who": "them", "t": "Poproszę paszport i kartę pobytu.", "ru": "Паспорт и вид на жительство, пожалуйста."},
+ {"who": "me", "choices": [
+  {"t": "Proszę. Paszport jest ważny do przyszłego roku.", "ru": "Вот. Паспорт действителен до следующего года.", "ok": true},
+  {"t": "Proszę. Paszport jest poważny.", "ru": "Паспорт серьёзный.", "why": "«Ważny» о документе — действительный, а «poważny» — серьёзный 🙂"},
+  {"t": "Nie mam, ale jestem uczciwa.", "ru": "Нет, но я честная.", "why": "Без документов счёт не откроют."}]},
+ {"who": "them", "t": "Czy chce pani też kartę do konta?", "ru": "Хотите также карту к счёту?"},
+ {"who": "me", "choices": [
+  {"t": "Tak, poproszę. Czy karta jest bezpłatna?", "ru": "Да, пожалуйста. Карта бесплатная?", "ok": true},
+  {"t": "Tak, kartę miasta.", "ru": "Да, карту города.", "why": "Невпопад."},
+  {"t": "Nie wiem, co to karta.", "ru": "Не знаю, что такое карта.", "why": "Ты знаешь 🙂"}]}]},
+{"id": "pl-d25", "level": 3, "emoji": "🚆", "title": "Поезд опаздывает", "reg": "f", "intro": "На вокзале ты узнаёшь, что твой поезд задерживается.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Przepraszam, czy pociąg do Krakowa jest opóźniony?", "ru": "Извините, поезд в Краков задерживается?", "ok": true},
+  {"t": "Przepraszam, czy pojazd do Krakowa jest opóźniony?", "ru": "Транспортное средство в Краков опаздывает?", "why": "«Pojazd» — любое транспортное средство. Поезд — «pociąg»."},
+  {"t": "Gdzie mój pociąg, do cholery?", "ru": "Где мой поезд, чёрт возьми?", "why": "Грубо."}]},
+ {"who": "them", "t": "Tak, około czterdziestu minut. Odjedzie z peronu trzeciego.", "ru": "Да, примерно на 40 минут. Отправится с третьей платформы."},
+ {"who": "me", "choices": [
+  {"t": "Czy zdążę na przesiadkę w Krakowie?", "ru": "Я успею на пересадку в Кракове?", "ok": true},
+  {"t": "Czy peron jest trzeci raz?", "ru": "Платформа третий раз?", "why": "Невпопад."},
+  {"t": "Czterdzieści lat?", "ru": "Сорок лет?", "why": "Сказали «минут» 🙂"}]},
+ {"who": "them", "t": "Proszę zapytać w kasie, tam pani pomogą.", "ru": "Спросите в кассе, там вам помогут."},
+ {"who": "me", "choices": [
+  {"t": "Dobrze, dziękuję za informację.", "ru": "Хорошо, спасибо за информацию.", "ok": true},
+  {"t": "Nie ma za co.", "ru": "Не за что.", "why": "Это ответ на «спасибо», а благодарить должна ты."},
+  {"t": "Sama sobie pytaj.", "ru": "Сама спрашивай.", "why": "Грубо."}]}]},
+{"id": "pl-d26", "level": 3, "emoji": "🔊", "title": "Шумный сосед", "reg": "f", "intro": "Сосед поздно включает громкую музыку. Говорим вежливо, но твёрдо.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Dobry wieczór, przepraszam, ale muzyka jest bardzo głośna.", "ru": "Добрый вечер, извините, но музыка очень громкая.", "ok": true},
+  {"t": "Ty, ścisz to natychmiast!", "ru": "Ты, сделай тише немедленно!", "why": "Грубо, сосед может обидеться."},
+  {"t": "Dobry wieczór, lubię pana muzykę.", "ru": "Мне нравится ваша музыка.", "why": "Ты же хочешь, чтобы было тише 🙂"}]},
+ {"who": "them", "t": "Ojej, przepraszam! Nie wiedziałem, że słychać.", "ru": "Ой, извините! Не знал, что слышно."},
+ {"who": "me", "choices": [
+  {"t": "Nic się nie stało. Jutro wcześnie wstaję do pracy.", "ru": "Ничего страшного. Завтра рано вставать на работу.", "ok": true},
+  {"t": "Słychać, co słychać?", "ru": "Слышно, что нового?", "why": "Игра слов, но невпопад."},
+  {"t": "Zadzwonię na policję, kłamco!", "ru": "Вызову полицию, врун!", "why": "Сосед уже извинился."}]},
+ {"who": "them", "t": "Oczywiście, już ściszam. Dobranoc!", "ru": "Конечно, уже делаю тише. Спокойной ночи!"},
+ {"who": "me", "choices": [
+  {"t": "Dziękuję bardzo, dobranoc!", "ru": "Большое спасибо, спокойной ночи!", "ok": true},
+  {"t": "Smacznego!", "ru": "Приятного аппетита!", "why": "Невпопад."},
+  {"t": "Siema, stary!", "ru": "Давай, старик!", "why": "Слишком фамильярно с малознакомым соседом."}]}]},
+{"id": "pl-d27", "level": 3, "emoji": "👮", "title": "Потеряла кошелёк", "reg": "f", "intro": "Ты потеряла кошелёк и пришла в полицию.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Dzień dobry, zgubiłam portfel.", "ru": "Здравствуйте, я потеряла кошелёк.", "ok": true},
+  {"t": "Dzień dobry, zgubiłam teczkę z pieniędzmi w portfelu.", "ru": "Потеряла папку с деньгами в портфеле.", "why": "Запуталась: кошелёк — «portfel», а «teczka» — папка."},
+  {"t": "Dzień dobry, zgubiłem portfel.", "ru": "Я потерял кошелёк.", "why": "Ты девушка: «zgubiłam»."}]},
+ {"who": "them", "t": "Gdzie i kiedy go pani ostatnio widziała?", "ru": "Где и когда вы его последний раз видели?"},
+ {"who": "me", "choices": [
+  {"t": "Wczoraj wieczorem, w tramwaju numer osiem.", "ru": "Вчера вечером, в трамвае номер восемь.", "ok": true},
+  {"t": "Jutro rano.", "ru": "Завтра утром.", "why": "Потеряла в прошлом, а не в будущем 🙂"},
+  {"t": "Nie pamiętam, gdzie jest Polska.", "ru": "Не помню, где Польша.", "why": "Невпопад."}]},
+ {"who": "them", "t": "Co było w portfelu?", "ru": "Что было в кошельке?"},
+ {"who": "me", "choices": [
+  {"t": "Karta bankowa, sto złotych i dowód osobisty.", "ru": "Банковская карта, сто злотых и удостоверение личности.", "ok": true},
+  {"t": "Mój kot.", "ru": "Мой кот.", "why": "😄"},
+  {"t": "Nic, więc nie szukajcie.", "ru": "Ничего, так что не ищите.", "why": "Зачем тогда заявление?"}]}]},
+{"id": "pl-d28", "level": 3, "emoji": "💇", "title": "В салоне красоты", "reg": "f", "intro": "Ты объясняешь мастеру, какую стрижку хочешь.", "steps": [
+ {"who": "them", "t": "Co dzisiaj robimy?", "ru": "Что сегодня делаем?"},
+ {"who": "me", "choices": [
+  {"t": "Chciałabym tylko podciąć końcówki, około dwóch centymetrów.", "ru": "Хочу только подровнять кончики, сантиметра на два.", "ok": true},
+  {"t": "Wszystko obetnij, nie obchodzi mnie.", "ru": "Стриги всё, мне всё равно.", "why": "Рискованно 😅 и грубовато."},
+  {"t": "Chciałabym podciąć dwa metry.", "ru": "Подрезать два метра.", "why": "Слишком много 😄"}]},
+ {"who": "them", "t": "Czy chce pani też umyć włosy?", "ru": "Хотите ещё помыть голову?"},
+ {"who": "me", "choices": [
+  {"t": "Tak, poproszę. Mam suchą skórę głowy.", "ru": "Да, пожалуйста. У меня сухая кожа головы.", "ok": true},
+  {"t": "Nie, włosy są gruby.", "ru": "Нет, волосы толстый.", "why": "Ошибки: «włosy są grube» и это ответ невпопад."},
+  {"t": "Tak, ale bez wody.", "ru": "Да, но без воды.", "why": "😄"}]},
+ {"who": "them", "t": "Gotowe! Podoba się pani?", "ru": "Готово! Вам нравится?"},
+ {"who": "me", "choices": [
+  {"t": "Bardzo! Jest świetnie, dziękuję!", "ru": "Очень! Отлично, спасибо!", "ok": true},
+  {"t": "Jest bardzo uroda.", "ru": "Очень красота.", "why": "Грамматически неправильно. Лучше «jest pięknie»."},
+  {"t": "Lubię ciebie, stara.", "ru": "Люблю тебя, старушка.", "why": "Фамильярно."}]}]},
+{"id": "pl-d29", "level": 3, "emoji": "🤝", "title": "Вежливо не согласиться", "reg": "f", "intro": "На работе коллега предлагает идею, но ты думаешь иначе.", "steps": [
+ {"who": "them", "t": "Myślę, że powinniśmy zrobić to w piątek.", "ru": "Думаю, нам стоит сделать это в пятницу."},
+ {"who": "me", "choices": [
+  {"t": "Rozumiem, ale moim zdaniem lepiej w środę.", "ru": "Понимаю, но, по-моему, лучше в среду.", "ok": true},
+  {"t": "To głupi pomysł.", "ru": "Это глупая идея.", "why": "Грубо с коллегой."},
+  {"t": "Masz rację, ale nie.", "ru": "Ты прав, но нет.", "why": "Противоречиво 🙂"}]},
+ {"who": "them", "t": "Dlaczego w środę?", "ru": "Почему в среду?"},
+ {"who": "me", "choices": [
+  {"t": "Bo w piątek szef jest na urlopie.", "ru": "Потому что в пятницу начальник в отпуске.", "ok": true},
+  {"t": "Bo w środę jest niedziela.", "ru": "Потому что в среду воскресенье.", "why": "Невпопад 🙂"},
+  {"t": "Bo tak.", "ru": "Потому что так.", "why": "Не аргумент."}]},
+ {"who": "them", "t": "Dobra, przekonałaś mnie. Niech będzie środa.", "ru": "Ладно, ты меня убедила. Пусть будет среда."},
+ {"who": "me", "choices": [
+  {"t": "Super, dziękuję! Przygotuję wszystko.", "ru": "Супер, спасибо! Я всё подготовлю.", "ok": true},
+  {"t": "Ha! Wygrałam!", "ru": "Ха! Я победила!", "why": "Невежливо с коллегой."},
+  {"t": "Nie, jednak piątek.", "ru": "Нет, всё-таки пятница.", "why": "Ты же сама предложила среду 🙂"}]}]},
+{"id": "pl-d30", "level": 3, "emoji": "⏰", "title": "Опоздала на работу", "reg": "f", "intro": "Ты опоздала, начальница недовольна.", "steps": [
+ {"who": "them", "t": "Spóźniła się pani o dwadzieścia minut.", "ru": "Вы опоздали на двадцать минут."},
+ {"who": "me", "choices": [
+  {"t": "Bardzo przepraszam. Autobus utknął w korku.", "ru": "Очень извиняюсь. Автобус застрял в пробке.", "ok": true},
+  {"t": "Sorry, zdarza się.", "ru": "Сорян, бывает.", "why": "Слишком небрежно для начальницы."},
+  {"t": "Nie, to pani się spóźniła.", "ru": "Нет, это вы опоздали.", "why": "Дерзко 😄"}]},
+ {"who": "them", "t": "Proszę następnym razem wyjść wcześniej.", "ru": "В следующий раз выходите пораньше."},
+ {"who": "me", "choices": [
+  {"t": "Oczywiście, to się więcej nie powtórzy.", "ru": "Конечно, это больше не повторится.", "ok": true},
+  {"t": "Nie obiecuję.", "ru": "Не обещаю.", "why": "Не лучший ответ начальнице."},
+  {"t": "Wcześniej czyli jutro?", "ru": "Раньше, то есть завтра?", "why": "Невпопад."}]},
+ {"who": "them", "t": "Dobrze. Spotkanie zaczyna się o dziesiątej.", "ru": "Хорошо. Совещание начинается в десять."},
+ {"who": "me", "choices": [
+  {"t": "Będę gotowa. Dziękuję za wyrozumiałość.", "ru": "Буду готова. Спасибо за понимание.", "ok": true},
+  {"t": "Będę gotowy.", "ru": "Буду готов.", "why": "Ты девушка: «gotowa»."},
+  {"t": "O dziesiątej śpię.", "ru": "В десять я сплю.", "why": "😄"}]}]}
+]}

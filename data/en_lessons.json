@@ -1,0 +1,182 @@
+{
+ "lessons": [
+  {
+   "id": "en01",
+   "title": "Глагол to be: am / is / are",
+   "cheat": [
+    "«Быть» в настоящем времени — три формы: I <b>am</b>, he/she/it <b>is</b>, we/you/they <b>are</b>.",
+    "В русском глагол часто пропускают, в английском — никогда: Я студентка → I <b>am</b> a student.",
+    "Кофе горячий → The coffee <b>is</b> hot. Мы дома → We <b>are</b> at home.",
+    "Возраст тоже через to be: Мне 20 лет → I <b>am</b> twenty."
+   ],
+   "level": 1
+  },
+  {
+   "id": "en02",
+   "title": "Местоимения: I – me – my",
+   "cheat": [
+    "Кто? I, you, he, she, it, we, they.",
+    "Кого/кому? me, you, him, her, it, us, them: Call <b>me</b>. I see <b>him</b>.",
+    "Чей? my, your, his, her, its, our, their: <b>my</b> bag, <b>their</b> dog.",
+    "«Свой» в английском нет — говорим «мой/их»: They love <b>their</b> dog."
+   ],
+   "level": 1
+  },
+  {
+   "id": "en03",
+   "title": "Артикли a / an / the",
+   "cheat": [
+    "<b>a</b> — «один, какой-то»: I have <b>a</b> cat. Перед гласным звуком — <b>an</b>: <b>an</b> apple, <b>an</b> hour.",
+    "<b>the</b> — «тот самый, известный»: <b>The</b> cat is black.",
+    "Единственные в мире вещи — с the: <b>the</b> sun, <b>the</b> sky.",
+    "Профессия — с a: She is <b>a</b> teacher."
+   ],
+   "level": 1
+  },
+  {
+   "id": "en04",
+   "title": "Present Simple — обычные действия",
+   "cheat": [
+    "Обычные, регулярные действия: I <b>work</b>, we <b>live</b>, they <b>play</b>.",
+    "С he / she / it добавляем <b>-s</b>: He <b>works</b>. She <b>lives</b>. (go → goes, watch → watches)",
+    "Слова-подсказки: always, often, sometimes, never, every day.",
+    "Пример: I <b>drink</b> coffee every morning. My mom <b>likes</b> flowers."
+   ],
+   "level": 1
+  },
+  {
+   "id": "en05",
+   "title": "Вопросы и отрицания: do / does",
+   "cheat": [
+    "Вопрос: <b>Do</b> you like tea? <b>Does</b> she work here? (после does глагол без -s)",
+    "Отрицание: I <b>don't</b> know. He <b>doesn't</b> eat meat.",
+    "Со словами-вопросами: Where <b>do</b> you live? What <b>does</b> it mean?",
+    "С глаголом to be do не нужен: Are you free? He is <b>not</b> hungry."
+   ],
+   "level": 2
+  },
+  {
+   "id": "en06",
+   "title": "There is / There are — «есть, находится»",
+   "cheat": [
+    "Когда говорим, что где-то что-то <b>есть</b>: <b>There is</b> a bed in the room.",
+    "Много предметов — <b>there are</b>: <b>There are</b> books on the table.",
+    "Вопрос: <b>Is there</b> a cafe here? Отрицание: There is <b>no</b> water.",
+    "Место обычно в конце: There is a cat <b>under the bed</b>."
+   ],
+   "level": 2
+  },
+  {
+   "id": "en07",
+   "title": "Can — могу, умею",
+   "cheat": [
+    "<b>can</b> + глагол: I <b>can</b> swim. She <b>can</b> drive.",
+    "Не умею / не могу: I <b>can't</b> cook.",
+    "Вопрос и просьба: <b>Can</b> you help me? <b>Can</b> I have a cup of tea?",
+    "После can глагол без -s и без to: He can <b>come</b>."
+   ],
+   "level": 2
+  },
+  {
+   "id": "en08",
+   "title": "Present Continuous — происходит сейчас",
+   "cheat": [
+    "Действие прямо сейчас: am / is / are + глагол<b>-ing</b>.",
+    "I <b>am reading</b>. She <b>is sleeping</b>. They <b>are playing</b>.",
+    "Вопрос: <b>Are</b> you listening? Что делаешь? What <b>are</b> you doing?",
+    "Отрицание: He <b>is not</b> listening."
+   ],
+   "level": 2
+  },
+  {
+   "id": "en09",
+   "title": "Past Simple — прошедшее время",
+   "cheat": [
+    "Правильные глаголы + <b>-ed</b>: work → <b>worked</b>, play → <b>played</b>.",
+    "Неправильные нужно запомнить: go → <b>went</b>, buy → <b>bought</b>, eat → <b>ate</b>, see → <b>saw</b>.",
+    "to be: I/he/she <b>was</b>, we/you/they <b>were</b>.",
+    "Вопрос и отрицание через <b>did</b>: <b>Did</b> you see Tom? He <b>didn't</b> come."
+   ],
+   "level": 3
+  },
+  {
+   "id": "en10",
+   "title": "Будущее: will / going to",
+   "cheat": [
+    "<b>will</b> + глагол — решение, обещание, прогноз: I <b>will</b> call you. It <b>will</b> rain.",
+    "Не буду: <b>won't</b> (= will not): I <b>won't</b> forget.",
+    "<b>am/is/are going to</b> — план, намерение: I <b>am going to</b> buy a dress.",
+    "Вопрос: <b>Will</b> you help me? What <b>are</b> you <b>going to</b> do?"
+   ],
+   "level": 3
+  },
+  {
+   "id": "en11",
+   "title": "Предлоги места и времени",
+   "cheat": [
+    "<b>in</b> — в (in the room, in May), <b>on</b> — на (on the table, on Monday), <b>at</b> — в точке (at home, at five).",
+    "<b>under</b> — под, <b>behind</b> — за, <b>next to</b> — рядом, <b>in front of</b> — перед, <b>between</b> — между.",
+    "Направление: <b>to</b> work, <b>into</b> the room; откуда: <b>from</b> Poland.",
+    "<b>with</b> — с, <b>without</b> — без, <b>for</b> — для, <b>about</b> — о."
+   ],
+   "level": 3
+  },
+  {
+   "id": "en12",
+   "title": "Сравнения: bigger, the biggest",
+   "cheat": [
+    "Короткие прилагательные: + <b>-er</b> (сравнение) и <b>the -est</b> (самый): tall → taller → the tallest.",
+    "big → bi<b>gg</b>er, heavy → heav<b>ier</b>.",
+    "Длинные: <b>more</b> / <b>the most</b>: more interesting, the most beautiful.",
+    "Исключения: good → <b>better</b> → <b>the best</b>; bad → <b>worse</b> → <b>the worst</b>. «чем» — <b>than</b>."
+   ],
+   "level": 3
+  }
+ ],
+ "glossary": {
+  "am": "(я) есть — форма to be|be",
+  "is": "есть — форма to be (он/она/оно)|be",
+  "are": "есть — форма to be (мы/вы/они)|be",
+  "was": "был/была — прошедшее от to be|be",
+  "were": "были — прошедшее от to be|be",
+  "an": "неопределённый артикль (перед гласным звуком)|a",
+  "ate": "ел(а) — прошедшее от eat|eat",
+  "bought": "купил(а) — прошедшее от buy|buy",
+  "came": "пришёл/пришла — прошедшее от come|come",
+  "drank": "выпил(а) — прошедшее от drink|drink",
+  "forgot": "забыл(а) — прошедшее от forget|forget",
+  "met": "встретил(а) — прошедшее от meet|meet",
+  "said": "сказал(а) — прошедшее от say|say",
+  "saw": "видел(а) — прошедшее от see|see",
+  "slept": "спал(а) — прошедшее от sleep|sleep",
+  "went": "пошёл/пошла — прошедшее от go|go",
+  "wrote": "написал(а) — прошедшее от write|write",
+  "won": "выиграл(а) — прошедшее от win|win",
+  "done": "сделано — 3-я форма от do|do",
+  "has": "имеет — форма have (он/она)|have",
+  "did": "вспомогательный глагол прошедшего времени|do",
+  "didn't": "не (в прошедшем времени) = did not|do",
+  "don't": "не (do not)|do",
+  "doesn't": "не (does not, для he/she/it)|do",
+  "does": "вспомогательный глагол (he/she/it)|do",
+  "can't": "не могу / не умею = cannot|can",
+  "will": "вспомогательный глагол будущего времени",
+  "won't": "не буду / не будет = will not",
+  "better": "лучше|good",
+  "best": "самый лучший|good",
+  "worse": "хуже|bad",
+  "worst": "самый плохой|bad",
+  "most": "самый (для длинных прилагательных)",
+  "front": "перед (in front of)|in front of",
+  "lot": "a lot of — много",
+  "up": "вверх (get up — вставать)|get up",
+  "anna": "Анна (имя)",
+  "tom": "Том (имя)",
+  "london": "Лондон",
+  "moscow": "Москва",
+  "paris": "Париж",
+  "poland": "Польша",
+  "russia": "Россия",
+  "warsaw": "Варшава"
+ }
+}

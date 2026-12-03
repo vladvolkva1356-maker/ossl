@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Учу языки</title>
+<meta name="description" content="Английский и польский с нуля: карточки, предложения, игры">
+<meta name="theme-color" content="#1D0F16">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // тема ставится до отрисовки, чтобы не мигало
+  try { var s = JSON.parse(localStorage.getItem('uchu-v1') || '{}'); var t = s.theme || 'dark';
+    if (t === 'auto') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/home">💗 Учу языки</a>
+  <div class="top-actions">
+    <span class="streak" id="streak" title="Серия дней">🔥 0</span>
+    <button class="icon-btn" id="muteBtn" aria-label="Звук вкл/выкл">🔊</button>
+    <button class="icon-btn" id="themeBtn" aria-label="Сменить тему">🌙</button>
+    <a class="icon-btn" href="#/settings" aria-label="Настройки">⚙️</a>
+  </div>
+</header>
+<main id="app"><div class="loading">Загружаю слова…</div></main>
+<nav class="bottomnav" id="bottomnav">
+  <a href="#/home" data-tab="home"><span>🏠</span>Сегодня</a>
+  <a href="#/lessons" data-tab="lessons"><span>🧩</span>Фразы</a>
+  <a href="#/games" data-tab="games"><span>🎮</span>Игры</a>
+  <a href="#/progress" data-tab="progress"><span>📈</span>Прогресс</a>
+</nav>
+<button id="dropbar" class="dropbar" hidden>➕ В словарь <span class="muted">— перетащи слово сюда или нажми</span></button>
+<div id="sheet" class="sheet-wrap" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+<script src="features.js"></script>
+</body>
+</html>

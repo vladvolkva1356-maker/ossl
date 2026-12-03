@@ -1,0 +1,3984 @@
+[
+{
+"id": "ens0001",
+"lesson": "en01",
+"ru": "Я студентка.",
+"correct": "I am a student.",
+"alternatives": [],
+"extra": [
+"is",
+"are"
+]
+},
+{
+"id": "ens0002",
+"lesson": "en01",
+"ru": "Он врач.",
+"correct": "He is a doctor.",
+"alternatives": [],
+"extra": [
+"am",
+"are"
+]
+},
+{
+"id": "ens0003",
+"lesson": "en01",
+"ru": "Она дома.",
+"correct": "She is at home.",
+"alternatives": [],
+"extra": [
+"am",
+"in"
+]
+},
+{
+"id": "ens0004",
+"lesson": "en01",
+"ru": "Мы счастливы.",
+"correct": "We are happy.",
+"alternatives": [],
+"extra": [
+"is",
+"am"
+]
+},
+{
+"id": "ens0005",
+"lesson": "en01",
+"ru": "Они мои друзья.",
+"correct": "They are my friends.",
+"alternatives": [],
+"extra": [
+"is",
+"me"
+]
+},
+{
+"id": "ens0006",
+"lesson": "en01",
+"ru": "Ты мой друг.",
+"correct": "You are my friend.",
+"alternatives": [],
+"extra": [
+"is",
+"am"
+]
+},
+{
+"id": "ens0007",
+"lesson": "en01",
+"ru": "Это мой дом.",
+"correct": "This is my house.",
+"alternatives": [],
+"extra": [
+"are",
+"these"
+]
+},
+{
+"id": "ens0008",
+"lesson": "en01",
+"ru": "Я устала.",
+"correct": "I am tired.",
+"alternatives": [],
+"extra": [
+"is",
+"are"
+]
+},
+{
+"id": "ens0009",
+"lesson": "en01",
+"ru": "Кофе горячий.",
+"correct": "The coffee is hot.",
+"alternatives": [],
+"extra": [
+"are",
+"am"
+]
+},
+{
+"id": "ens0010",
+"lesson": "en01",
+"ru": "Вода холодная.",
+"correct": "The water is cold.",
+"alternatives": [],
+"extra": [
+"are",
+"hot"
+]
+},
+{
+"id": "ens0011",
+"lesson": "en01",
+"ru": "Моя мама — учительница.",
+"correct": "My mother is a teacher.",
+"alternatives": [],
+"extra": [
+"are",
+"am"
+]
+},
+{
+"id": "ens0012",
+"lesson": "en01",
+"ru": "Мой брат высокий.",
+"correct": "My brother is tall.",
+"alternatives": [],
+"extra": [
+"are",
+"am"
+]
+},
+{
+"id": "ens0013",
+"lesson": "en01",
+"ru": "Моя сестра молодая.",
+"correct": "My sister is young.",
+"alternatives": [],
+"extra": [
+"old",
+"are"
+]
+},
+{
+"id": "ens0014",
+"lesson": "en01",
+"ru": "Кошка чёрная.",
+"correct": "The cat is black.",
+"alternatives": [],
+"extra": [
+"are",
+"white"
+]
+},
+{
+"id": "ens0015",
+"lesson": "en01",
+"ru": "Мы в парке.",
+"correct": "We are in the park.",
+"alternatives": [],
+"extra": [
+"is",
+"on"
+]
+},
+{
+"id": "ens0016",
+"lesson": "en01",
+"ru": "Мне двадцать лет.",
+"correct": "I am twenty years old.",
+"alternatives": [],
+"extra": [
+"is",
+"have"
+]
+},
+{
+"id": "ens0017",
+"lesson": "en01",
+"ru": "Мой папа дома.",
+"correct": "My dad is at home.",
+"alternatives": [],
+"extra": [
+"are",
+"in"
+]
+},
+{
+"id": "ens0018",
+"lesson": "en01",
+"ru": "Суп очень хороший.",
+"correct": "The soup is very good.",
+"alternatives": [],
+"extra": [
+"are",
+"bad"
+]
+},
+{
+"id": "ens0019",
+"lesson": "en01",
+"ru": "Комната маленькая.",
+"correct": "The room is small.",
+"alternatives": [],
+"extra": [
+"big",
+"are"
+]
+},
+{
+"id": "ens0020",
+"lesson": "en01",
+"ru": "Дети в школе.",
+"correct": "The children are at school.",
+"alternatives": [],
+"extra": [
+"is",
+"home"
+]
+},
+{
+"id": "ens0021",
+"lesson": "en01",
+"ru": "Я из России.",
+"correct": "I am from Russia.",
+"alternatives": [],
+"extra": [
+"is",
+"to"
+]
+},
+{
+"id": "ens0022",
+"lesson": "en01",
+"ru": "Это моя подруга Анна.",
+"correct": "This is my friend Anna.",
+"alternatives": [],
+"extra": [
+"are",
+"these"
+]
+},
+{
+"id": "ens0023",
+"lesson": "en01",
+"ru": "Хлеб на столе.",
+"correct": "The bread is on the table.",
+"alternatives": [],
+"extra": [
+"are",
+"in"
+]
+},
+{
+"id": "ens0024",
+"lesson": "en01",
+"ru": "Ключи на столе.",
+"correct": "The keys are on the table.",
+"alternatives": [],
+"extra": [
+"is",
+"in"
+]
+},
+{
+"id": "ens0025",
+"lesson": "en01",
+"ru": "Яблоки сладкие.",
+"correct": "The apples are sweet.",
+"alternatives": [],
+"extra": [
+"is",
+"red"
+]
+},
+{
+"id": "ens0026",
+"lesson": "en01",
+"ru": "Я голодна.",
+"correct": "I am hungry.",
+"alternatives": [],
+"extra": [
+"is",
+"are"
+]
+},
+{
+"id": "ens0027",
+"lesson": "en01",
+"ru": "Сегодня понедельник.",
+"correct": "Today is Monday.",
+"alternatives": [],
+"extra": [
+"are",
+"Sunday"
+]
+},
+{
+"id": "ens0028",
+"lesson": "en01",
+"ru": "Мой телефон в сумке.",
+"correct": "My phone is in my bag.",
+"alternatives": [],
+"extra": [
+"are",
+"on"
+]
+},
+{
+"id": "ens0029",
+"lesson": "en01",
+"ru": "Мы готовы.",
+"correct": "We are ready.",
+"alternatives": [],
+"extra": [
+"is",
+"am"
+]
+},
+{
+"id": "ens0030",
+"lesson": "en01",
+"ru": "Чай горячий.",
+"correct": "The tea is hot.",
+"alternatives": [],
+"extra": [
+"cold",
+"are"
+]
+},
+{
+"id": "ens0031",
+"lesson": "en02",
+"ru": "Это моя сумка.",
+"correct": "This is my bag.",
+"alternatives": [],
+"extra": [
+"me",
+"I"
+]
+},
+{
+"id": "ens0032",
+"lesson": "en02",
+"ru": "Его машина красная.",
+"correct": "His car is red.",
+"alternatives": [],
+"extra": [
+"he",
+"him"
+]
+},
+{
+"id": "ens0033",
+"lesson": "en02",
+"ru": "Её кошка белая.",
+"correct": "Her cat is white.",
+"alternatives": [],
+"extra": [
+"she",
+"hers"
+]
+},
+{
+"id": "ens0034",
+"lesson": "en02",
+"ru": "Наш дом большой.",
+"correct": "Our house is big.",
+"alternatives": [],
+"extra": [
+"we",
+"us"
+]
+},
+{
+"id": "ens0035",
+"lesson": "en02",
+"ru": "Их собака маленькая.",
+"correct": "Their dog is small.",
+"alternatives": [],
+"extra": [
+"they",
+"them"
+]
+},
+{
+"id": "ens0036",
+"lesson": "en02",
+"ru": "Как тебя зовут?",
+"correct": "What is your name?",
+"alternatives": [],
+"extra": [
+"you",
+"are"
+]
+},
+{
+"id": "ens0037",
+"lesson": "en02",
+"ru": "Меня зовут Анна.",
+"correct": "My name is Anna.",
+"alternatives": [],
+"extra": [
+"I",
+"me"
+]
+},
+{
+"id": "ens0038",
+"lesson": "en02",
+"ru": "Я тебя люблю.",
+"correct": "I love you.",
+"alternatives": [],
+"extra": [
+"your",
+"me"
+]
+},
+{
+"id": "ens0039",
+"lesson": "en02",
+"ru": "Он меня знает.",
+"correct": "He knows me.",
+"alternatives": [],
+"extra": [
+"my",
+"I"
+]
+},
+{
+"id": "ens0040",
+"lesson": "en02",
+"ru": "Позвони мне.",
+"correct": "Call me.",
+"alternatives": [],
+"extra": [
+"my",
+"I"
+]
+},
+{
+"id": "ens0041",
+"lesson": "en02",
+"ru": "Я его вижу.",
+"correct": "I see him.",
+"alternatives": [],
+"extra": [
+"his",
+"he"
+]
+},
+{
+"id": "ens0042",
+"lesson": "en02",
+"ru": "Мы её любим.",
+"correct": "We love her.",
+"alternatives": [],
+"extra": [
+"she",
+"our"
+]
+},
+{
+"id": "ens0043",
+"lesson": "en02",
+"ru": "Помоги нам, пожалуйста.",
+"correct": "Help us, please.",
+"alternatives": [],
+"extra": [
+"our",
+"we"
+]
+},
+{
+"id": "ens0044",
+"lesson": "en02",
+"ru": "Я их знаю.",
+"correct": "I know them.",
+"alternatives": [],
+"extra": [
+"their",
+"they"
+]
+},
+{
+"id": "ens0045",
+"lesson": "en02",
+"ru": "Это твой телефон?",
+"correct": "Is this your phone?",
+"alternatives": [],
+"extra": [
+"you",
+"my"
+]
+},
+{
+"id": "ens0046",
+"lesson": "en02",
+"ru": "Это наши дети.",
+"correct": "These are our children.",
+"alternatives": [],
+"extra": [
+"us",
+"this"
+]
+},
+{
+"id": "ens0047",
+"lesson": "en02",
+"ru": "Она моя сестра.",
+"correct": "She is my sister.",
+"alternatives": [],
+"extra": [
+"her",
+"me"
+]
+},
+{
+"id": "ens0048",
+"lesson": "en02",
+"ru": "Они наши соседи.",
+"correct": "They are our neighbours.",
+"alternatives": [],
+"extra": [
+"us",
+"them"
+]
+},
+{
+"id": "ens0049",
+"lesson": "en02",
+"ru": "Это его брат.",
+"correct": "This is his brother.",
+"alternatives": [],
+"extra": [
+"he",
+"him"
+]
+},
+{
+"id": "ens0050",
+"lesson": "en02",
+"ru": "Её мама — врач.",
+"correct": "Her mother is a doctor.",
+"alternatives": [],
+"extra": [
+"she",
+"his"
+]
+},
+{
+"id": "ens0051",
+"lesson": "en02",
+"ru": "Твоя комната красивая.",
+"correct": "Your room is beautiful.",
+"alternatives": [],
+"extra": [
+"you",
+"my"
+]
+},
+{
+"id": "ens0052",
+"lesson": "en02",
+"ru": "Он мой муж.",
+"correct": "He is my husband.",
+"alternatives": [],
+"extra": [
+"his",
+"me"
+]
+},
+{
+"id": "ens0053",
+"lesson": "en02",
+"ru": "Мы тебя видим.",
+"correct": "We see you.",
+"alternatives": [],
+"extra": [
+"your",
+"our"
+]
+},
+{
+"id": "ens0054",
+"lesson": "en02",
+"ru": "Это для тебя.",
+"correct": "This is for you.",
+"alternatives": [],
+"extra": [
+"your",
+"me"
+]
+},
+{
+"id": "ens0055",
+"lesson": "en02",
+"ru": "Иди со мной.",
+"correct": "Come with me.",
+"alternatives": [],
+"extra": [
+"my",
+"I"
+]
+},
+{
+"id": "ens0056",
+"lesson": "en02",
+"ru": "Он сидит с нами.",
+"correct": "He sits with us.",
+"alternatives": [],
+"extra": [
+"our",
+"we"
+]
+},
+{
+"id": "ens0057",
+"lesson": "en02",
+"ru": "Мне нравится их сад.",
+"correct": "I like their garden.",
+"alternatives": [],
+"extra": [
+"they",
+"them"
+]
+},
+{
+"id": "ens0058",
+"lesson": "en02",
+"ru": "Мы знаем её имя.",
+"correct": "We know her name.",
+"alternatives": [],
+"extra": [
+"she",
+"his"
+]
+},
+{
+"id": "ens0059",
+"lesson": "en02",
+"ru": "Это мои ключи.",
+"correct": "These are my keys.",
+"alternatives": [],
+"extra": [
+"me",
+"this"
+]
+},
+{
+"id": "ens0060",
+"lesson": "en02",
+"ru": "Они любят свою собаку.",
+"correct": "They love their dog.",
+"alternatives": [],
+"extra": [
+"them",
+"there"
+]
+},
+{
+"id": "ens0061",
+"lesson": "en03",
+"ru": "У меня есть кошка.",
+"correct": "I have a cat.",
+"alternatives": [],
+"extra": [
+"the",
+"an"
+]
+},
+{
+"id": "ens0062",
+"lesson": "en03",
+"ru": "У меня есть собака. Собака большая.",
+"correct": "I have a dog. The dog is big.",
+"alternatives": [],
+"extra": [
+"an",
+"are"
+]
+},
+{
+"id": "ens0063",
+"lesson": "en03",
+"ru": "Он ест яблоко.",
+"correct": "He eats an apple.",
+"alternatives": [],
+"extra": [
+"a",
+"the"
+]
+},
+{
+"id": "ens0064",
+"lesson": "en03",
+"ru": "Она учительница.",
+"correct": "She is a teacher.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0065",
+"lesson": "en03",
+"ru": "Это яйцо.",
+"correct": "This is an egg.",
+"alternatives": [],
+"extra": [
+"a",
+"the"
+]
+},
+{
+"id": "ens0066",
+"lesson": "en03",
+"ru": "Закрой дверь, пожалуйста.",
+"correct": "Close the door, please.",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0067",
+"lesson": "en03",
+"ru": "Солнце жаркое.",
+"correct": "The sun is hot.",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0068",
+"lesson": "en03",
+"ru": "Я хочу банан.",
+"correct": "I want a banana.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0069",
+"lesson": "en03",
+"ru": "Мне нужен зонт.",
+"correct": "I need an umbrella.",
+"alternatives": [],
+"extra": [
+"a",
+"the"
+]
+},
+{
+"id": "ens0070",
+"lesson": "en03",
+"ru": "Открой окно.",
+"correct": "Open the window.",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0071",
+"lesson": "en03",
+"ru": "Мама на кухне.",
+"correct": "Mom is in the kitchen.",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0072",
+"lesson": "en03",
+"ru": "Он хороший человек.",
+"correct": "He is a good person.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0073",
+"lesson": "en03",
+"ru": "Это интересная книга.",
+"correct": "This is an interesting book.",
+"alternatives": [],
+"extra": [
+"a",
+"the"
+]
+},
+{
+"id": "ens0074",
+"lesson": "en03",
+"ru": "Где банк?",
+"correct": "Where is the bank?",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0075",
+"lesson": "en03",
+"ru": "Мы живём в маленьком доме.",
+"correct": "We live in a small house.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0076",
+"lesson": "en03",
+"ru": "Небо голубое.",
+"correct": "The sky is blue.",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0077",
+"lesson": "en03",
+"ru": "Я ем бутерброд на завтрак.",
+"correct": "I eat a sandwich for breakfast.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0078",
+"lesson": "en03",
+"ru": "Мой брат — водитель.",
+"correct": "My brother is a driver.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0079",
+"lesson": "en03",
+"ru": "У неё есть сын и дочь.",
+"correct": "She has a son and a daughter.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0080",
+"lesson": "en03",
+"ru": "Телевизор в гостиной.",
+"correct": "The TV is in the living room.",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0081",
+"lesson": "en03",
+"ru": "Он живёт в старом доме.",
+"correct": "He lives in an old house.",
+"alternatives": [],
+"extra": [
+"a",
+"the"
+]
+},
+{
+"id": "ens0082",
+"lesson": "en03",
+"ru": "Подожди минутку.",
+"correct": "Wait a minute.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0083",
+"lesson": "en03",
+"ru": "Это хорошая идея.",
+"correct": "It is a good idea.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0084",
+"lesson": "en03",
+"ru": "Передай соль, пожалуйста.",
+"correct": "Pass the salt, please.",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0085",
+"lesson": "en03",
+"ru": "Я вижу птицу.",
+"correct": "I see a bird.",
+"alternatives": [],
+"extra": [
+"an",
+"the"
+]
+},
+{
+"id": "ens0086",
+"lesson": "en03",
+"ru": "Луна красивая.",
+"correct": "The moon is beautiful.",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0087",
+"lesson": "en03",
+"ru": "Я вижу девочку. Девочка играет.",
+"correct": "I see a girl. The girl is playing.",
+"alternatives": [],
+"extra": [
+"an",
+"are"
+]
+},
+{
+"id": "ens0088",
+"lesson": "en03",
+"ru": "Возьми апельсин.",
+"correct": "Take an orange.",
+"alternatives": [],
+"extra": [
+"a",
+"the"
+]
+},
+{
+"id": "ens0089",
+"lesson": "en03",
+"ru": "Книга на столе.",
+"correct": "The book is on the table.",
+"alternatives": [],
+"extra": [
+"a",
+"an"
+]
+},
+{
+"id": "ens0090",
+"lesson": "en03",
+"ru": "Час — это шестьдесят минут.",
+"correct": "An hour is sixty minutes.",
+"alternatives": [],
+"extra": [
+"a",
+"the"
+]
+},
+{
+"id": "ens0091",
+"lesson": "en04",
+"ru": "Я живу в Варшаве.",
+"correct": "I live in Warsaw.",
+"alternatives": [],
+"extra": [
+"lives",
+"living"
+]
+},
+{
+"id": "ens0092",
+"lesson": "en04",
+"ru": "Он живёт в Лондоне.",
+"correct": "He lives in London.",
+"alternatives": [],
+"extra": [
+"live",
+"living"
+]
+},
+{
+"id": "ens0093",
+"lesson": "en04",
+"ru": "Я работаю в офисе.",
+"correct": "I work in an office.",
+"alternatives": [],
+"extra": [
+"works",
+"a"
+]
+},
+{
+"id": "ens0094",
+"lesson": "en04",
+"ru": "Она работает в больнице.",
+"correct": "She works in a hospital.",
+"alternatives": [],
+"extra": [
+"work",
+"an"
+]
+},
+{
+"id": "ens0095",
+"lesson": "en04",
+"ru": "Мы пьём кофе утром.",
+"correct": "We drink coffee in the morning.",
+"alternatives": [],
+"extra": [
+"drinks",
+"at"
+]
+},
+{
+"id": "ens0096",
+"lesson": "en04",
+"ru": "Он пьёт чай.",
+"correct": "He drinks tea.",
+"alternatives": [],
+"extra": [
+"drink",
+"drinking"
+]
+},
+{
+"id": "ens0097",
+"lesson": "en04",
+"ru": "Я люблю музыку.",
+"correct": "I like music.",
+"alternatives": [],
+"extra": [
+"likes",
+"the"
+]
+},
+{
+"id": "ens0098",
+"lesson": "en04",
+"ru": "Моя мама любит цветы.",
+"correct": "My mother likes flowers.",
+"alternatives": [],
+"extra": [
+"like",
+"flower"
+]
+},
+{
+"id": "ens0099",
+"lesson": "en04",
+"ru": "Они играют в футбол.",
+"correct": "They play football.",
+"alternatives": [],
+"extra": [
+"plays",
+"the"
+]
+},
+{
+"id": "ens0100",
+"lesson": "en04",
+"ru": "Мой брат играет на гитаре.",
+"correct": "My brother plays the guitar.",
+"alternatives": [],
+"extra": [
+"play",
+"a"
+]
+},
+{
+"id": "ens0101",
+"lesson": "en04",
+"ru": "Я встаю в семь.",
+"correct": "I get up at seven.",
+"alternatives": [],
+"extra": [
+"gets",
+"in"
+]
+},
+{
+"id": "ens0102",
+"lesson": "en04",
+"ru": "Она встаёт рано.",
+"correct": "She gets up early.",
+"alternatives": [],
+"extra": [
+"get",
+"late"
+]
+},
+{
+"id": "ens0103",
+"lesson": "en04",
+"ru": "Мы смотрим телевизор вечером.",
+"correct": "We watch TV in the evening.",
+"alternatives": [],
+"extra": [
+"watches",
+"at"
+]
+},
+{
+"id": "ens0104",
+"lesson": "en04",
+"ru": "Он читает газету каждый день.",
+"correct": "He reads the newspaper every day.",
+"alternatives": [],
+"extra": [
+"read",
+"all"
+]
+},
+{
+"id": "ens0105",
+"lesson": "en04",
+"ru": "Я говорю по-русски.",
+"correct": "I speak Russian.",
+"alternatives": [],
+"extra": [
+"speaks",
+"Polish"
+]
+},
+{
+"id": "ens0106",
+"lesson": "en04",
+"ru": "Она говорит по-английски.",
+"correct": "She speaks English.",
+"alternatives": [],
+"extra": [
+"speak",
+"Russian"
+]
+},
+{
+"id": "ens0107",
+"lesson": "en04",
+"ru": "Дети ходят в школу.",
+"correct": "Children go to school.",
+"alternatives": [],
+"extra": [
+"goes",
+"at"
+]
+},
+{
+"id": "ens0108",
+"lesson": "en04",
+"ru": "Мой папа ходит на работу пешком.",
+"correct": "My dad walks to work.",
+"alternatives": [],
+"extra": [
+"walk",
+"at"
+]
+},
+{
+"id": "ens0109",
+"lesson": "en04",
+"ru": "Мы обедаем в час.",
+"correct": "We have lunch at one.",
+"alternatives": [],
+"extra": [
+"has",
+"in"
+]
+},
+{
+"id": "ens0110",
+"lesson": "en04",
+"ru": "Она готовит ужин.",
+"correct": "She cooks dinner.",
+"alternatives": [],
+"extra": [
+"cook",
+"lunch"
+]
+},
+{
+"id": "ens0111",
+"lesson": "en04",
+"ru": "Я часто хожу в кино.",
+"correct": "I often go to the cinema.",
+"alternatives": [],
+"extra": [
+"goes",
+"never"
+]
+},
+{
+"id": "ens0112",
+"lesson": "en04",
+"ru": "Он всегда пьёт кофе.",
+"correct": "He always drinks coffee.",
+"alternatives": [],
+"extra": [
+"drink",
+"never"
+]
+},
+{
+"id": "ens0113",
+"lesson": "en04",
+"ru": "Мы живём вместе.",
+"correct": "We live together.",
+"alternatives": [],
+"extra": [
+"lives",
+"alone"
+]
+},
+{
+"id": "ens0114",
+"lesson": "en04",
+"ru": "Магазин открывается в восемь.",
+"correct": "The shop opens at eight.",
+"alternatives": [],
+"extra": [
+"open",
+"in"
+]
+},
+{
+"id": "ens0115",
+"lesson": "en04",
+"ru": "Поезд прибывает в шесть.",
+"correct": "The train arrives at six.",
+"alternatives": [],
+"extra": [
+"arrive",
+"on"
+]
+},
+{
+"id": "ens0116",
+"lesson": "en04",
+"ru": "Кошка спит весь день.",
+"correct": "The cat sleeps all day.",
+"alternatives": [],
+"extra": [
+"sleep",
+"every"
+]
+},
+{
+"id": "ens0117",
+"lesson": "en04",
+"ru": "Я учу английский.",
+"correct": "I learn English.",
+"alternatives": [],
+"extra": [
+"learns",
+"Polish"
+]
+},
+{
+"id": "ens0118",
+"lesson": "en04",
+"ru": "Она носит очки.",
+"correct": "She wears glasses.",
+"alternatives": [],
+"extra": [
+"wear",
+"glass"
+]
+},
+{
+"id": "ens0119",
+"lesson": "en04",
+"ru": "Мы любим путешествовать.",
+"correct": "We love to travel.",
+"alternatives": [],
+"extra": [
+"loves",
+"for"
+]
+},
+{
+"id": "ens0120",
+"lesson": "en04",
+"ru": "Он хорошо готовит.",
+"correct": "He cooks well.",
+"alternatives": [],
+"extra": [
+"cook",
+"good"
+]
+},
+{
+"id": "ens0121",
+"lesson": "en05",
+"ru": "Я не пью кофе.",
+"correct": "I don't drink coffee.",
+"alternatives": [],
+"extra": [
+"doesn't",
+"not"
+]
+},
+{
+"id": "ens0122",
+"lesson": "en05",
+"ru": "Он не ест мясо.",
+"correct": "He doesn't eat meat.",
+"alternatives": [],
+"extra": [
+"don't",
+"eats"
+]
+},
+{
+"id": "ens0123",
+"lesson": "en05",
+"ru": "Ты любишь чай?",
+"correct": "Do you like tea?",
+"alternatives": [],
+"extra": [
+"does",
+"likes"
+]
+},
+{
+"id": "ens0124",
+"lesson": "en05",
+"ru": "Она работает здесь?",
+"correct": "Does she work here?",
+"alternatives": [],
+"extra": [
+"do",
+"works"
+]
+},
+{
+"id": "ens0125",
+"lesson": "en05",
+"ru": "Где ты живёшь?",
+"correct": "Where do you live?",
+"alternatives": [],
+"extra": [
+"does",
+"lives"
+]
+},
+{
+"id": "ens0126",
+"lesson": "en05",
+"ru": "Что ты хочешь?",
+"correct": "What do you want?",
+"alternatives": [],
+"extra": [
+"does",
+"wants"
+]
+},
+{
+"id": "ens0127",
+"lesson": "en05",
+"ru": "Мы здесь не живём.",
+"correct": "We don't live here.",
+"alternatives": [],
+"extra": [
+"doesn't",
+"lives"
+]
+},
+{
+"id": "ens0128",
+"lesson": "en05",
+"ru": "Они не говорят по-польски.",
+"correct": "They don't speak Polish.",
+"alternatives": [],
+"extra": [
+"doesn't",
+"speaks"
+]
+},
+{
+"id": "ens0129",
+"lesson": "en05",
+"ru": "У тебя есть кошка?",
+"correct": "Do you have a cat?",
+"alternatives": [],
+"extra": [
+"does",
+"has"
+]
+},
+{
+"id": "ens0130",
+"lesson": "en05",
+"ru": "У неё есть брат?",
+"correct": "Does she have a brother?",
+"alternatives": [],
+"extra": [
+"do",
+"has"
+]
+},
+{
+"id": "ens0131",
+"lesson": "en05",
+"ru": "Я не знаю.",
+"correct": "I don't know.",
+"alternatives": [],
+"extra": [
+"doesn't",
+"not"
+]
+},
+{
+"id": "ens0132",
+"lesson": "en05",
+"ru": "Когда начинается фильм?",
+"correct": "When does the film start?",
+"alternatives": [],
+"extra": [
+"do",
+"starts"
+]
+},
+{
+"id": "ens0133",
+"lesson": "en05",
+"ru": "Ты говоришь по-английски?",
+"correct": "Do you speak English?",
+"alternatives": [],
+"extra": [
+"does",
+"speaks"
+]
+},
+{
+"id": "ens0134",
+"lesson": "en05",
+"ru": "Мой папа не пьёт пиво.",
+"correct": "My dad doesn't drink beer.",
+"alternatives": [],
+"extra": [
+"don't",
+"drinks"
+]
+},
+{
+"id": "ens0135",
+"lesson": "en05",
+"ru": "Почему ты не ешь?",
+"correct": "Why don't you eat?",
+"alternatives": [],
+"extra": [
+"doesn't",
+"eats"
+]
+},
+{
+"id": "ens0136",
+"lesson": "en05",
+"ru": "Сколько это стоит?",
+"correct": "How much does it cost?",
+"alternatives": [],
+"extra": [
+"do",
+"costs"
+]
+},
+{
+"id": "ens0137",
+"lesson": "en05",
+"ru": "Что это значит?",
+"correct": "What does it mean?",
+"alternatives": [],
+"extra": [
+"do",
+"means"
+]
+},
+{
+"id": "ens0138",
+"lesson": "en05",
+"ru": "Ты меня понимаешь?",
+"correct": "Do you understand me?",
+"alternatives": [],
+"extra": [
+"does",
+"my"
+]
+},
+{
+"id": "ens0139",
+"lesson": "en05",
+"ru": "Я не понимаю.",
+"correct": "I don't understand.",
+"alternatives": [],
+"extra": [
+"doesn't",
+"not"
+]
+},
+{
+"id": "ens0140",
+"lesson": "en05",
+"ru": "Она не любит холодную погоду.",
+"correct": "She doesn't like cold weather.",
+"alternatives": [],
+"extra": [
+"don't",
+"likes"
+]
+},
+{
+"id": "ens0141",
+"lesson": "en05",
+"ru": "Во сколько ты встаёшь?",
+"correct": "What time do you get up?",
+"alternatives": [],
+"extra": [
+"does",
+"gets"
+]
+},
+{
+"id": "ens0142",
+"lesson": "en05",
+"ru": "Мы не работаем в субботу.",
+"correct": "We don't work on Saturday.",
+"alternatives": [],
+"extra": [
+"doesn't",
+"in"
+]
+},
+{
+"id": "ens0143",
+"lesson": "en05",
+"ru": "Он тебя знает?",
+"correct": "Does he know you?",
+"alternatives": [],
+"extra": [
+"do",
+"knows"
+]
+},
+{
+"id": "ens0144",
+"lesson": "en05",
+"ru": "Ты пьёшь молоко?",
+"correct": "Do you drink milk?",
+"alternatives": [],
+"extra": [
+"does",
+"drinks"
+]
+},
+{
+"id": "ens0145",
+"lesson": "en05",
+"ru": "Где работает твой брат?",
+"correct": "Where does your brother work?",
+"alternatives": [],
+"extra": [
+"do",
+"works"
+]
+},
+{
+"id": "ens0146",
+"lesson": "en05",
+"ru": "Дети не любят суп.",
+"correct": "The children don't like soup.",
+"alternatives": [],
+"extra": [
+"doesn't",
+"likes"
+]
+},
+{
+"id": "ens0147",
+"lesson": "en05",
+"ru": "Я не помню его имя.",
+"correct": "I don't remember his name.",
+"alternatives": [],
+"extra": [
+"doesn't",
+"he"
+]
+},
+{
+"id": "ens0148",
+"lesson": "en05",
+"ru": "Ты сегодня свободна?",
+"correct": "Are you free today?",
+"alternatives": [],
+"extra": [
+"do",
+"is"
+]
+},
+{
+"id": "ens0149",
+"lesson": "en05",
+"ru": "Он не голоден.",
+"correct": "He is not hungry.",
+"alternatives": [],
+"extra": [
+"does",
+"don't"
+]
+},
+{
+"id": "ens0150",
+"lesson": "en05",
+"ru": "Это не моя сумка.",
+"correct": "This is not my bag.",
+"alternatives": [],
+"extra": [
+"don't",
+"does"
+]
+},
+{
+"id": "ens0151",
+"lesson": "en06",
+"ru": "В комнате есть кровать.",
+"correct": "There is a bed in the room.",
+"alternatives": [],
+"extra": [
+"are",
+"it"
+]
+},
+{
+"id": "ens0152",
+"lesson": "en06",
+"ru": "На столе книги.",
+"correct": "There are books on the table.",
+"alternatives": [],
+"extra": [
+"is",
+"it"
+]
+},
+{
+"id": "ens0153",
+"lesson": "en06",
+"ru": "В холодильнике есть молоко.",
+"correct": "There is milk in the fridge.",
+"alternatives": [],
+"extra": [
+"are",
+"a"
+]
+},
+{
+"id": "ens0154",
+"lesson": "en06",
+"ru": "В парке много людей.",
+"correct": "There are many people in the park.",
+"alternatives": [],
+"extra": [
+"is",
+"much"
+]
+},
+{
+"id": "ens0155",
+"lesson": "en06",
+"ru": "На этой улице есть банк.",
+"correct": "There is a bank on this street.",
+"alternatives": [],
+"extra": [
+"are",
+"the"
+]
+},
+{
+"id": "ens0156",
+"lesson": "en06",
+"ru": "В нашем городе есть музей.",
+"correct": "There is a museum in our town.",
+"alternatives": [],
+"extra": [
+"are",
+"we"
+]
+},
+{
+"id": "ens0157",
+"lesson": "en06",
+"ru": "В саду есть цветы.",
+"correct": "There are flowers in the garden.",
+"alternatives": [],
+"extra": [
+"is",
+"a"
+]
+},
+{
+"id": "ens0158",
+"lesson": "en06",
+"ru": "Здесь есть кафе?",
+"correct": "Is there a cafe here?",
+"alternatives": [],
+"extra": [
+"are",
+"it"
+]
+},
+{
+"id": "ens0159",
+"lesson": "en06",
+"ru": "Здесь есть туалет?",
+"correct": "Is there a toilet here?",
+"alternatives": [],
+"extra": [
+"are",
+"they"
+]
+},
+{
+"id": "ens0160",
+"lesson": "en06",
+"ru": "На стене картина.",
+"correct": "There is a picture on the wall.",
+"alternatives": [],
+"extra": [
+"are",
+"in"
+]
+},
+{
+"id": "ens0161",
+"lesson": "en06",
+"ru": "В классе двенадцать студентов.",
+"correct": "There are twelve students in the class.",
+"alternatives": [],
+"extra": [
+"is",
+"a"
+]
+},
+{
+"id": "ens0162",
+"lesson": "en06",
+"ru": "В холодильнике нет воды.",
+"correct": "There is no water in the fridge.",
+"alternatives": [],
+"extra": [
+"are",
+"not"
+]
+},
+{
+"id": "ens0163",
+"lesson": "en06",
+"ru": "В комнате нет стульев.",
+"correct": "There are no chairs in the room.",
+"alternatives": [],
+"extra": [
+"is",
+"not"
+]
+},
+{
+"id": "ens0164",
+"lesson": "en06",
+"ru": "В сумке есть ключи?",
+"correct": "Are there keys in the bag?",
+"alternatives": [],
+"extra": [
+"is",
+"a"
+]
+},
+{
+"id": "ens0165",
+"lesson": "en06",
+"ru": "На столе есть ручка.",
+"correct": "There is a pen on the table.",
+"alternatives": [],
+"extra": [
+"are",
+"under"
+]
+},
+{
+"id": "ens0166",
+"lesson": "en06",
+"ru": "Под кроватью кошка.",
+"correct": "There is a cat under the bed.",
+"alternatives": [],
+"extra": [
+"are",
+"on"
+]
+},
+{
+"id": "ens0167",
+"lesson": "en06",
+"ru": "В моей квартире две комнаты.",
+"correct": "There are two rooms in my flat.",
+"alternatives": [],
+"extra": [
+"is",
+"room"
+]
+},
+{
+"id": "ens0168",
+"lesson": "en06",
+"ru": "Рядом с домом есть парк.",
+"correct": "There is a park next to the house.",
+"alternatives": [],
+"extra": [
+"are",
+"behind"
+]
+},
+{
+"id": "ens0169",
+"lesson": "en06",
+"ru": "В городе много машин.",
+"correct": "There are many cars in the city.",
+"alternatives": [],
+"extra": [
+"is",
+"much"
+]
+},
+{
+"id": "ens0170",
+"lesson": "en06",
+"ru": "В лесу есть медведи.",
+"correct": "There are bears in the forest.",
+"alternatives": [],
+"extra": [
+"is",
+"bear"
+]
+},
+{
+"id": "ens0171",
+"lesson": "en06",
+"ru": "В небе облако.",
+"correct": "There is a cloud in the sky.",
+"alternatives": [],
+"extra": [
+"are",
+"sun"
+]
+},
+{
+"id": "ens0172",
+"lesson": "en06",
+"ru": "Есть проблема.",
+"correct": "There is a problem.",
+"alternatives": [],
+"extra": [
+"are",
+"it"
+]
+},
+{
+"id": "ens0173",
+"lesson": "en06",
+"ru": "На полке нет книг.",
+"correct": "There are no books on the shelf.",
+"alternatives": [],
+"extra": [
+"is",
+"any"
+]
+},
+{
+"id": "ens0174",
+"lesson": "en06",
+"ru": "На кухне есть стол и четыре стула.",
+"correct": "There is a table and four chairs in the kitchen.",
+"alternatives": [],
+"extra": [
+"are",
+"some"
+]
+},
+{
+"id": "ens0175",
+"lesson": "en06",
+"ru": "В этой квартире есть балкон?",
+"correct": "Is there a balcony in this flat?",
+"alternatives": [],
+"extra": [
+"are",
+"it"
+]
+},
+{
+"id": "ens0176",
+"lesson": "en06",
+"ru": "В автобусе много людей.",
+"correct": "There are a lot of people on the bus.",
+"alternatives": [],
+"extra": [
+"is",
+"many"
+]
+},
+{
+"id": "ens0177",
+"lesson": "en06",
+"ru": "В моей сумке есть яблоко.",
+"correct": "There is an apple in my bag.",
+"alternatives": [],
+"extra": [
+"are",
+"a"
+]
+},
+{
+"id": "ens0178",
+"lesson": "en06",
+"ru": "Возле школы есть магазин.",
+"correct": "There is a shop near the school.",
+"alternatives": [],
+"extra": [
+"are",
+"far"
+]
+},
+{
+"id": "ens0179",
+"lesson": "en06",
+"ru": "За домом есть гараж.",
+"correct": "There is a garage behind the house.",
+"alternatives": [],
+"extra": [
+"are",
+"under"
+]
+},
+{
+"id": "ens0180",
+"lesson": "en06",
+"ru": "В чае есть сахар?",
+"correct": "Is there sugar in the tea?",
+"alternatives": [],
+"extra": [
+"are",
+"a"
+]
+},
+{
+"id": "ens0181",
+"lesson": "en07",
+"ru": "Я умею плавать.",
+"correct": "I can swim.",
+"alternatives": [],
+"extra": [
+"swims",
+"can't"
+]
+},
+{
+"id": "ens0182",
+"lesson": "en07",
+"ru": "Она умеет водить машину.",
+"correct": "She can drive a car.",
+"alternatives": [],
+"extra": [
+"drives",
+"cans"
+]
+},
+{
+"id": "ens0183",
+"lesson": "en07",
+"ru": "Ты можешь мне помочь?",
+"correct": "Can you help me?",
+"alternatives": [],
+"extra": [
+"my",
+"helps"
+]
+},
+{
+"id": "ens0184",
+"lesson": "en07",
+"ru": "Я не могу найти свой телефон.",
+"correct": "I can't find my phone.",
+"alternatives": [],
+"extra": [
+"can",
+"me"
+]
+},
+{
+"id": "ens0185",
+"lesson": "en07",
+"ru": "Мы можем пойти в кино.",
+"correct": "We can go to the cinema.",
+"alternatives": [],
+"extra": [
+"going",
+"can't"
+]
+},
+{
+"id": "ens0186",
+"lesson": "en07",
+"ru": "Он не умеет готовить.",
+"correct": "He can't cook.",
+"alternatives": [],
+"extra": [
+"cooks",
+"can"
+]
+},
+{
+"id": "ens0187",
+"lesson": "en07",
+"ru": "Можно мне чашку чая?",
+"correct": "Can I have a cup of tea?",
+"alternatives": [],
+"extra": [
+"has",
+"the"
+]
+},
+{
+"id": "ens0188",
+"lesson": "en07",
+"ru": "Ты умеешь танцевать?",
+"correct": "Can you dance?",
+"alternatives": [],
+"extra": [
+"dances",
+"do"
+]
+},
+{
+"id": "ens0189",
+"lesson": "en07",
+"ru": "Моя дочь умеет читать.",
+"correct": "My daughter can read.",
+"alternatives": [],
+"extra": [
+"reads",
+"can't"
+]
+},
+{
+"id": "ens0190",
+"lesson": "en07",
+"ru": "Я не могу прийти завтра.",
+"correct": "I can't come tomorrow.",
+"alternatives": [],
+"extra": [
+"comes",
+"yesterday"
+]
+},
+{
+"id": "ens0191",
+"lesson": "en07",
+"ru": "Мы можем поговорить позже?",
+"correct": "Can we talk later?",
+"alternatives": [],
+"extra": [
+"talks",
+"now"
+]
+},
+{
+"id": "ens0192",
+"lesson": "en07",
+"ru": "Можно я открою окно?",
+"correct": "Can I open the window?",
+"alternatives": [],
+"extra": [
+"opens",
+"door"
+]
+},
+{
+"id": "ens0193",
+"lesson": "en07",
+"ru": "Она умеет очень хорошо петь.",
+"correct": "She can sing very well.",
+"alternatives": [],
+"extra": [
+"sings",
+"good"
+]
+},
+{
+"id": "ens0194",
+"lesson": "en07",
+"ru": "Кошка умеет высоко прыгать.",
+"correct": "The cat can jump high.",
+"alternatives": [],
+"extra": [
+"jumps",
+"tall"
+]
+},
+{
+"id": "ens0195",
+"lesson": "en07",
+"ru": "Я тебя не слышу.",
+"correct": "I can't hear you.",
+"alternatives": [],
+"extra": [
+"can",
+"your"
+]
+},
+{
+"id": "ens0196",
+"lesson": "en07",
+"ru": "Ты меня видишь?",
+"correct": "Can you see me?",
+"alternatives": [],
+"extra": [
+"sees",
+"my"
+]
+},
+{
+"id": "ens0197",
+"lesson": "en07",
+"ru": "Можно заплатить картой?",
+"correct": "Can I pay by card?",
+"alternatives": [],
+"extra": [
+"pays",
+"with"
+]
+},
+{
+"id": "ens0198",
+"lesson": "en07",
+"ru": "Мой брат умеет играть на гитаре.",
+"correct": "My brother can play the guitar.",
+"alternatives": [],
+"extra": [
+"plays",
+"can't"
+]
+},
+{
+"id": "ens0199",
+"lesson": "en07",
+"ru": "Они не могут прийти.",
+"correct": "They can't come.",
+"alternatives": [],
+"extra": [
+"comes",
+"can"
+]
+},
+{
+"id": "ens0200",
+"lesson": "en07",
+"ru": "Где я могу купить билет?",
+"correct": "Where can I buy a ticket?",
+"alternatives": [],
+"extra": [
+"buys",
+"the"
+]
+},
+{
+"id": "ens0201",
+"lesson": "en07",
+"ru": "Можешь говорить медленно?",
+"correct": "Can you speak slowly?",
+"alternatives": [],
+"extra": [
+"speaks",
+"slow"
+]
+},
+{
+"id": "ens0202",
+"lesson": "en07",
+"ru": "Можно тебя спросить?",
+"correct": "Can I ask you?",
+"alternatives": [],
+"extra": [
+"asks",
+"your"
+]
+},
+{
+"id": "ens0203",
+"lesson": "en07",
+"ru": "Мы не можем ждать.",
+"correct": "We can't wait.",
+"alternatives": [],
+"extra": [
+"waits",
+"can"
+]
+},
+{
+"id": "ens0204",
+"lesson": "en07",
+"ru": "Можешь закрыть дверь?",
+"correct": "Can you close the door?",
+"alternatives": [],
+"extra": [
+"closes",
+"window"
+]
+},
+{
+"id": "ens0205",
+"lesson": "en07",
+"ru": "Она не умеет плавать.",
+"correct": "She can't swim.",
+"alternatives": [],
+"extra": [
+"swims",
+"can"
+]
+},
+{
+"id": "ens0206",
+"lesson": "en07",
+"ru": "Можно мне воды?",
+"correct": "Can I have some water?",
+"alternatives": [],
+"extra": [
+"has",
+"a"
+]
+},
+{
+"id": "ens0207",
+"lesson": "en07",
+"ru": "Я могу тебе помочь.",
+"correct": "I can help you.",
+"alternatives": [],
+"extra": [
+"helps",
+"your"
+]
+},
+{
+"id": "ens0208",
+"lesson": "en07",
+"ru": "Можно нам здесь сесть?",
+"correct": "Can we sit here?",
+"alternatives": [],
+"extra": [
+"sits",
+"there"
+]
+},
+{
+"id": "ens0209",
+"lesson": "en07",
+"ru": "Я немного говорю по-польски.",
+"correct": "I can speak a little Polish.",
+"alternatives": [],
+"extra": [
+"speaks",
+"English"
+]
+},
+{
+"id": "ens0210",
+"lesson": "en07",
+"ru": "Он может прийти в пять.",
+"correct": "He can come at five.",
+"alternatives": [],
+"extra": [
+"comes",
+"in"
+]
+},
+{
+"id": "ens0211",
+"lesson": "en08",
+"ru": "Я читаю книгу.",
+"correct": "I am reading a book.",
+"alternatives": [],
+"extra": [
+"read",
+"is"
+]
+},
+{
+"id": "ens0212",
+"lesson": "en08",
+"ru": "Она спит.",
+"correct": "She is sleeping.",
+"alternatives": [],
+"extra": [
+"sleeps",
+"are"
+]
+},
+{
+"id": "ens0213",
+"lesson": "en08",
+"ru": "Мы смотрим фильм.",
+"correct": "We are watching a film.",
+"alternatives": [],
+"extra": [
+"watch",
+"is"
+]
+},
+{
+"id": "ens0214",
+"lesson": "en08",
+"ru": "Дети играют в парке.",
+"correct": "The children are playing in the park.",
+"alternatives": [],
+"extra": [
+"is",
+"play"
+]
+},
+{
+"id": "ens0215",
+"lesson": "en08",
+"ru": "Что ты делаешь?",
+"correct": "What are you doing?",
+"alternatives": [],
+"extra": [
+"is",
+"do"
+]
+},
+{
+"id": "ens0216",
+"lesson": "en08",
+"ru": "Он готовит ужин.",
+"correct": "He is cooking dinner.",
+"alternatives": [],
+"extra": [
+"cooks",
+"are"
+]
+},
+{
+"id": "ens0217",
+"lesson": "en08",
+"ru": "Идёт дождь.",
+"correct": "It is raining.",
+"alternatives": [],
+"extra": [
+"rains",
+"are"
+]
+},
+{
+"id": "ens0218",
+"lesson": "en08",
+"ru": "Я жду автобус.",
+"correct": "I am waiting for the bus.",
+"alternatives": [],
+"extra": [
+"wait",
+"is"
+]
+},
+{
+"id": "ens0219",
+"lesson": "en08",
+"ru": "Малыш плачет.",
+"correct": "The baby is crying.",
+"alternatives": [],
+"extra": [
+"cries",
+"are"
+]
+},
+{
+"id": "ens0220",
+"lesson": "en08",
+"ru": "Мы едим пиццу.",
+"correct": "We are eating pizza.",
+"alternatives": [],
+"extra": [
+"eat",
+"is"
+]
+},
+{
+"id": "ens0221",
+"lesson": "en08",
+"ru": "Ты меня слушаешь?",
+"correct": "Are you listening to me?",
+"alternatives": [],
+"extra": [
+"is",
+"listen"
+]
+},
+{
+"id": "ens0222",
+"lesson": "en08",
+"ru": "Она говорит по телефону.",
+"correct": "She is talking on the phone.",
+"alternatives": [],
+"extra": [
+"talks",
+"are"
+]
+},
+{
+"id": "ens0223",
+"lesson": "en08",
+"ru": "Я сегодня не работаю.",
+"correct": "I am not working today.",
+"alternatives": [],
+"extra": [
+"work",
+"is"
+]
+},
+{
+"id": "ens0224",
+"lesson": "en08",
+"ru": "Он ведёт машину.",
+"correct": "He is driving the car.",
+"alternatives": [],
+"extra": [
+"drives",
+"are"
+]
+},
+{
+"id": "ens0225",
+"lesson": "en08",
+"ru": "Куда ты идёшь?",
+"correct": "Where are you going?",
+"alternatives": [],
+"extra": [
+"is",
+"go"
+]
+},
+{
+"id": "ens0226",
+"lesson": "en08",
+"ru": "Мама убирает кухню.",
+"correct": "Mom is cleaning the kitchen.",
+"alternatives": [],
+"extra": [
+"cleans",
+"are"
+]
+},
+{
+"id": "ens0227",
+"lesson": "en08",
+"ru": "Мы учим польский.",
+"correct": "We are learning Polish.",
+"alternatives": [],
+"extra": [
+"learn",
+"is"
+]
+},
+{
+"id": "ens0228",
+"lesson": "en08",
+"ru": "Почему ты смеёшься?",
+"correct": "Why are you laughing?",
+"alternatives": [],
+"extra": [
+"is",
+"laugh"
+]
+},
+{
+"id": "ens0229",
+"lesson": "en08",
+"ru": "Кошка пьёт молоко.",
+"correct": "The cat is drinking milk.",
+"alternatives": [],
+"extra": [
+"drinks",
+"are"
+]
+},
+{
+"id": "ens0230",
+"lesson": "en08",
+"ru": "Я ищу свои ключи.",
+"correct": "I am looking for my keys.",
+"alternatives": [],
+"extra": [
+"look",
+"is"
+]
+},
+{
+"id": "ens0231",
+"lesson": "en08",
+"ru": "Они танцуют.",
+"correct": "They are dancing.",
+"alternatives": [],
+"extra": [
+"dance",
+"is"
+]
+},
+{
+"id": "ens0232",
+"lesson": "en08",
+"ru": "Она в красном платье.",
+"correct": "She is wearing a red dress.",
+"alternatives": [],
+"extra": [
+"wears",
+"are"
+]
+},
+{
+"id": "ens0233",
+"lesson": "en08",
+"ru": "Мы сидим в кафе.",
+"correct": "We are sitting in a cafe.",
+"alternatives": [],
+"extra": [
+"sit",
+"is"
+]
+},
+{
+"id": "ens0234",
+"lesson": "en08",
+"ru": "Папа читает газету.",
+"correct": "Dad is reading the newspaper.",
+"alternatives": [],
+"extra": [
+"reads",
+"are"
+]
+},
+{
+"id": "ens0235",
+"lesson": "en08",
+"ru": "Я пишу письмо.",
+"correct": "I am writing a letter.",
+"alternatives": [],
+"extra": [
+"write",
+"is"
+]
+},
+{
+"id": "ens0236",
+"lesson": "en08",
+"ru": "Ты спишь?",
+"correct": "Are you sleeping?",
+"alternatives": [],
+"extra": [
+"is",
+"sleep"
+]
+},
+{
+"id": "ens0237",
+"lesson": "en08",
+"ru": "Он не слушает.",
+"correct": "He is not listening.",
+"alternatives": [],
+"extra": [
+"listens",
+"are"
+]
+},
+{
+"id": "ens0238",
+"lesson": "en08",
+"ru": "Я сейчас пью кофе.",
+"correct": "I am drinking coffee now.",
+"alternatives": [],
+"extra": [
+"drink",
+"is"
+]
+},
+{
+"id": "ens0239",
+"lesson": "en08",
+"ru": "Мы тебя ждём.",
+"correct": "We are waiting for you.",
+"alternatives": [],
+"extra": [
+"wait",
+"is"
+]
+},
+{
+"id": "ens0240",
+"lesson": "en08",
+"ru": "Птица поёт.",
+"correct": "A bird is singing.",
+"alternatives": [],
+"extra": [
+"sings",
+"are"
+]
+},
+{
+"id": "ens0241",
+"lesson": "en09",
+"ru": "Вчера я была дома.",
+"correct": "Yesterday I was at home.",
+"alternatives": [
+"I was at home yesterday."
+],
+"extra": [
+"am",
+"were"
+]
+},
+{
+"id": "ens0242",
+"lesson": "en09",
+"ru": "Мы были в Париже.",
+"correct": "We were in Paris.",
+"alternatives": [],
+"extra": [
+"was",
+"are"
+]
+},
+{
+"id": "ens0243",
+"lesson": "en09",
+"ru": "Он вчера работал.",
+"correct": "He worked yesterday.",
+"alternatives": [
+"Yesterday he worked."
+],
+"extra": [
+"works",
+"tomorrow"
+]
+},
+{
+"id": "ens0244",
+"lesson": "en09",
+"ru": "Я посмотрела фильм.",
+"correct": "I watched a film.",
+"alternatives": [],
+"extra": [
+"watch",
+"watches"
+]
+},
+{
+"id": "ens0245",
+"lesson": "en09",
+"ru": "Она приготовила ужин.",
+"correct": "She cooked dinner.",
+"alternatives": [],
+"extra": [
+"cooks",
+"cook"
+]
+},
+{
+"id": "ens0246",
+"lesson": "en09",
+"ru": "Мы играли в футбол.",
+"correct": "We played football.",
+"alternatives": [],
+"extra": [
+"play",
+"plays"
+]
+},
+{
+"id": "ens0247",
+"lesson": "en09",
+"ru": "Я пошла в магазин.",
+"correct": "I went to the shop.",
+"alternatives": [],
+"extra": [
+"go",
+"goes"
+]
+},
+{
+"id": "ens0248",
+"lesson": "en09",
+"ru": "Он купил новую машину.",
+"correct": "He bought a new car.",
+"alternatives": [],
+"extra": [
+"buys",
+"buy"
+]
+},
+{
+"id": "ens0249",
+"lesson": "en09",
+"ru": "Мы ели пиццу.",
+"correct": "We ate pizza.",
+"alternatives": [],
+"extra": [
+"eat",
+"eats"
+]
+},
+{
+"id": "ens0250",
+"lesson": "en09",
+"ru": "Я видела твою сестру.",
+"correct": "I saw your sister.",
+"alternatives": [],
+"extra": [
+"see",
+"sees"
+]
+},
+{
+"id": "ens0251",
+"lesson": "en09",
+"ru": "Она мне позвонила.",
+"correct": "She called me.",
+"alternatives": [],
+"extra": [
+"calls",
+"call"
+]
+},
+{
+"id": "ens0252",
+"lesson": "en09",
+"ru": "Я не спала ночью.",
+"correct": "I didn't sleep at night.",
+"alternatives": [],
+"extra": [
+"don't",
+"slept"
+]
+},
+{
+"id": "ens0253",
+"lesson": "en09",
+"ru": "Ты видел Тома?",
+"correct": "Did you see Tom?",
+"alternatives": [],
+"extra": [
+"do",
+"saw"
+]
+},
+{
+"id": "ens0254",
+"lesson": "en09",
+"ru": "Что ты делала вчера?",
+"correct": "What did you do yesterday?",
+"alternatives": [],
+"extra": [
+"does",
+"done"
+]
+},
+{
+"id": "ens0255",
+"lesson": "en09",
+"ru": "Где ты была?",
+"correct": "Where were you?",
+"alternatives": [],
+"extra": [
+"was",
+"are"
+]
+},
+{
+"id": "ens0256",
+"lesson": "en09",
+"ru": "Было холодно.",
+"correct": "It was cold.",
+"alternatives": [],
+"extra": [
+"is",
+"were"
+]
+},
+{
+"id": "ens0257",
+"lesson": "en09",
+"ru": "Они приехали в шесть.",
+"correct": "They arrived at six.",
+"alternatives": [],
+"extra": [
+"arrive",
+"arrives"
+]
+},
+{
+"id": "ens0258",
+"lesson": "en09",
+"ru": "Я забыла свои ключи.",
+"correct": "I forgot my keys.",
+"alternatives": [],
+"extra": [
+"forget",
+"forgets"
+]
+},
+{
+"id": "ens0259",
+"lesson": "en09",
+"ru": "Мы танцевали всю ночь.",
+"correct": "We danced all night.",
+"alternatives": [],
+"extra": [
+"dance",
+"dances"
+]
+},
+{
+"id": "ens0260",
+"lesson": "en09",
+"ru": "Он не пришёл.",
+"correct": "He didn't come.",
+"alternatives": [],
+"extra": [
+"doesn't",
+"came"
+]
+},
+{
+"id": "ens0261",
+"lesson": "en09",
+"ru": "Я потеряла телефон.",
+"correct": "I lost my phone.",
+"alternatives": [],
+"extra": [
+"lose",
+"loses"
+]
+},
+{
+"id": "ens0262",
+"lesson": "en09",
+"ru": "Она прочитала эту книгу.",
+"correct": "She read this book.",
+"alternatives": [],
+"extra": [
+"reads",
+"these"
+]
+},
+{
+"id": "ens0263",
+"lesson": "en09",
+"ru": "Ты закрыл дверь?",
+"correct": "Did you close the door?",
+"alternatives": [],
+"extra": [
+"do",
+"closed"
+]
+},
+{
+"id": "ens0264",
+"lesson": "en09",
+"ru": "Мы встретились в парке.",
+"correct": "We met in the park.",
+"alternatives": [],
+"extra": [
+"meet",
+"meets"
+]
+},
+{
+"id": "ens0265",
+"lesson": "en09",
+"ru": "Я выпила чашку чая.",
+"correct": "I drank a cup of tea.",
+"alternatives": [],
+"extra": [
+"drink",
+"drinks"
+]
+},
+{
+"id": "ens0266",
+"lesson": "en09",
+"ru": "Он сказал «привет».",
+"correct": "He said hello.",
+"alternatives": [],
+"extra": [
+"says",
+"say"
+]
+},
+{
+"id": "ens0267",
+"lesson": "en09",
+"ru": "Мне понравился фильм.",
+"correct": "I liked the film.",
+"alternatives": [],
+"extra": [
+"like",
+"likes"
+]
+},
+{
+"id": "ens0268",
+"lesson": "en09",
+"ru": "Вчера шёл дождь.",
+"correct": "It rained yesterday.",
+"alternatives": [
+"Yesterday it rained."
+],
+"extra": [
+"rains",
+"tomorrow"
+]
+},
+{
+"id": "ens0269",
+"lesson": "en09",
+"ru": "Я написала письмо.",
+"correct": "I wrote a letter.",
+"alternatives": [],
+"extra": [
+"write",
+"writes"
+]
+},
+{
+"id": "ens0270",
+"lesson": "en09",
+"ru": "Мы были счастливы.",
+"correct": "We were happy.",
+"alternatives": [],
+"extra": [
+"was",
+"are"
+]
+},
+{
+"id": "ens0271",
+"lesson": "en10",
+"ru": "Я позвоню тебе завтра.",
+"correct": "I will call you tomorrow.",
+"alternatives": [
+"Tomorrow I will call you."
+],
+"extra": [
+"going",
+"yesterday"
+]
+},
+{
+"id": "ens0272",
+"lesson": "en10",
+"ru": "Завтра будет дождь.",
+"correct": "It will rain tomorrow.",
+"alternatives": [
+"Tomorrow it will rain."
+],
+"extra": [
+"is",
+"rains"
+]
+},
+{
+"id": "ens0273",
+"lesson": "en10",
+"ru": "Мы поедем на море.",
+"correct": "We will go to the sea.",
+"alternatives": [],
+"extra": [
+"going",
+"went"
+]
+},
+{
+"id": "ens0274",
+"lesson": "en10",
+"ru": "Я собираюсь купить новое платье.",
+"correct": "I am going to buy a new dress.",
+"alternatives": [],
+"extra": [
+"will",
+"bought"
+]
+},
+{
+"id": "ens0275",
+"lesson": "en10",
+"ru": "Он будет дома в шесть.",
+"correct": "He will be at home at six.",
+"alternatives": [],
+"extra": [
+"is",
+"going"
+]
+},
+{
+"id": "ens0276",
+"lesson": "en10",
+"ru": "Ты мне поможешь?",
+"correct": "Will you help me?",
+"alternatives": [],
+"extra": [
+"are",
+"helps"
+]
+},
+{
+"id": "ens0277",
+"lesson": "en10",
+"ru": "Я не забуду.",
+"correct": "I won't forget.",
+"alternatives": [],
+"extra": [
+"will",
+"forgot"
+]
+},
+{
+"id": "ens0278",
+"lesson": "en10",
+"ru": "Мы собираемся посмотреть фильм.",
+"correct": "We are going to watch a film.",
+"alternatives": [],
+"extra": [
+"will",
+"watched"
+]
+},
+{
+"id": "ens0279",
+"lesson": "en10",
+"ru": "Она будет врачом.",
+"correct": "She will be a doctor.",
+"alternatives": [],
+"extra": [
+"is",
+"going"
+]
+},
+{
+"id": "ens0280",
+"lesson": "en10",
+"ru": "Что ты собираешься делать?",
+"correct": "What are you going to do?",
+"alternatives": [],
+"extra": [
+"will",
+"does"
+]
+},
+{
+"id": "ens0281",
+"lesson": "en10",
+"ru": "Я тебе помогу.",
+"correct": "I will help you.",
+"alternatives": [],
+"extra": [
+"going",
+"helped"
+]
+},
+{
+"id": "ens0282",
+"lesson": "en10",
+"ru": "Они приедут завтра.",
+"correct": "They will come tomorrow.",
+"alternatives": [
+"Tomorrow they will come."
+],
+"extra": [
+"came",
+"going"
+]
+},
+{
+"id": "ens0283",
+"lesson": "en10",
+"ru": "Я собираюсь учить польский.",
+"correct": "I am going to learn Polish.",
+"alternatives": [],
+"extra": [
+"will",
+"learned"
+]
+},
+{
+"id": "ens0284",
+"lesson": "en10",
+"ru": "Это будет легко.",
+"correct": "It will be easy.",
+"alternatives": [],
+"extra": [
+"is",
+"difficult"
+]
+},
+{
+"id": "ens0285",
+"lesson": "en10",
+"ru": "Мы собираемся навестить бабушку.",
+"correct": "We are going to visit our grandmother.",
+"alternatives": [],
+"extra": [
+"will",
+"visited"
+]
+},
+{
+"id": "ens0286",
+"lesson": "en10",
+"ru": "Я буду тебя ждать.",
+"correct": "I will wait for you.",
+"alternatives": [],
+"extra": [
+"going",
+"waited"
+]
+},
+{
+"id": "ens0287",
+"lesson": "en10",
+"ru": "Ты придёшь на вечеринку?",
+"correct": "Will you come to the party?",
+"alternatives": [],
+"extra": [
+"are",
+"came"
+]
+},
+{
+"id": "ens0288",
+"lesson": "en10",
+"ru": "Он не придёт.",
+"correct": "He won't come.",
+"alternatives": [],
+"extra": [
+"will",
+"came"
+]
+},
+{
+"id": "ens0289",
+"lesson": "en10",
+"ru": "Я думаю, ты выиграешь.",
+"correct": "I think you will win.",
+"alternatives": [],
+"extra": [
+"going",
+"won"
+]
+},
+{
+"id": "ens0290",
+"lesson": "en10",
+"ru": "Мы будем дома.",
+"correct": "We will be at home.",
+"alternatives": [],
+"extra": [
+"are",
+"going"
+]
+},
+{
+"id": "ens0291",
+"lesson": "en10",
+"ru": "Она собирается готовить ужин.",
+"correct": "She is going to cook dinner.",
+"alternatives": [],
+"extra": [
+"will",
+"cooked"
+]
+},
+{
+"id": "ens0292",
+"lesson": "en10",
+"ru": "Скоро придёт зима.",
+"correct": "Winter will come soon.",
+"alternatives": [
+"Soon winter will come."
+],
+"extra": [
+"going",
+"came"
+]
+},
+{
+"id": "ens0293",
+"lesson": "en10",
+"ru": "Я куплю хлеб.",
+"correct": "I will buy bread.",
+"alternatives": [],
+"extra": [
+"going",
+"bought"
+]
+},
+{
+"id": "ens0294",
+"lesson": "en10",
+"ru": "Они собираются путешествовать.",
+"correct": "They are going to travel.",
+"alternatives": [],
+"extra": [
+"will",
+"travelled"
+]
+},
+{
+"id": "ens0295",
+"lesson": "en10",
+"ru": "Завтра будет холодно.",
+"correct": "It will be cold tomorrow.",
+"alternatives": [
+"Tomorrow it will be cold."
+],
+"extra": [
+"is",
+"going"
+]
+},
+{
+"id": "ens0296",
+"lesson": "en10",
+"ru": "Я позвоню тебе позже.",
+"correct": "I will call you later.",
+"alternatives": [],
+"extra": [
+"going",
+"called"
+]
+},
+{
+"id": "ens0297",
+"lesson": "en10",
+"ru": "Мы собираемся переехать.",
+"correct": "We are going to move.",
+"alternatives": [],
+"extra": [
+"will",
+"moved"
+]
+},
+{
+"id": "ens0298",
+"lesson": "en10",
+"ru": "Я не собираюсь ждать.",
+"correct": "I am not going to wait.",
+"alternatives": [],
+"extra": [
+"will",
+"won't"
+]
+},
+{
+"id": "ens0299",
+"lesson": "en10",
+"ru": "Будешь чай?",
+"correct": "Will you have some tea?",
+"alternatives": [],
+"extra": [
+"going",
+"has"
+]
+},
+{
+"id": "ens0300",
+"lesson": "en10",
+"ru": "В следующем году я поеду в Польшу.",
+"correct": "Next year I will go to Poland.",
+"alternatives": [
+"I will go to Poland next year."
+],
+"extra": [
+"going",
+"went"
+]
+},
+{
+"id": "ens0301",
+"lesson": "en11",
+"ru": "Кошка под кроватью.",
+"correct": "The cat is under the bed.",
+"alternatives": [],
+"extra": [
+"on",
+"in"
+]
+},
+{
+"id": "ens0302",
+"lesson": "en11",
+"ru": "Книга на столе.",
+"correct": "The book is on the table.",
+"alternatives": [],
+"extra": [
+"under",
+"in"
+]
+},
+{
+"id": "ens0303",
+"lesson": "en11",
+"ru": "Я на кухне.",
+"correct": "I am in the kitchen.",
+"alternatives": [],
+"extra": [
+"on",
+"at"
+]
+},
+{
+"id": "ens0304",
+"lesson": "en11",
+"ru": "Я дома.",
+"correct": "I am at home.",
+"alternatives": [],
+"extra": [
+"in",
+"on"
+]
+},
+{
+"id": "ens0305",
+"lesson": "en11",
+"ru": "Банк рядом с парком.",
+"correct": "The bank is next to the park.",
+"alternatives": [],
+"extra": [
+"in",
+"under"
+]
+},
+{
+"id": "ens0306",
+"lesson": "en11",
+"ru": "Сад за домом.",
+"correct": "The garden is behind the house.",
+"alternatives": [],
+"extra": [
+"in",
+"front"
+]
+},
+{
+"id": "ens0307",
+"lesson": "en11",
+"ru": "Машина перед домом.",
+"correct": "The car is in front of the house.",
+"alternatives": [],
+"extra": [
+"behind",
+"under"
+]
+},
+{
+"id": "ens0308",
+"lesson": "en11",
+"ru": "Я иду на работу.",
+"correct": "I go to work.",
+"alternatives": [],
+"extra": [
+"at",
+"in"
+]
+},
+{
+"id": "ens0309",
+"lesson": "en11",
+"ru": "Она из Польши.",
+"correct": "She is from Poland.",
+"alternatives": [],
+"extra": [
+"to",
+"in"
+]
+},
+{
+"id": "ens0310",
+"lesson": "en11",
+"ru": "Чай с молоком.",
+"correct": "Tea with milk.",
+"alternatives": [],
+"extra": [
+"without",
+"of"
+]
+},
+{
+"id": "ens0311",
+"lesson": "en11",
+"ru": "Кофе без сахара.",
+"correct": "Coffee without sugar.",
+"alternatives": [],
+"extra": [
+"with",
+"of"
+]
+},
+{
+"id": "ens0312",
+"lesson": "en11",
+"ru": "Этот подарок для мамы.",
+"correct": "This present is for Mom.",
+"alternatives": [],
+"extra": [
+"to",
+"from"
+]
+},
+{
+"id": "ens0313",
+"lesson": "en11",
+"ru": "Расскажи мне о своей семье.",
+"correct": "Tell me about your family.",
+"alternatives": [],
+"extra": [
+"for",
+"with"
+]
+},
+{
+"id": "ens0314",
+"lesson": "en11",
+"ru": "Я работаю с понедельника по пятницу.",
+"correct": "I work from Monday to Friday.",
+"alternatives": [],
+"extra": [
+"in",
+"on"
+]
+},
+{
+"id": "ens0315",
+"lesson": "en11",
+"ru": "Мы встречаемся в пять.",
+"correct": "We meet at five.",
+"alternatives": [],
+"extra": [
+"in",
+"on"
+]
+},
+{
+"id": "ens0316",
+"lesson": "en11",
+"ru": "Мой день рождения в мае.",
+"correct": "My birthday is in May.",
+"alternatives": [],
+"extra": [
+"on",
+"at"
+]
+},
+{
+"id": "ens0317",
+"lesson": "en11",
+"ru": "Увидимся в понедельник.",
+"correct": "See you on Monday.",
+"alternatives": [],
+"extra": [
+"in",
+"at"
+]
+},
+{
+"id": "ens0318",
+"lesson": "en11",
+"ru": "Я еду на поезде.",
+"correct": "I go by train.",
+"alternatives": [],
+"extra": [
+"on",
+"with"
+]
+},
+{
+"id": "ens0319",
+"lesson": "en11",
+"ru": "Сядь между мной и Анной.",
+"correct": "Sit between me and Anna.",
+"alternatives": [],
+"extra": [
+"under",
+"behind"
+]
+},
+{
+"id": "ens0320",
+"lesson": "en11",
+"ru": "Подожди до пяти.",
+"correct": "Wait until five.",
+"alternatives": [],
+"extra": [
+"for",
+"at"
+]
+},
+{
+"id": "ens0321",
+"lesson": "en11",
+"ru": "После работы я отдыхаю.",
+"correct": "After work I rest.",
+"alternatives": [
+"I rest after work."
+],
+"extra": [
+"before",
+"in"
+]
+},
+{
+"id": "ens0322",
+"lesson": "en11",
+"ru": "Перед ужином я мою руки.",
+"correct": "Before dinner I wash my hands.",
+"alternatives": [
+"I wash my hands before dinner."
+],
+"extra": [
+"after",
+"on"
+]
+},
+{
+"id": "ens0323",
+"lesson": "en11",
+"ru": "Зайди в комнату.",
+"correct": "Come into the room.",
+"alternatives": [],
+"extra": [
+"on",
+"under"
+]
+},
+{
+"id": "ens0324",
+"lesson": "en11",
+"ru": "Фото на стене.",
+"correct": "The photo is on the wall.",
+"alternatives": [],
+"extra": [
+"in",
+"at"
+]
+},
+{
+"id": "ens0325",
+"lesson": "en11",
+"ru": "Я живу на третьем этаже.",
+"correct": "I live on the third floor.",
+"alternatives": [],
+"extra": [
+"in",
+"at"
+]
+},
+{
+"id": "ens0326",
+"lesson": "en11",
+"ru": "Мы гуляем в парке.",
+"correct": "We walk in the park.",
+"alternatives": [],
+"extra": [
+"on",
+"at"
+]
+},
+{
+"id": "ens0327",
+"lesson": "en11",
+"ru": "Ключ у меня в кармане.",
+"correct": "The key is in my pocket.",
+"alternatives": [],
+"extra": [
+"on",
+"at"
+]
+},
+{
+"id": "ens0328",
+"lesson": "en11",
+"ru": "Магазин на углу.",
+"correct": "The shop is on the corner.",
+"alternatives": [],
+"extra": [
+"in",
+"under"
+]
+},
+{
+"id": "ens0329",
+"lesson": "en11",
+"ru": "Я слушаю музыку.",
+"correct": "I listen to music.",
+"alternatives": [],
+"extra": [
+"for",
+"at"
+]
+},
+{
+"id": "ens0330",
+"lesson": "en11",
+"ru": "Он живёт рядом со мной.",
+"correct": "He lives next to me.",
+"alternatives": [],
+"extra": [
+"behind",
+"under"
+]
+},
+{
+"id": "ens0331",
+"lesson": "en12",
+"ru": "Мой брат выше меня.",
+"correct": "My brother is taller than me.",
+"alternatives": [],
+"extra": [
+"tall",
+"more"
+]
+},
+{
+"id": "ens0332",
+"lesson": "en12",
+"ru": "Чай дешевле кофе.",
+"correct": "Tea is cheaper than coffee.",
+"alternatives": [],
+"extra": [
+"cheap",
+"more"
+]
+},
+{
+"id": "ens0333",
+"lesson": "en12",
+"ru": "Летом теплее, чем весной.",
+"correct": "Summer is warmer than spring.",
+"alternatives": [],
+"extra": [
+"warm",
+"then"
+]
+},
+{
+"id": "ens0334",
+"lesson": "en12",
+"ru": "Поезд быстрее автобуса.",
+"correct": "The train is faster than the bus.",
+"alternatives": [],
+"extra": [
+"fast",
+"then"
+]
+},
+{
+"id": "ens0335",
+"lesson": "en12",
+"ru": "Польский труднее английского.",
+"correct": "Polish is more difficult than English.",
+"alternatives": [],
+"extra": [
+"most",
+"easy"
+]
+},
+{
+"id": "ens0336",
+"lesson": "en12",
+"ru": "Это самый лучший день!",
+"correct": "This is the best day!",
+"alternatives": [],
+"extra": [
+"better",
+"good"
+]
+},
+{
+"id": "ens0337",
+"lesson": "en12",
+"ru": "Она самая красивая девочка.",
+"correct": "She is the most beautiful girl.",
+"alternatives": [],
+"extra": [
+"more",
+"than"
+]
+},
+{
+"id": "ens0338",
+"lesson": "en12",
+"ru": "Моя сумка тяжелее твоей.",
+"correct": "My bag is heavier than yours.",
+"alternatives": [],
+"extra": [
+"heavy",
+"more"
+]
+},
+{
+"id": "ens0339",
+"lesson": "en12",
+"ru": "Мой дом больше твоего.",
+"correct": "My house is bigger than yours.",
+"alternatives": [],
+"extra": [
+"big",
+"more"
+]
+},
+{
+"id": "ens0340",
+"lesson": "en12",
+"ru": "Ты моя лучшая подруга.",
+"correct": "You are my best friend.",
+"alternatives": [],
+"extra": [
+"better",
+"good"
+]
+},
+{
+"id": "ens0341",
+"lesson": "en12",
+"ru": "Сегодня холоднее, чем вчера.",
+"correct": "Today is colder than yesterday.",
+"alternatives": [],
+"extra": [
+"cold",
+"more"
+]
+},
+{
+"id": "ens0342",
+"lesson": "en12",
+"ru": "Это самая дорогая машина.",
+"correct": "This is the most expensive car.",
+"alternatives": [],
+"extra": [
+"more",
+"than"
+]
+},
+{
+"id": "ens0343",
+"lesson": "en12",
+"ru": "Это хуже.",
+"correct": "This is worse.",
+"alternatives": [],
+"extra": [
+"bad",
+"worst"
+]
+},
+{
+"id": "ens0344",
+"lesson": "en12",
+"ru": "Это худший фильм.",
+"correct": "This is the worst film.",
+"alternatives": [],
+"extra": [
+"worse",
+"bad"
+]
+},
+{
+"id": "ens0345",
+"lesson": "en12",
+"ru": "Я старше своей сестры.",
+"correct": "I am older than my sister.",
+"alternatives": [],
+"extra": [
+"old",
+"more"
+]
+},
+{
+"id": "ens0346",
+"lesson": "en12",
+"ru": "Он самый высокий в классе.",
+"correct": "He is the tallest in the class.",
+"alternatives": [],
+"extra": [
+"taller",
+"tall"
+]
+},
+{
+"id": "ens0347",
+"lesson": "en12",
+"ru": "Яблоки полезнее торта.",
+"correct": "Apples are healthier than cake.",
+"alternatives": [],
+"extra": [
+"healthy",
+"more"
+]
+},
+{
+"id": "ens0348",
+"lesson": "en12",
+"ru": "Этот урок легче.",
+"correct": "This lesson is easier.",
+"alternatives": [],
+"extra": [
+"easy",
+"more"
+]
+},
+{
+"id": "ens0349",
+"lesson": "en12",
+"ru": "Москва больше Варшавы.",
+"correct": "Moscow is bigger than Warsaw.",
+"alternatives": [],
+"extra": [
+"big",
+"most"
+]
+},
+{
+"id": "ens0350",
+"lesson": "en12",
+"ru": "Июль — самый жаркий месяц.",
+"correct": "July is the hottest month.",
+"alternatives": [],
+"extra": [
+"hotter",
+"hot"
+]
+},
+{
+"id": "ens0351",
+"lesson": "en12",
+"ru": "Моя кошка меньше твоей собаки.",
+"correct": "My cat is smaller than your dog.",
+"alternatives": [],
+"extra": [
+"small",
+"more"
+]
+},
+{
+"id": "ens0352",
+"lesson": "en12",
+"ru": "Это интереснее.",
+"correct": "This is more interesting.",
+"alternatives": [],
+"extra": [
+"most",
+"than"
+]
+},
+{
+"id": "ens0353",
+"lesson": "en12",
+"ru": "Он быстрее меня.",
+"correct": "He is faster than me.",
+"alternatives": [],
+"extra": [
+"fast",
+"more"
+]
+},
+{
+"id": "ens0354",
+"lesson": "en12",
+"ru": "Самолёт быстрее поезда.",
+"correct": "A plane is faster than a train.",
+"alternatives": [],
+"extra": [
+"the",
+"slow"
+]
+},
+{
+"id": "ens0355",
+"lesson": "en12",
+"ru": "Ты самая лучшая!",
+"correct": "You are the best!",
+"alternatives": [],
+"extra": [
+"better",
+"good"
+]
+},
+{
+"id": "ens0356",
+"lesson": "en12",
+"ru": "Это самое красивое место.",
+"correct": "This is the most beautiful place.",
+"alternatives": [],
+"extra": [
+"more",
+"than"
+]
+},
+{
+"id": "ens0357",
+"lesson": "en12",
+"ru": "Зима длиннее лета.",
+"correct": "Winter is longer than summer.",
+"alternatives": [],
+"extra": [
+"long",
+"more"
+]
+},
+{
+"id": "ens0358",
+"lesson": "en12",
+"ru": "Мой папа моложе мамы.",
+"correct": "My dad is younger than my mom.",
+"alternatives": [],
+"extra": [
+"young",
+"more"
+]
+},
+{
+"id": "ens0359",
+"lesson": "en12",
+"ru": "Сегодня лучше, чем вчера.",
+"correct": "Today is better than yesterday.",
+"alternatives": [],
+"extra": [
+"best",
+"good"
+]
+},
+{
+"id": "ens0360",
+"lesson": "en12",
+"ru": "Этот отель дешевле.",
+"correct": "This hotel is cheaper.",
+"alternatives": [],
+"extra": [
+"cheap",
+"more"
+]
+}
+]

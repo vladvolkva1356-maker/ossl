@@ -1,0 +1,468 @@
+{"items": [
+{"id": "en-d01", "level": 1, "emoji": "👋", "title": "Знакомство", "reg": "i", "intro": "На вечеринке к тебе подходит девушка твоего возраста.", "steps": [
+ {"who": "them", "t": "Hi! I'm Kate. What's your name?", "ru": "Привет! Я Кейт. Как тебя зовут?"},
+ {"who": "me", "choices": [
+  {"t": "Hi! I'm Olya. Nice to meet you!", "ru": "Привет! Я Оля. Приятно познакомиться!", "ok": true},
+  {"t": "Goodbye, Kate!", "ru": "До свидания, Кейт!", "why": "Это прощание."},
+  {"t": "I am fine, thank you.", "ru": "У меня всё хорошо, спасибо.", "why": "Спросили имя, а не как дела."}]},
+ {"who": "them", "t": "Nice to meet you too! Where are you from?", "ru": "Мне тоже! Откуда ты?"},
+ {"who": "me", "choices": [
+  {"t": "I'm from Russia.", "ru": "Я из России.", "ok": true},
+  {"t": "I'm twenty.", "ru": "Мне двадцать.", "why": "Спросили, откуда ты."},
+  {"t": "I am from home.", "ru": "Я из дома.", "why": "Спросили про страну 🙂"}]},
+ {"who": "them", "t": "Cool! Do you speak English?", "ru": "Круто! Ты говоришь по-английски?"},
+ {"who": "me", "choices": [
+  {"t": "A little. I'm learning.", "ru": "Немного. Я учусь.", "ok": true},
+  {"t": "No, thank you.", "ru": "Нет, спасибо.", "why": "Так отказываются от предложения."},
+  {"t": "Yes, I'm hungry.", "ru": "Да, я голодна.", "why": "Невпопад."}]}]},
+{"id": "en-d02", "level": 1, "emoji": "☕", "title": "В кафе", "reg": "f", "intro": "Ты заказываешь кофе у бариста.", "steps": [
+ {"who": "them", "t": "Hi! What can I get for you?", "ru": "Здравствуйте! Что вам предложить?"},
+ {"who": "me", "choices": [
+  {"t": "Can I have a latte, please?", "ru": "Можно латте, пожалуйста?", "ok": true},
+  {"t": "Give me coffee.", "ru": "Дай мне кофе.", "why": "Звучит как приказ. Добавь «please» или «Can I have…»."},
+  {"t": "I want a magazine.", "ru": "Хочу журнал.", "why": "«Magazine» — журнал, а не магазин 🙂"}]},
+ {"who": "them", "t": "Sure. Anything else?", "ru": "Конечно. Что-нибудь ещё?"},
+ {"who": "me", "choices": [
+  {"t": "Yes, a piece of cake, please.", "ru": "Да, кусочек торта, пожалуйста.", "ok": true},
+  {"t": "I have no time.", "ru": "У меня нет времени.", "why": "Невпопад."},
+  {"t": "Yes, a cake, please, a small cupcake.", "ru": "Торт, маленький кекс.", "why": "Запуталась: «cake» — это торт. Кекс — «cupcake» или «muffin»."}]},
+ {"who": "them", "t": "That's six dollars.", "ru": "С вас шесть долларов."},
+ {"who": "me", "choices": [
+  {"t": "Here you are. Thank you!", "ru": "Вот, пожалуйста. Спасибо!", "ok": true},
+  {"t": "I'm six.", "ru": "Мне шесть.", "why": "Это цена, а не возраст 🙂"},
+  {"t": "You're welcome!", "ru": "Не за что!", "why": "Это отвечают на «спасибо»."}]}]},
+{"id": "en-d03", "level": 1, "emoji": "🛒", "title": "В магазине", "reg": "f", "intro": "Ты на кассе в супермаркете.", "steps": [
+ {"who": "them", "t": "Hello! Do you need a bag?", "ru": "Здравствуйте! Вам нужен пакет?"},
+ {"who": "me", "choices": [
+  {"t": "Yes, please.", "ru": "Да, пожалуйста.", "ok": true},
+  {"t": "Yes, give.", "ru": "Да, давай.", "why": "Грубовато."},
+  {"t": "Yes, I'm a bag.", "ru": "Да, я пакет.", "why": "😄"}]},
+ {"who": "them", "t": "Cash or card?", "ru": "Наличными или картой?"},
+ {"who": "me", "choices": [
+  {"t": "Card, please.", "ru": "Картой, пожалуйста.", "ok": true},
+  {"t": "Yes.", "ru": "Да.", "why": "На «или — или» не отвечают «да»."},
+  {"t": "Cash card yes.", "ru": "Наличные карта да.", "why": "Выбери одно."}]},
+ {"who": "them", "t": "Have a nice day!", "ru": "Хорошего дня!"},
+ {"who": "me", "choices": [
+  {"t": "Thanks, you too!", "ru": "Спасибо, и вам!", "ok": true},
+  {"t": "Good night!", "ru": "Спокойной ночи!", "why": "Это перед сном."},
+  {"t": "Nice day!", "ru": "Хороший день!", "why": "Лучше ответить «Thanks, you too!»."}]}]},
+{"id": "en-d04", "level": 1, "emoji": "🏠", "title": "Сосед", "reg": "f", "intro": "Ты встречаешь пожилого соседа мистера Брауна.", "steps": [
+ {"who": "them", "t": "Good morning! Are you our new neighbour?", "ru": "Доброе утро! Вы наша новая соседка?"},
+ {"who": "me", "choices": [
+  {"t": "Good morning! Yes, I live on the third floor.", "ru": "Доброе утро! Да, я живу на третьем этаже.", "ok": true},
+  {"t": "What's up, dude?", "ru": "Чё как, чувак?", "why": "Сленг с пожилым соседом — не то."},
+  {"t": "No, I'm a cat.", "ru": "Нет, я кошка.", "why": "😄"}]},
+ {"who": "them", "t": "I'm Mr Brown. Nice to meet you.", "ru": "Я мистер Браун. Приятно познакомиться."},
+ {"who": "me", "choices": [
+  {"t": "Nice to meet you too, Mr Brown.", "ru": "Мне тоже, мистер Браун.", "ok": true},
+  {"t": "Nice to meet you, Brown.", "ru": "Приятно, Браун.", "why": "Без «Mr» по фамилии — невежливо."},
+  {"t": "How much is it?", "ru": "Сколько это стоит?", "why": "Невпопад."}]},
+ {"who": "them", "t": "Have a lovely day!", "ru": "Хорошего вам дня!"},
+ {"who": "me", "choices": [
+  {"t": "Thank you, you too!", "ru": "Спасибо, и вам!", "ok": true},
+  {"t": "Cheers, mate!", "ru": "Давай, дружище!", "why": "Слишком фамильярно для первой встречи."},
+  {"t": "Enjoy your meal!", "ru": "Приятного аппетита!", "why": "Невпопад."}]}]},
+{"id": "en-d05", "level": 1, "emoji": "🗺️", "title": "Спросить дорогу", "reg": "f", "intro": "Ты ищешь вокзал.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Excuse me, where is the station?", "ru": "Извините, где вокзал?", "ok": true},
+  {"t": "Sorry, where is the station?", "ru": "Простите (виновата), где вокзал?", "why": "Чтобы обратиться к человеку, говорят «Excuse me». «Sorry» — когда извиняешься."},
+  {"t": "Hey you, station?", "ru": "Эй ты, вокзал?", "why": "Грубо."}]},
+ {"who": "them", "t": "Go straight on and turn left.", "ru": "Идите прямо и поверните налево."},
+ {"who": "me", "choices": [
+  {"t": "Is it far?", "ru": "Это далеко?", "ok": true},
+  {"t": "Is it expensive?", "ru": "Это дорого?", "why": "Спросила про цену."},
+  {"t": "Where is left?", "ru": "Где лево?", "why": "😄"}]},
+ {"who": "them", "t": "No, it's about five minutes.", "ru": "Нет, минут пять."},
+ {"who": "me", "choices": [
+  {"t": "Thank you very much!", "ru": "Большое спасибо!", "ok": true},
+  {"t": "You're welcome!", "ru": "Не за что!", "why": "Благодарить должна ты."},
+  {"t": "Five minutes ago.", "ru": "Пять минут назад.", "why": "Невпопад."}]}]},
+{"id": "en-d06", "level": 1, "emoji": "💬", "title": "Звонит подруга", "reg": "i", "intro": "Твоя подруга Эмма звонит тебе.", "steps": [
+ {"who": "them", "t": "Hey! How's it going?", "ru": "Привет! Как жизнь?"},
+ {"who": "me", "choices": [
+  {"t": "Hey! Good, thanks. And you?", "ru": "Привет! Хорошо, спасибо. А у тебя?", "ok": true},
+  {"t": "How do you do, madam?", "ru": "Здравствуйте, мадам.", "why": "С подругой так официально — смешно."},
+  {"t": "It's going to the shop.", "ru": "Оно идёт в магазин.", "why": "«How's it going?» значит «как дела?»."}]},
+ {"who": "them", "t": "I'm great! Do you want to go to the cinema tomorrow?", "ru": "Отлично! Хочешь завтра в кино?"},
+ {"who": "me", "choices": [
+  {"t": "Sure! What time?", "ru": "Конечно! Во сколько?", "ok": true},
+  {"t": "Yesterday I was at home.", "ru": "Вчера я была дома.", "why": "Спросили про завтра."},
+  {"t": "Certainly, sir.", "ru": "Безусловно, сэр.", "why": "Подруга — не «sir» 😄"}]},
+ {"who": "them", "t": "At seven. See you!", "ru": "В семь. Увидимся!"},
+ {"who": "me", "choices": [
+  {"t": "Cool, see you! Bye!", "ru": "Круто, увидимся! Пока!", "ok": true},
+  {"t": "Goodbye, madam.", "ru": "До свидания, мадам.", "why": "Слишком официально."},
+  {"t": "Good morning!", "ru": "Доброе утро!", "why": "Невпопад."}]}]},
+{"id": "en-d07", "level": 1, "emoji": "🚌", "title": "Билет на автобус", "reg": "f", "intro": "Ты покупаешь билет у водителя.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Hello, one ticket to the centre, please.", "ru": "Здравствуйте, один билет до центра, пожалуйста.", "ok": true},
+  {"t": "Ticket. Now.", "ru": "Билет. Быстро.", "why": "Грубо."},
+  {"t": "Hello, one list to the centre, please.", "ru": "Один список до центра.", "why": "«List» — список. Билет — «ticket»."}]},
+ {"who": "them", "t": "Single or return?", "ru": "В одну сторону или туда-обратно?"},
+ {"who": "me", "choices": [
+  {"t": "Single, please.", "ru": "В одну сторону, пожалуйста.", "ok": true},
+  {"t": "I'm single.", "ru": "Я не замужем.", "why": "😄 Спросили про билет."},
+  {"t": "Yes.", "ru": "Да.", "why": "Нужно выбрать."}]},
+ {"who": "them", "t": "Two pounds fifty.", "ru": "Два фунта пятьдесят."},
+ {"who": "me", "choices": [
+  {"t": "Here you go. Thanks!", "ru": "Вот. Спасибо!", "ok": true},
+  {"t": "Too expensive, no!", "ru": "Слишком дорого, нет!", "why": "В автобусе не торгуются."},
+  {"t": "Fifty years.", "ru": "Пятьдесят лет.", "why": "Невпопад."}]}]},
+{"id": "en-d08", "level": 1, "emoji": "🍽️", "title": "Ужин у родителей парня", "reg": "f", "intro": "Ты в гостях у родителей парня.", "steps": [
+ {"who": "them", "t": "Please, sit down. Help yourself!", "ru": "Садись, пожалуйста. Угощайся!"},
+ {"who": "me", "choices": [
+  {"t": "Thank you! It looks delicious.", "ru": "Спасибо! Выглядит очень вкусно.", "ok": true},
+  {"t": "Yo, cheers!", "ru": "Йоу, будем!", "why": "Сленг — не для родителей парня."},
+  {"t": "Help me!", "ru": "Помогите!", "why": "«Help yourself» значит «угощайся» 😄"}]},
+ {"who": "them", "t": "Do you like the soup?", "ru": "Тебе нравится суп?"},
+ {"who": "me", "choices": [
+  {"t": "Yes, it's delicious! Can I have the recipe?", "ru": "Да, очень вкусно! Можно рецепт?", "ok": true},
+  {"t": "I don't know.", "ru": "Не знаю.", "why": "Хозяйке обидно 🙂"},
+  {"t": "Yes, it's very sympathetic.", "ru": "Да, он очень сочувствующий.", "why": "«Sympathetic» — сочувствующий, не «симпатичный»."}]},
+ {"who": "them", "t": "Would you like some more?", "ru": "Хочешь ещё?"},
+ {"who": "me", "choices": [
+  {"t": "No, thank you. I'm full.", "ru": "Нет, спасибо. Я наелась.", "ok": true},
+  {"t": "No.", "ru": "Нет.", "why": "Резко, добавь «thank you»."},
+  {"t": "I'm empty.", "ru": "Я пустая.", "why": "Так не говорят 🙂"}]}]},
+{"id": "en-d09", "level": 1, "emoji": "🎁", "title": "День рождения", "reg": "i", "intro": "У подруги день рождения.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Happy birthday!", "ru": "С днём рождения!", "ok": true},
+  {"t": "Enjoy your meal!", "ru": "Приятного аппетита!", "why": "Это про еду."},
+  {"t": "Sorry for your birthday!", "ru": "Извини за твой день рождения!", "why": "😄"}]},
+ {"who": "them", "t": "Thank you so much!", "ru": "Спасибо огромное!"},
+ {"who": "me", "choices": [
+  {"t": "This present is for you.", "ru": "Этот подарок для тебя.", "ok": true},
+  {"t": "This present is for me.", "ru": "Этот подарок для меня.", "why": "😄"},
+  {"t": "This is a present, madam.", "ru": "Это подарок, мадам.", "why": "Слишком официально для подруги."}]},
+ {"who": "them", "t": "Wow, it's beautiful! Thanks!", "ru": "Вау, какой красивый! Спасибо!"},
+ {"who": "me", "choices": [
+  {"t": "You're welcome! Have a great day!", "ru": "Не за что! Отличного дня!", "ok": true},
+  {"t": "Goodbye.", "ru": "До свидания.", "why": "Праздник только начался."},
+  {"t": "Thank you too.", "ru": "Тебе тоже спасибо.", "why": "Невпопад."}]}]},
+{"id": "en-d10", "level": 1, "emoji": "🙋", "title": "Не поняла", "reg": "f", "intro": "Продавец что-то быстро говорит, а ты не поняла.", "steps": [
+ {"who": "them", "t": "Would you like to join our loyalty programme?", "ru": "Хотите вступить в нашу программу лояльности?"},
+ {"who": "me", "choices": [
+  {"t": "Sorry, I don't understand. Could you repeat that, please?", "ru": "Извините, не понимаю. Повторите, пожалуйста?", "ok": true},
+  {"t": "What?", "ru": "Чего?", "why": "Грубовато."},
+  {"t": "Yes, I have a cat.", "ru": "Да, у меня есть кот.", "why": "Ответ наугад 🙂"}]},
+ {"who": "them", "t": "Do you want a store card?", "ru": "Хотите карту магазина?"},
+ {"who": "me", "choices": [
+  {"t": "No, thank you.", "ru": "Нет, спасибо.", "ok": true},
+  {"t": "No, I don't want nothing.", "ru": "Нет, я не хочу ничего.", "why": "В английском одно отрицание: «I don't want anything»."},
+  {"t": "I have time.", "ru": "У меня есть время.", "why": "Невпопад."}]},
+ {"who": "them", "t": "No problem. Have a good day!", "ru": "Без проблем. Хорошего дня!"},
+ {"who": "me", "choices": [
+  {"t": "Thanks, you too!", "ru": "Спасибо, и вам!", "ok": true},
+  {"t": "Good night, dude!", "ru": "Спокойной ночи, чувак!", "why": "Невпопад и фамильярно."},
+  {"t": "Problem!", "ru": "Проблема!", "why": "😄"}]}]},
+{"id": "en-d11", "level": 2, "emoji": "💊", "title": "В аптеке", "reg": "f", "intro": "У тебя насморк и болит горло.", "steps": [
+ {"who": "them", "t": "Hello, how can I help you?", "ru": "Здравствуйте, чем помочь?"},
+ {"who": "me", "choices": [
+  {"t": "I have a cold and a sore throat.", "ru": "У меня простуда и болит горло.", "ok": true},
+  {"t": "I have angina.", "ru": "У меня стенокардия.", "why": "«Angina» по-английски — болезнь сердца! Ангина — «sore throat» или «tonsillitis»."},
+  {"t": "I'm cold and sore.", "ru": "Мне холодно и больно.", "why": "Неточно."}]},
+ {"who": "them", "t": "Do you have a temperature?", "ru": "У вас есть температура?"},
+ {"who": "me", "choices": [
+  {"t": "No, I don't.", "ru": "Нет.", "ok": true},
+  {"t": "Yes, 36.6, I'm alive.", "ru": "Да, 36,6, я жива.", "why": "«Have a temperature» значит «повышенная температура»."},
+  {"t": "I have weather.", "ru": "У меня погода.", "why": "😄"}]},
+ {"who": "them", "t": "Take these tablets three times a day.", "ru": "Принимайте эти таблетки три раза в день."},
+ {"who": "me", "choices": [
+  {"t": "Do I need a prescription?", "ru": "Нужен рецепт?", "ok": true},
+  {"t": "Do I need a recipe?", "ru": "Нужен рецепт блюда?", "why": "Рецепт врача — «prescription», «recipe» — рецепт блюда."},
+  {"t": "Three times a year?", "ru": "Три раза в год?", "why": "Сказали «a day»."}]}]},
+{"id": "en-d12", "level": 2, "emoji": "🩺", "title": "У врача", "reg": "f", "intro": "Ты на приёме у врача.", "steps": [
+ {"who": "them", "t": "What seems to be the problem?", "ru": "Что вас беспокоит?"},
+ {"who": "me", "choices": [
+  {"t": "I've had a stomach ache since yesterday.", "ru": "Со вчерашнего дня болит живот.", "ok": true},
+  {"t": "Everything is fine, thanks.", "ru": "Всё хорошо, спасибо.", "why": "Зачем тогда к врачу? 🙂"},
+  {"t": "My stomach is pathetic.", "ru": "Мой живот жалкий.", "why": "«Pathetic» — жалкий 😄"}]},
+ {"who": "them", "t": "What did you eat yesterday?", "ru": "Что вы ели вчера?"},
+ {"who": "me", "choices": [
+  {"t": "I ate fish at a restaurant.", "ru": "Я ела рыбу в ресторане.", "ok": true},
+  {"t": "I eat fish tomorrow.", "ru": "Я ем рыбу завтра.", "why": "Спросили про вчера: нужно прошедшее время «ate»."},
+  {"t": "I eated fish.", "ru": "Я ела рыбу.", "why": "«Eat» неправильный глагол: «ate»."}]},
+ {"who": "them", "t": "Drink lots of water and rest.", "ru": "Пейте много воды и отдыхайте."},
+ {"who": "me", "choices": [
+  {"t": "OK, thank you, doctor.", "ru": "Хорошо, спасибо, доктор.", "ok": true},
+  {"t": "Thanks, dude.", "ru": "Спасибки, чувак.", "why": "Фамильярно с врачом."},
+  {"t": "I don't drink water.", "ru": "Я не пью воду.", "why": "Врач же советует 🙂"}]}]},
+{"id": "en-d13", "level": 2, "emoji": "🏨", "title": "В отеле", "reg": "f", "intro": "Ты заселяешься в отель.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Good evening, I have a reservation under the name Ivanova.", "ru": "Добрый вечер, у меня бронь на фамилию Иванова.", "ok": true},
+  {"t": "Hi, room?", "ru": "Привет, номер?", "why": "Слишком коротко и без брони."},
+  {"t": "Good evening, my family is Ivanova.", "ru": "Моя семья — Иванова.", "why": "«Family» — семья. Фамилия — «surname» или «last name»."}]},
+ {"who": "them", "t": "Yes, room 203. Breakfast is from seven.", "ru": "Да, номер 203. Завтрак с семи."},
+ {"who": "me", "choices": [
+  {"t": "Until what time is breakfast?", "ru": "До скольки завтрак?", "ok": true},
+  {"t": "Where is my cabinet?", "ru": "Где мой шкафчик?", "why": "«Cabinet» — шкафчик, а нужен номер — «room»."},
+  {"t": "How much is seven?", "ru": "Сколько стоит семь?", "why": "Невпопад."}]},
+ {"who": "them", "t": "Until ten. The lift is on the right.", "ru": "До десяти. Лифт справа."},
+ {"who": "me", "choices": [
+  {"t": "Thank you. Is there Wi-Fi in the room?", "ru": "Спасибо. В номере есть Wi-Fi?", "ok": true},
+  {"t": "Thanks, you're welcome.", "ru": "Спасибо, не за что.", "why": "Вместе звучит странно."},
+  {"t": "I don't like lifts, bye.", "ru": "Не люблю лифты, пока.", "why": "Невпопад."}]}]},
+{"id": "en-d14", "level": 2, "emoji": "🍝", "title": "Счёт в ресторане", "reg": "f", "intro": "Ты хочешь заплатить.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Excuse me, could we have the bill, please?", "ru": "Извините, можно счёт?", "ok": true},
+  {"t": "Hey, money!", "ru": "Эй, деньги!", "why": "Официанта так не зовут."},
+  {"t": "Excuse me, the bill, honey.", "ru": "Счёт, милый.", "why": "«Honey» — только любимому 😄"}]},
+ {"who": "them", "t": "Of course. Together or separately?", "ru": "Конечно. Вместе или раздельно?"},
+ {"who": "me", "choices": [
+  {"t": "Together, by card.", "ru": "Вместе, картой.", "ok": true},
+  {"t": "We are together.", "ru": "Мы вместе.", "why": "Спросили про оплату 🙂"},
+  {"t": "Yes.", "ru": "Да.", "why": "Нужно выбрать."}]},
+ {"who": "them", "t": "Was everything OK?", "ru": "Всё было хорошо?"},
+ {"who": "me", "choices": [
+  {"t": "Yes, it was delicious. This is for you.", "ru": "Да, было вкусно. Это вам (чаевые).", "ok": true},
+  {"t": "It was accurate.", "ru": "Было точно.", "why": "«Accurate» — точный, не «аккуратный» 🙂"},
+  {"t": "I don't know, I didn't eat.", "ru": "Не знаю, я не ела.", "why": "Невпопад."}]}]},
+{"id": "en-d15", "level": 2, "emoji": "📞", "title": "Записаться к парикмахеру", "reg": "f", "intro": "Ты звонишь в салон.", "steps": [
+ {"who": "them", "t": "Good morning, Bella Salon.", "ru": "Доброе утро, салон «Белла»."},
+ {"who": "me", "choices": [
+  {"t": "Good morning, I'd like to book a haircut.", "ru": "Доброе утро, хочу записаться на стрижку.", "ok": true},
+  {"t": "I want haircut now.", "ru": "Хочу стрижку сейчас.", "why": "Прямо и с ошибкой. Лучше «I'd like to book…»."},
+  {"t": "Good morning, I'd like to buy a salon.", "ru": "Хочу купить салон.", "why": "😄"}]},
+ {"who": "them", "t": "Is Thursday at three OK?", "ru": "Четверг в три подойдёт?"},
+ {"who": "me", "choices": [
+  {"t": "Sorry, I can't. Is Friday possible?", "ru": "Простите, не могу. Можно в пятницу?", "ok": true},
+  {"t": "I'm three.", "ru": "Мне три.", "why": "Невпопад."},
+  {"t": "Thursday is a decade.", "ru": "Четверг — десятилетие.", "why": "«Decade» — десятилетие 😄"}]},
+ {"who": "them", "t": "Friday at ten. What's your name, please?", "ru": "Пятница в десять. Как вас зовут?"},
+ {"who": "me", "choices": [
+  {"t": "Olya Ivanova. Thank you, goodbye!", "ru": "Оля Иванова. Спасибо, до свидания!", "ok": true},
+  {"t": "Bye, babe!", "ru": "Пока, детка!", "why": "😄 Фамильярно."},
+  {"t": "I have no name.", "ru": "У меня нет имени.", "why": "Невпопад."}]}]},
+{"id": "en-d16", "level": 2, "emoji": "🍅", "title": "На рынке", "reg": "f", "intro": "Ты покупаешь фрукты.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Hello, how much are the apples?", "ru": "Здравствуйте, сколько стоят яблоки?", "ok": true},
+  {"t": "How many are the apples?", "ru": "Сколько штук яблоки?", "why": "Цену спрашивают «How much»."},
+  {"t": "How old are the apples?", "ru": "Сколько лет яблокам?", "why": "😄"}]},
+ {"who": "them", "t": "Two pounds a kilo.", "ru": "Два фунта за кило."},
+ {"who": "me", "choices": [
+  {"t": "A kilo of apples and some grapes, please.", "ru": "Кило яблок и немного винограда, пожалуйста.", "ok": true},
+  {"t": "Two kilos of fruits vegetables.", "ru": "Два кило фруктов овощей.", "why": "Невнятно."},
+  {"t": "Give me free.", "ru": "Дай бесплатно.", "why": "😄"}]},
+ {"who": "them", "t": "Anything else?", "ru": "Что-то ещё?"},
+ {"who": "me", "choices": [
+  {"t": "No, that's all. Thanks!", "ru": "Нет, это всё. Спасибо!", "ok": true},
+  {"t": "No, that's everybody.", "ru": "Нет, это все (люди).", "why": "Про вещи — «that's all»."},
+  {"t": "Yes, change.", "ru": "Да, сдача.", "why": "Невпопад."}]}]},
+{"id": "en-d17", "level": 2, "emoji": "🚕", "title": "В такси", "reg": "f", "intro": "Ты садишься в такси.", "steps": [
+ {"who": "them", "t": "Where to?", "ru": "Куда едем?"},
+ {"who": "me", "choices": [
+  {"t": "To the central station, please.", "ru": "На центральный вокзал, пожалуйста.", "ok": true},
+  {"t": "Drive, fast!", "ru": "Гони, быстро!", "why": "Грубо."},
+  {"t": "To the prospect, please.", "ru": "На проспект.", "why": "«Prospect» — перспектива. Проспект — «avenue»."}]},
+ {"who": "them", "t": "There's a lot of traffic. It might take twenty minutes.", "ru": "Пробки. Может занять минут двадцать."},
+ {"who": "me", "choices": [
+  {"t": "That's OK, no problem.", "ru": "Ничего, без проблем.", "ok": true},
+  {"t": "My internet traffic is fine.", "ru": "У меня с интернет-трафиком всё ок.", "why": "«Traffic» тут — движение на дорогах 🙂"},
+  {"t": "Twenty years?", "ru": "Двадцать лет?", "why": "Невпопад."}]},
+ {"who": "them", "t": "Here we are. That's fifteen dollars.", "ru": "Приехали. Пятнадцать долларов."},
+ {"who": "me", "choices": [
+  {"t": "Here you are. Keep the change!", "ru": "Вот. Сдачи не надо!", "ok": true},
+  {"t": "Keep the change, darling.", "ru": "Сдачи не надо, дорогой.", "why": "«Darling» таксисту — странно 😄"},
+  {"t": "I have no time.", "ru": "У меня нет времени.", "why": "Невпопад."}]}]},
+{"id": "en-d18", "level": 2, "emoji": "🎂", "title": "Пригласить коллегу", "reg": "i", "intro": "Ты приглашаешь коллегу Сару на день рождения.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Sarah, it's my birthday on Saturday. Would you like to come?", "ru": "Сара, в субботу мой день рождения. Придёшь?", "ok": true},
+  {"t": "Madam, I invite you to my wedding.", "ru": "Мадам, приглашаю вас на свадьбу.", "why": "Wedding — свадьба. И слишком официально."},
+  {"t": "Come or not, I don't care.", "ru": "Приходи или нет, мне всё равно.", "why": "Грубо."}]},
+ {"who": "them", "t": "I'd love to! What time?", "ru": "С удовольствием! Во сколько?"},
+ {"who": "me", "choices": [
+  {"t": "At eight in the evening, at my place.", "ru": "В восемь вечера, у меня.", "ok": true},
+  {"t": "At eight in the morning, at work.", "ru": "В восемь утра на работе.", "why": "Странное время для праздника 🙂"},
+  {"t": "Yesterday.", "ru": "Вчера.", "why": "😄"}]},
+ {"who": "them", "t": "Great! Should I bring anything?", "ru": "Отлично! Что-нибудь принести?"},
+ {"who": "me", "choices": [
+  {"t": "No, just bring yourself!", "ru": "Нет, просто приходи!", "ok": true},
+  {"t": "Bring money.", "ru": "Принеси деньги.", "why": "😄"},
+  {"t": "I have nothing.", "ru": "У меня ничего нет.", "why": "Невпопад."}]}]},
+{"id": "en-d19", "level": 2, "emoji": "📦", "title": "На почте", "reg": "f", "intro": "Ты отправляешь посылку.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Hello, I'd like to send this parcel to Russia.", "ru": "Здравствуйте, хочу отправить посылку в Россию.", "ok": true},
+  {"t": "Send this. Russia.", "ru": "Отправь это. Россия.", "why": "Грубовато."},
+  {"t": "I'd like to send a carton to Russia.", "ru": "Хочу отправить пакет молока в Россию.", "why": "«Carton» — пакет молока/сока. Посылка — «parcel»."}]},
+ {"who": "them", "t": "Please put it on the scale.", "ru": "Положите на весы."},
+ {"who": "me", "choices": [
+  {"t": "How much will it cost?", "ru": "Сколько это будет стоить?", "ok": true},
+  {"t": "How much do you weigh?", "ru": "Сколько вы весите?", "why": "Очень невежливо 😄"},
+  {"t": "I don't have a scale.", "ru": "У меня нет весов.", "why": "Весы на почте."}]},
+ {"who": "them", "t": "Twenty pounds. It will arrive in a week.", "ru": "Двадцать фунтов. Дойдёт через неделю."},
+ {"who": "me", "choices": [
+  {"t": "OK. Can I pay by card?", "ru": "Хорошо. Можно картой?", "ok": true},
+  {"t": "In a weekend?", "ru": "Через выходные?", "why": "Сказали «a week» — неделя."},
+  {"t": "No, thanks, I don't want to.", "ru": "Нет, не хочу.", "why": "Ты же пришла отправить."}]}]},
+{"id": "en-d20", "level": 2, "emoji": "🧑‍🍳", "title": "Вежливо отказаться", "reg": "f", "intro": "Тебе предлагают ещё еды, а ты сыта.", "steps": [
+ {"who": "them", "t": "Have some more pie!", "ru": "Возьми ещё пирога!"},
+ {"who": "me", "choices": [
+  {"t": "Thank you, but I couldn't eat another bite. It was delicious!", "ru": "Спасибо, но я больше не могу. Было очень вкусно!", "ok": true},
+  {"t": "I don't want your pie.", "ru": "Не хочу твой пирог.", "why": "Обидно."},
+  {"t": "No, it's ugly.", "ru": "Нет, он уродливый.", "why": "😄 Невежливо."}]},
+ {"who": "them", "t": "How about some tea?", "ru": "Может, чаю?"},
+ {"who": "me", "choices": [
+  {"t": "Yes, please. That would be lovely.", "ru": "Да, пожалуйста. Было бы чудесно.", "ok": true},
+  {"t": "Give.", "ru": "Давай.", "why": "Резко."},
+  {"t": "I don't like cafes.", "ru": "Не люблю кафе.", "why": "Невпопад."}]},
+ {"who": "them", "t": "Milk or sugar?", "ru": "Молоко или сахар?"},
+ {"who": "me", "choices": [
+  {"t": "Just milk, please. Thank you so much!", "ru": "Только молоко, пожалуйста. Огромное спасибо!", "ok": true},
+  {"t": "Yes.", "ru": "Да.", "why": "Нужно выбрать."},
+  {"t": "Cream, like face cream.", "ru": "Крем, как для лица.", "why": "😄"}]}]},
+{"id": "en-d21", "level": 3, "emoji": "💼", "title": "Собеседование", "reg": "f", "intro": "Собеседование на работу.", "steps": [
+ {"who": "them", "t": "Tell me a little about yourself.", "ru": "Расскажите немного о себе."},
+ {"who": "me", "choices": [
+  {"t": "I'm twenty-five, I've lived here for a year and I'm learning English.", "ru": "Мне 25, я живу здесь год и учу английский.", "ok": true},
+  {"t": "Well, listen, dude…", "ru": "Ну слушай, чувак…", "why": "Сленг на собеседовании."},
+  {"t": "I don't like talking about myself.", "ru": "Не люблю о себе говорить.", "why": "На собеседовании так нельзя 🙂"}]},
+ {"who": "them", "t": "What experience do you have?", "ru": "Какой у вас опыт?"},
+ {"who": "me", "choices": [
+  {"t": "I worked as a waitress for three years.", "ru": "Я три года работала официанткой.", "ok": true},
+  {"t": "I work as a waitress three years ago.", "ru": "Работаю официанткой три года назад.", "why": "Время спутано: нужно «worked»."},
+  {"t": "I'm very intelligent, like a professor.", "ru": "Я очень умная, как профессор.", "why": "Хвастовство без фактов 🙂"}]},
+ {"who": "them", "t": "When can you start?", "ru": "Когда можете начать?"},
+ {"who": "me", "choices": [
+  {"t": "I can start next Monday.", "ru": "Могу со следующего понедельника.", "ok": true},
+  {"t": "Yesterday.", "ru": "Вчера.", "why": "😄"},
+  {"t": "Maybe never.", "ru": "Может, никогда.", "why": "Так работу не получить."}]}]},
+{"id": "en-d22", "level": 3, "emoji": "🔑", "title": "Снять квартиру", "reg": "f", "intro": "Ты звонишь по объявлению о квартире.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Hello, I'm calling about the flat for rent.", "ru": "Здравствуйте, звоню насчёт квартиры в аренду.", "ok": true},
+  {"t": "Yo, got a flat?", "ru": "Йоу, есть хата?", "why": "Сленг с незнакомым."},
+  {"t": "Hello, I'm calling about the cabinet for rent.", "ru": "Звоню насчёт шкафчика в аренду.", "why": "«Cabinet» — шкафчик 😄"}]},
+ {"who": "them", "t": "It's still available. How many people will live there?", "ru": "Ещё свободна. Сколько человек будет жить?"},
+ {"who": "me", "choices": [
+  {"t": "Two people, me and my boyfriend.", "ru": "Двое: я и мой парень.", "ok": true},
+  {"t": "Two years.", "ru": "Два года.", "why": "Спросили, сколько людей."},
+  {"t": "Two people and a cat. The cat is very polite.", "ru": "Двое и кот. Кот очень вежливый.", "ok": true}]},
+ {"who": "them", "t": "The rent is nine hundred a month plus bills.", "ru": "Аренда девятьсот в месяц плюс счета."},
+ {"who": "me", "choices": [
+  {"t": "Could I come and see it tomorrow?", "ru": "Можно прийти посмотреть завтра?", "ok": true},
+  {"t": "OK, I'll pay now without seeing it.", "ru": "Плачу сейчас, не глядя.", "why": "Опасно!"},
+  {"t": "What is a bill, a bird?", "ru": "Что такое bill, птица?", "why": "«Bills» — счета за коммуналку 🙂"}]}]},
+{"id": "en-d23", "level": 3, "emoji": "🧾", "title": "Возврат в магазине", "reg": "f", "intro": "Платье не подошло, хочешь вернуть.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Hello, I'd like to return this dress. It's too small.", "ru": "Здравствуйте, хочу вернуть платье. Оно маловато.", "ok": true},
+  {"t": "This dress is stupid, give me my money!", "ru": "Платье дурацкое, отдай деньги!", "why": "Грубо."},
+  {"t": "I'd like to buy this dress again.", "ru": "Хочу купить это платье снова.", "why": "Ты же хочешь вернуть."}]},
+ {"who": "them", "t": "Do you have the receipt?", "ru": "У вас есть чек?"},
+ {"who": "me", "choices": [
+  {"t": "Yes, here it is.", "ru": "Да, вот он.", "ok": true},
+  {"t": "Yes, at home.", "ru": "Да, дома.", "why": "Без чека, скорее всего, не вернут."},
+  {"t": "I have a recipe.", "ru": "У меня есть рецепт.", "why": "Чек — «receipt», «recipe» — рецепт 😄"}]},
+ {"who": "them", "t": "Would you like a refund or an exchange?", "ru": "Вернуть деньги или обменять?"},
+ {"who": "me", "choices": [
+  {"t": "An exchange for a size M, please.", "ru": "Обменять на размер M, пожалуйста.", "ok": true},
+  {"t": "Yes.", "ru": "Да.", "why": "Нужно выбрать."},
+  {"t": "A replica, please.", "ru": "Копию, пожалуйста.", "why": "«Replica» — копия 🙂"}]}]},
+{"id": "en-d24", "level": 3, "emoji": "🏦", "title": "В банке", "reg": "f", "intro": "Ты открываешь счёт.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Hello, I'd like to open a bank account.", "ru": "Здравствуйте, хочу открыть счёт.", "ok": true},
+  {"t": "Hello, I'd like to close the bank.", "ru": "Хочу закрыть банк.", "why": "😄"},
+  {"t": "Account. Now.", "ru": "Счёт. Быстро.", "why": "Грубо."}]},
+ {"who": "them", "t": "Can I see your passport, please?", "ru": "Можно ваш паспорт?"},
+ {"who": "me", "choices": [
+  {"t": "Here it is. It's valid until next year.", "ru": "Вот. Действителен до следующего года.", "ok": true},
+  {"t": "Here it is. It's invalid.", "ru": "Вот. Он недействителен.", "why": "«Invalid» — недействительный, тогда счёт не откроют 🙂"},
+  {"t": "No, but I'm honest.", "ru": "Нет, но я честная.", "why": "Без документов нельзя."}]},
+ {"who": "them", "t": "Would you like a debit card with the account?", "ru": "Хотите дебетовую карту к счёту?"},
+ {"who": "me", "choices": [
+  {"t": "Yes, please. Is it free?", "ru": "Да, пожалуйста. Она бесплатная?", "ok": true},
+  {"t": "A city map, please.", "ru": "Карту города, пожалуйста.", "why": "Невпопад."},
+  {"t": "What is a card?", "ru": "Что такое карта?", "why": "Ты знаешь 🙂"}]}]},
+{"id": "en-d25", "level": 3, "emoji": "🚆", "title": "Поезд опаздывает", "reg": "f", "intro": "Ты на вокзале.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Excuse me, is the train to London delayed?", "ru": "Извините, поезд в Лондон задерживается?", "ok": true},
+  {"t": "Where's my train, damn it?", "ru": "Где мой поезд, чёрт?", "why": "Грубо."},
+  {"t": "Excuse me, is the conductor to London delayed?", "ru": "Дирижёр в Лондон опаздывает?", "why": "Невпопад 😄"}]},
+ {"who": "them", "t": "Yes, about forty minutes. It leaves from platform three.", "ru": "Да, минут на сорок. Отправляется с третьей платформы."},
+ {"who": "me", "choices": [
+  {"t": "Will I make my connection in London?", "ru": "Успею на пересадку в Лондоне?", "ok": true},
+  {"t": "Forty years?", "ru": "Сорок лет?", "why": "Невпопад."},
+  {"t": "Platform is three times?", "ru": "Платформа три раза?", "why": "Невпопад."}]},
+ {"who": "them", "t": "Please ask at the ticket office.", "ru": "Спросите в кассе."},
+ {"who": "me", "choices": [
+  {"t": "OK, thanks for your help.", "ru": "Хорошо, спасибо за помощь.", "ok": true},
+  {"t": "You're welcome.", "ru": "Не за что.", "why": "Благодарить должна ты."},
+  {"t": "Ask yourself.", "ru": "Сам спрашивай.", "why": "Грубо."}]}]},
+{"id": "en-d26", "level": 3, "emoji": "🔊", "title": "Шумный сосед", "reg": "f", "intro": "У соседа поздно громкая музыка.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Good evening, sorry to bother you, but the music is very loud.", "ru": "Добрый вечер, простите за беспокойство, но музыка очень громкая.", "ok": true},
+  {"t": "Turn it down now, idiot!", "ru": "Сделай тише, идиот!", "why": "Грубо."},
+  {"t": "I love your music!", "ru": "Обожаю вашу музыку!", "why": "Ты же хочешь тишины 🙂"}]},
+ {"who": "them", "t": "Oh, I'm so sorry! I didn't realize.", "ru": "Ой, простите! Я не понял."},
+ {"who": "me", "choices": [
+  {"t": "That's OK. I have to get up early tomorrow.", "ru": "Ничего. Мне завтра рано вставать.", "ok": true},
+  {"t": "Realize your music.", "ru": "Реализуй свою музыку.", "why": "«Realize» — осознать 😄"},
+  {"t": "I'll call the police, liar!", "ru": "Вызову полицию, врун!", "why": "Сосед уже извинился."}]},
+ {"who": "them", "t": "Of course, I'll turn it down. Good night!", "ru": "Конечно, сделаю тише. Спокойной ночи!"},
+ {"who": "me", "choices": [
+  {"t": "Thank you so much, good night!", "ru": "Большое спасибо, спокойной ночи!", "ok": true},
+  {"t": "Enjoy your meal!", "ru": "Приятного аппетита!", "why": "Невпопад."},
+  {"t": "Bye, bro!", "ru": "Давай, бро!", "why": "Слишком фамильярно."}]}]},
+{"id": "en-d27", "level": 3, "emoji": "👮", "title": "Потеряла кошелёк", "reg": "f", "intro": "Ты пришла в полицию.", "steps": [
+ {"who": "me", "choices": [
+  {"t": "Hello, I've lost my purse.", "ru": "Здравствуйте, я потеряла кошелёк.", "ok": true},
+  {"t": "Hello, I've lost my briefcase.", "ru": "Я потеряла портфель.", "why": "Кошелёк — «purse» или «wallet»."},
+  {"t": "Hello, I find my purse.", "ru": "Я нахожу кошелёк.", "why": "Ты его потеряла: «lost»."}]},
+ {"who": "them", "t": "When and where did you last see it?", "ru": "Когда и где вы видели его в последний раз?"},
+ {"who": "me", "choices": [
+  {"t": "Yesterday evening, on bus number eight.", "ru": "Вчера вечером, в автобусе номер восемь.", "ok": true},
+  {"t": "Tomorrow morning.", "ru": "Завтра утром.", "why": "😄"},
+  {"t": "I don't remember where England is.", "ru": "Не помню, где Англия.", "why": "Невпопад."}]},
+ {"who": "them", "t": "What was in it?", "ru": "Что в нём было?"},
+ {"who": "me", "choices": [
+  {"t": "My bank card, fifty pounds and my ID card.", "ru": "Банковская карта, пятьдесят фунтов и удостоверение.", "ok": true},
+  {"t": "My cat.", "ru": "Мой кот.", "why": "😄"},
+  {"t": "Nothing, so don't look for it.", "ru": "Ничего, не ищите.", "why": "Зачем тогда заявление?"}]}]},
+{"id": "en-d28", "level": 3, "emoji": "💇", "title": "В салоне красоты", "reg": "f", "intro": "Ты объясняешь мастеру, что хочешь.", "steps": [
+ {"who": "them", "t": "What are we doing today?", "ru": "Что сегодня делаем?"},
+ {"who": "me", "choices": [
+  {"t": "Just a trim, please. About two centimetres.", "ru": "Только подровнять, сантиметра два.", "ok": true},
+  {"t": "Cut everything, I don't care.", "ru": "Стригите всё, мне всё равно.", "why": "Рискованно 😅"},
+  {"t": "Two metres, please.", "ru": "Два метра, пожалуйста.", "why": "😄"}]},
+ {"who": "them", "t": "Would you like a wash as well?", "ru": "Помыть голову тоже?"},
+ {"who": "me", "choices": [
+  {"t": "Yes, please. My scalp is quite dry.", "ru": "Да, пожалуйста. Кожа головы суховата.", "ok": true},
+  {"t": "Yes, without water.", "ru": "Да, без воды.", "why": "😄"},
+  {"t": "My complexion is a washing machine.", "ru": "Мой цвет лица — стиральная машина.", "why": "Невпопад."}]},
+ {"who": "them", "t": "All done! Do you like it?", "ru": "Готово! Нравится?"},
+ {"who": "me", "choices": [
+  {"t": "I love it! Thank you so much!", "ru": "Обожаю! Огромное спасибо!", "ok": true},
+  {"t": "It's pathetic.", "ru": "Это жалко.", "why": "«Pathetic» — жалкий, обидно 🙂"},
+  {"t": "Love you, darling.", "ru": "Люблю тебя, дорогая.", "why": "Слишком лично."}]}]},
+{"id": "en-d29", "level": 3, "emoji": "🤝", "title": "Вежливо не согласиться", "reg": "f", "intro": "Коллега предлагает идею, а ты думаешь иначе.", "steps": [
+ {"who": "them", "t": "I think we should do it on Friday.", "ru": "Думаю, надо сделать это в пятницу."},
+ {"who": "me", "choices": [
+  {"t": "I see your point, but I think Wednesday would be better.", "ru": "Понимаю, но, по-моему, лучше в среду.", "ok": true},
+  {"t": "That's a stupid idea.", "ru": "Глупая идея.", "why": "Грубо."},
+  {"t": "You're right, but no.", "ru": "Ты прав, но нет.", "why": "Противоречиво 🙂"}]},
+ {"who": "them", "t": "Why Wednesday?", "ru": "Почему в среду?"},
+ {"who": "me", "choices": [
+  {"t": "Because the boss is on holiday on Friday.", "ru": "Потому что в пятницу начальник в отпуске.", "ok": true},
+  {"t": "Because Wednesday is Sunday.", "ru": "Потому что среда — воскресенье.", "why": "Невпопад."},
+  {"t": "Because.", "ru": "Потому что.", "why": "Не аргумент."}]},
+ {"who": "them", "t": "OK, you've convinced me. Wednesday it is.", "ru": "Ладно, убедила. Пусть будет среда."},
+ {"who": "me", "choices": [
+  {"t": "Great, thanks! I'll prepare everything.", "ru": "Отлично, спасибо! Я всё подготовлю.", "ok": true},
+  {"t": "Ha! I won!", "ru": "Ха! Я победила!", "why": "Невежливо."},
+  {"t": "No, Friday.", "ru": "Нет, пятница.", "why": "Ты же сама предложила среду 🙂"}]}]},
+{"id": "en-d30", "level": 3, "emoji": "⏰", "title": "Опоздала на работу", "reg": "f", "intro": "Ты опоздала, начальница недовольна.", "steps": [
+ {"who": "them", "t": "You're twenty minutes late.", "ru": "Вы опоздали на двадцать минут."},
+ {"who": "me", "choices": [
+  {"t": "I'm really sorry. My bus got stuck in traffic.", "ru": "Очень извиняюсь. Автобус застрял в пробке.", "ok": true},
+  {"t": "My bad, it happens.", "ru": "Сорян, бывает.", "why": "Слишком небрежно для начальницы."},
+  {"t": "No, you're late.", "ru": "Нет, это вы опоздали.", "why": "Дерзко 😄"}]},
+ {"who": "them", "t": "Please leave earlier next time.", "ru": "В следующий раз выходите раньше."},
+ {"who": "me", "choices": [
+  {"t": "Of course. It won't happen again.", "ru": "Конечно. Это не повторится.", "ok": true},
+  {"t": "I can't promise.", "ru": "Не обещаю.", "why": "Не лучший ответ начальнице."},
+  {"t": "Earlier means tomorrow?", "ru": "Раньше — это завтра?", "why": "Невпопад."}]},
+ {"who": "them", "t": "OK. The meeting starts at ten.", "ru": "Хорошо. Совещание в десять."},
+ {"who": "me", "choices": [
+  {"t": "I'll be ready. Thank you for understanding.", "ru": "Буду готова. Спасибо за понимание.", "ok": true},
+  {"t": "At ten I sleep.", "ru": "В десять я сплю.", "why": "😄"},
+  {"t": "What meeting? I'm going home.", "ru": "Какое совещание? Я домой.", "why": "😄 Так работу потеряешь."}]}]}
+]}

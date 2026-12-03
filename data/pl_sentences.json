@@ -1,0 +1,4373 @@
+[
+{
+"id": "pls0001",
+"lesson": "pl01",
+"ru": "Я дома.",
+"correct": "Jestem w domu.",
+"alternatives": [],
+"extra": [
+"jest",
+"są"
+]
+},
+{
+"id": "pls0002",
+"lesson": "pl01",
+"ru": "Я устала.",
+"correct": "Jestem zmęczona.",
+"alternatives": [],
+"extra": [
+"jest",
+"zmęczony"
+]
+},
+{
+"id": "pls0003",
+"lesson": "pl01",
+"ru": "Я студентка.",
+"correct": "Jestem studentką.",
+"alternatives": [],
+"extra": [
+"studentka",
+"jest"
+]
+},
+{
+"id": "pls0004",
+"lesson": "pl01",
+"ru": "Ты очень милая.",
+"correct": "Jesteś bardzo miła.",
+"alternatives": [],
+"extra": [
+"jestem",
+"miły"
+]
+},
+{
+"id": "pls0005",
+"lesson": "pl01",
+"ru": "Он дома.",
+"correct": "On jest w domu.",
+"alternatives": [],
+"extra": [
+"są",
+"jestem"
+]
+},
+{
+"id": "pls0006",
+"lesson": "pl01",
+"ru": "Она красивая.",
+"correct": "Ona jest piękna.",
+"alternatives": [],
+"extra": [
+"piękny",
+"są"
+]
+},
+{
+"id": "pls0007",
+"lesson": "pl01",
+"ru": "Мы счастливы.",
+"correct": "Jesteśmy szczęśliwi.",
+"alternatives": [],
+"extra": [
+"są",
+"jest"
+]
+},
+{
+"id": "pls0008",
+"lesson": "pl01",
+"ru": "Вы готовы?",
+"correct": "Jesteście gotowi?",
+"alternatives": [],
+"extra": [
+"są",
+"jest"
+]
+},
+{
+"id": "pls0009",
+"lesson": "pl01",
+"ru": "Они в парке.",
+"correct": "Oni są w parku.",
+"alternatives": [],
+"extra": [
+"jest",
+"jesteśmy"
+]
+},
+{
+"id": "pls0010",
+"lesson": "pl01",
+"ru": "Это мой дом.",
+"correct": "To jest mój dom.",
+"alternatives": [
+"To mój dom."
+],
+"extra": [
+"są",
+"moja"
+]
+},
+{
+"id": "pls0011",
+"lesson": "pl01",
+"ru": "Это моя мама.",
+"correct": "To jest moja mama.",
+"alternatives": [
+"To moja mama."
+],
+"extra": [
+"mój",
+"są"
+]
+},
+{
+"id": "pls0012",
+"lesson": "pl01",
+"ru": "Это моё место.",
+"correct": "To jest moje miejsce.",
+"alternatives": [
+"To moje miejsce."
+],
+"extra": [
+"moja",
+"mój"
+]
+},
+{
+"id": "pls0013",
+"lesson": "pl01",
+"ru": "Кофе горячий.",
+"correct": "Kawa jest gorąca.",
+"alternatives": [],
+"extra": [
+"gorący",
+"są"
+]
+},
+{
+"id": "pls0014",
+"lesson": "pl01",
+"ru": "Суп холодный.",
+"correct": "Zupa jest zimna.",
+"alternatives": [],
+"extra": [
+"zimny",
+"są"
+]
+},
+{
+"id": "pls0015",
+"lesson": "pl01",
+"ru": "Мой брат высокий.",
+"correct": "Mój brat jest wysoki.",
+"alternatives": [],
+"extra": [
+"wysoka",
+"są"
+]
+},
+{
+"id": "pls0016",
+"lesson": "pl01",
+"ru": "Моя сестра молодая.",
+"correct": "Moja siostra jest młoda.",
+"alternatives": [],
+"extra": [
+"młody",
+"są"
+]
+},
+{
+"id": "pls0017",
+"lesson": "pl01",
+"ru": "Я из России.",
+"correct": "Jestem z Rosji.",
+"alternatives": [],
+"extra": [
+"Rosja",
+"jest"
+]
+},
+{
+"id": "pls0018",
+"lesson": "pl01",
+"ru": "Он из Польши.",
+"correct": "On jest z Polski.",
+"alternatives": [],
+"extra": [
+"Polska",
+"jestem"
+]
+},
+{
+"id": "pls0019",
+"lesson": "pl01",
+"ru": "Ты на работе?",
+"correct": "Jesteś w pracy?",
+"alternatives": [],
+"extra": [
+"jestem",
+"praca"
+]
+},
+{
+"id": "pls0020",
+"lesson": "pl01",
+"ru": "Мама на кухне.",
+"correct": "Mama jest w kuchni.",
+"alternatives": [],
+"extra": [
+"kuchnia",
+"są"
+]
+},
+{
+"id": "pls0021",
+"lesson": "pl01",
+"ru": "Ключи на столе.",
+"correct": "Klucze są na stole.",
+"alternatives": [],
+"extra": [
+"jest",
+"stół"
+]
+},
+{
+"id": "pls0022",
+"lesson": "pl01",
+"ru": "Дети в школе.",
+"correct": "Dzieci są w szkole.",
+"alternatives": [],
+"extra": [
+"jest",
+"szkoła"
+]
+},
+{
+"id": "pls0023",
+"lesson": "pl01",
+"ru": "Я голодна.",
+"correct": "Jestem głodna.",
+"alternatives": [],
+"extra": [
+"głodny",
+"jest"
+]
+},
+{
+"id": "pls0024",
+"lesson": "pl01",
+"ru": "Сегодня понедельник.",
+"correct": "Dzisiaj jest poniedziałek.",
+"alternatives": [],
+"extra": [
+"są",
+"poniedziałku"
+]
+},
+{
+"id": "pls0025",
+"lesson": "pl01",
+"ru": "Погода хорошая.",
+"correct": "Pogoda jest ładna.",
+"alternatives": [],
+"extra": [
+"ładny",
+"są"
+]
+},
+{
+"id": "pls0026",
+"lesson": "pl01",
+"ru": "Вы очень милые.",
+"correct": "Jesteście bardzo mili.",
+"alternatives": [],
+"extra": [
+"jesteśmy",
+"miła"
+]
+},
+{
+"id": "pls0027",
+"lesson": "pl01",
+"ru": "Магазин закрыт.",
+"correct": "Sklep jest zamknięty.",
+"alternatives": [],
+"extra": [
+"zamknięta",
+"są"
+]
+},
+{
+"id": "pls0028",
+"lesson": "pl01",
+"ru": "Я готова.",
+"correct": "Jestem gotowa.",
+"alternatives": [],
+"extra": [
+"gotowy",
+"jest"
+]
+},
+{
+"id": "pls0029",
+"lesson": "pl01",
+"ru": "Это хорошая идея.",
+"correct": "To jest dobry pomysł.",
+"alternatives": [
+"To dobry pomysł."
+],
+"extra": [
+"dobra",
+"są"
+]
+},
+{
+"id": "pls0030",
+"lesson": "pl01",
+"ru": "Мы дома.",
+"correct": "Jesteśmy w domu.",
+"alternatives": [],
+"extra": [
+"są",
+"jestem"
+]
+},
+{
+"id": "pls0031",
+"lesson": "pl02",
+"ru": "Это мой кот.",
+"correct": "To jest mój kot.",
+"alternatives": [
+"To mój kot."
+],
+"extra": [
+"moja",
+"moje"
+]
+},
+{
+"id": "pls0032",
+"lesson": "pl02",
+"ru": "Это моя сумка.",
+"correct": "To jest moja torba.",
+"alternatives": [
+"To moja torba."
+],
+"extra": [
+"mój",
+"moje"
+]
+},
+{
+"id": "pls0033",
+"lesson": "pl02",
+"ru": "Это моё яблоко.",
+"correct": "To jest moje jabłko.",
+"alternatives": [
+"To moje jabłko."
+],
+"extra": [
+"mój",
+"moja"
+]
+},
+{
+"id": "pls0034",
+"lesson": "pl02",
+"ru": "Это твой телефон?",
+"correct": "Czy to jest twój telefon?",
+"alternatives": [
+"Czy to twój telefon?",
+"To jest twój telefon?"
+],
+"extra": [
+"twoja",
+"twoje"
+]
+},
+{
+"id": "pls0035",
+"lesson": "pl02",
+"ru": "Его машина красная.",
+"correct": "Jego samochód jest czerwony.",
+"alternatives": [],
+"extra": [
+"jej",
+"czerwona"
+]
+},
+{
+"id": "pls0036",
+"lesson": "pl02",
+"ru": "Её кот чёрный.",
+"correct": "Jej kot jest czarny.",
+"alternatives": [],
+"extra": [
+"jego",
+"czarna"
+]
+},
+{
+"id": "pls0037",
+"lesson": "pl02",
+"ru": "Наш дом маленький.",
+"correct": "Nasz dom jest mały.",
+"alternatives": [],
+"extra": [
+"nasza",
+"mała"
+]
+},
+{
+"id": "pls0038",
+"lesson": "pl02",
+"ru": "Наша квартира новая.",
+"correct": "Nasze mieszkanie jest nowe.",
+"alternatives": [],
+"extra": [
+"nasz",
+"nowa"
+]
+},
+{
+"id": "pls0039",
+"lesson": "pl02",
+"ru": "Ваш сын высокий.",
+"correct": "Wasz syn jest wysoki.",
+"alternatives": [],
+"extra": [
+"wasza",
+"wysoka"
+]
+},
+{
+"id": "pls0040",
+"lesson": "pl02",
+"ru": "Их дочь красивая.",
+"correct": "Ich córka jest piękna.",
+"alternatives": [],
+"extra": [
+"jej",
+"piękny"
+]
+},
+{
+"id": "pls0041",
+"lesson": "pl02",
+"ru": "Где твоя мама?",
+"correct": "Gdzie jest twoja mama?",
+"alternatives": [],
+"extra": [
+"twój",
+"twoje"
+]
+},
+{
+"id": "pls0042",
+"lesson": "pl02",
+"ru": "Моя сестра — врач.",
+"correct": "Moja siostra jest lekarką.",
+"alternatives": [],
+"extra": [
+"mój",
+"lekarz"
+]
+},
+{
+"id": "pls0043",
+"lesson": "pl02",
+"ru": "Мои родители живут в Киеве.",
+"correct": "Moi rodzice mieszkają w Kijowie.",
+"alternatives": [],
+"extra": [
+"moje",
+"mieszka"
+]
+},
+{
+"id": "pls0044",
+"lesson": "pl02",
+"ru": "Это мои книги.",
+"correct": "To są moje książki.",
+"alternatives": [],
+"extra": [
+"moi",
+"jest"
+]
+},
+{
+"id": "pls0045",
+"lesson": "pl02",
+"ru": "Он меня знает.",
+"correct": "On mnie zna.",
+"alternatives": [
+"On zna mnie."
+],
+"extra": [
+"mi",
+"ja"
+]
+},
+{
+"id": "pls0046",
+"lesson": "pl02",
+"ru": "Я тебя люблю.",
+"correct": "Kocham cię.",
+"alternatives": [],
+"extra": [
+"ci",
+"ty"
+]
+},
+{
+"id": "pls0047",
+"lesson": "pl02",
+"ru": "Я его знаю.",
+"correct": "Znam go.",
+"alternatives": [],
+"extra": [
+"jego",
+"mu"
+]
+},
+{
+"id": "pls0048",
+"lesson": "pl02",
+"ru": "Я её вижу.",
+"correct": "Widzę ją.",
+"alternatives": [],
+"extra": [
+"jej",
+"ona"
+]
+},
+{
+"id": "pls0049",
+"lesson": "pl02",
+"ru": "Позвони мне.",
+"correct": "Zadzwoń do mnie.",
+"alternatives": [],
+"extra": [
+"mi",
+"ja"
+]
+},
+{
+"id": "pls0050",
+"lesson": "pl02",
+"ru": "Дай мне воды.",
+"correct": "Daj mi wody.",
+"alternatives": [],
+"extra": [
+"mnie",
+"ja"
+]
+},
+{
+"id": "pls0051",
+"lesson": "pl02",
+"ru": "Это для тебя.",
+"correct": "To jest dla ciebie.",
+"alternatives": [
+"To dla ciebie."
+],
+"extra": [
+"ci",
+"ty"
+]
+},
+{
+"id": "pls0052",
+"lesson": "pl02",
+"ru": "Мы вас ждём.",
+"correct": "Czekamy na was.",
+"alternatives": [],
+"extra": [
+"wam",
+"wy"
+]
+},
+{
+"id": "pls0053",
+"lesson": "pl02",
+"ru": "Она живёт с нами.",
+"correct": "Ona mieszka z nami.",
+"alternatives": [],
+"extra": [
+"nas",
+"my"
+]
+},
+{
+"id": "pls0054",
+"lesson": "pl02",
+"ru": "Я люблю свою работу.",
+"correct": "Lubię swoją pracę.",
+"alternatives": [],
+"extra": [
+"swój",
+"praca"
+]
+},
+{
+"id": "pls0055",
+"lesson": "pl02",
+"ru": "Как тебя зовут?",
+"correct": "Jak masz na imię?",
+"alternatives": [],
+"extra": [
+"ma",
+"mam"
+]
+},
+{
+"id": "pls0056",
+"lesson": "pl02",
+"ru": "Меня зовут Оля.",
+"correct": "Mam na imię Ola.",
+"alternatives": [],
+"extra": [
+"masz",
+"jestem"
+]
+},
+{
+"id": "pls0057",
+"lesson": "pl02",
+"ru": "Это наш учитель.",
+"correct": "To jest nasz nauczyciel.",
+"alternatives": [
+"To nasz nauczyciel."
+],
+"extra": [
+"nasza",
+"nauczycielka"
+]
+},
+{
+"id": "pls0058",
+"lesson": "pl02",
+"ru": "Твой кот милый.",
+"correct": "Twój kot jest miły.",
+"alternatives": [],
+"extra": [
+"twoja",
+"miła"
+]
+},
+{
+"id": "pls0059",
+"lesson": "pl02",
+"ru": "Наши дети в школе.",
+"correct": "Nasze dzieci są w szkole.",
+"alternatives": [],
+"extra": [
+"nasi",
+"jest"
+]
+},
+{
+"id": "pls0060",
+"lesson": "pl02",
+"ru": "Он мой брат.",
+"correct": "On jest moim bratem.",
+"alternatives": [],
+"extra": [
+"mój",
+"brat"
+]
+},
+{
+"id": "pls0061",
+"lesson": "pl03",
+"ru": "Этот дом большой.",
+"correct": "Ten dom jest duży.",
+"alternatives": [],
+"extra": [
+"ta",
+"duża"
+]
+},
+{
+"id": "pls0062",
+"lesson": "pl03",
+"ru": "Эта книга интересная.",
+"correct": "Ta książka jest ciekawa.",
+"alternatives": [],
+"extra": [
+"ten",
+"ciekawy"
+]
+},
+{
+"id": "pls0063",
+"lesson": "pl03",
+"ru": "Это окно большое.",
+"correct": "To okno jest duże.",
+"alternatives": [],
+"extra": [
+"ten",
+"duży"
+]
+},
+{
+"id": "pls0064",
+"lesson": "pl03",
+"ru": "Эта машина новая.",
+"correct": "Ten samochód jest nowy.",
+"alternatives": [],
+"extra": [
+"ta",
+"nowa"
+]
+},
+{
+"id": "pls0065",
+"lesson": "pl03",
+"ru": "Этот кот чёрный.",
+"correct": "Ten kot jest czarny.",
+"alternatives": [],
+"extra": [
+"ta",
+"czarna"
+]
+},
+{
+"id": "pls0066",
+"lesson": "pl03",
+"ru": "Это молоко холодное.",
+"correct": "To mleko jest zimne.",
+"alternatives": [],
+"extra": [
+"ta",
+"zimna"
+]
+},
+{
+"id": "pls0067",
+"lesson": "pl03",
+"ru": "Этот кофе горячий.",
+"correct": "Ta kawa jest gorąca.",
+"alternatives": [],
+"extra": [
+"ten",
+"gorący"
+]
+},
+{
+"id": "pls0068",
+"lesson": "pl03",
+"ru": "Этот чай горячий.",
+"correct": "Ta herbata jest gorąca.",
+"alternatives": [],
+"extra": [
+"ten",
+"gorący"
+]
+},
+{
+"id": "pls0069",
+"lesson": "pl03",
+"ru": "Это яблоко сладкое.",
+"correct": "To jabłko jest słodkie.",
+"alternatives": [],
+"extra": [
+"ten",
+"słodki"
+]
+},
+{
+"id": "pls0070",
+"lesson": "pl03",
+"ru": "Эта женщина красивая.",
+"correct": "Ta kobieta jest piękna.",
+"alternatives": [],
+"extra": [
+"ten",
+"piękny"
+]
+},
+{
+"id": "pls0071",
+"lesson": "pl03",
+"ru": "Этот мужчина высокий.",
+"correct": "Ten mężczyzna jest wysoki.",
+"alternatives": [],
+"extra": [
+"ta",
+"wysoka"
+]
+},
+{
+"id": "pls0072",
+"lesson": "pl03",
+"ru": "Этот ребёнок маленький.",
+"correct": "To dziecko jest małe.",
+"alternatives": [],
+"extra": [
+"ten",
+"mały"
+]
+},
+{
+"id": "pls0073",
+"lesson": "pl03",
+"ru": "Эта улица длинная.",
+"correct": "Ta ulica jest długa.",
+"alternatives": [],
+"extra": [
+"ten",
+"długi"
+]
+},
+{
+"id": "pls0074",
+"lesson": "pl03",
+"ru": "Море тёплое.",
+"correct": "Morze jest ciepłe.",
+"alternatives": [],
+"extra": [
+"ciepły",
+"ciepła"
+]
+},
+{
+"id": "pls0075",
+"lesson": "pl03",
+"ru": "Ночь холодная.",
+"correct": "Noc jest zimna.",
+"alternatives": [],
+"extra": [
+"zimny",
+"zimne"
+]
+},
+{
+"id": "pls0076",
+"lesson": "pl03",
+"ru": "Этот город красивый.",
+"correct": "To miasto jest piękne.",
+"alternatives": [],
+"extra": [
+"ten",
+"piękny"
+]
+},
+{
+"id": "pls0077",
+"lesson": "pl03",
+"ru": "Этот ресторан хороший.",
+"correct": "Ta restauracja jest dobra.",
+"alternatives": [],
+"extra": [
+"ten",
+"dobry"
+]
+},
+{
+"id": "pls0078",
+"lesson": "pl03",
+"ru": "Эта лампа новая.",
+"correct": "Ta lampa jest nowa.",
+"alternatives": [],
+"extra": [
+"ten",
+"nowy"
+]
+},
+{
+"id": "pls0079",
+"lesson": "pl03",
+"ru": "Этот стул старый.",
+"correct": "To krzesło jest stare.",
+"alternatives": [],
+"extra": [
+"ten",
+"stary"
+]
+},
+{
+"id": "pls0080",
+"lesson": "pl03",
+"ru": "Эта кровать мягкая.",
+"correct": "To łóżko jest miękkie.",
+"alternatives": [],
+"extra": [
+"ta",
+"miękka"
+]
+},
+{
+"id": "pls0081",
+"lesson": "pl03",
+"ru": "Этот хлеб свежий.",
+"correct": "Ten chleb jest świeży.",
+"alternatives": [],
+"extra": [
+"ta",
+"świeża"
+]
+},
+{
+"id": "pls0082",
+"lesson": "pl03",
+"ru": "Эта вода холодная.",
+"correct": "Ta woda jest zimna.",
+"alternatives": [],
+"extra": [
+"ten",
+"zimny"
+]
+},
+{
+"id": "pls0083",
+"lesson": "pl03",
+"ru": "Платье красное.",
+"correct": "Sukienka jest czerwona.",
+"alternatives": [],
+"extra": [
+"czerwony",
+"czerwone"
+]
+},
+{
+"id": "pls0084",
+"lesson": "pl03",
+"ru": "Зелёное яблоко.",
+"correct": "Zielone jabłko.",
+"alternatives": [],
+"extra": [
+"zielony",
+"zielona"
+]
+},
+{
+"id": "pls0085",
+"lesson": "pl03",
+"ru": "Белый кот.",
+"correct": "Biały kot.",
+"alternatives": [],
+"extra": [
+"biała",
+"białe"
+]
+},
+{
+"id": "pls0086",
+"lesson": "pl03",
+"ru": "Новая квартира.",
+"correct": "Nowe mieszkanie.",
+"alternatives": [],
+"extra": [
+"nowa",
+"nowy"
+]
+},
+{
+"id": "pls0087",
+"lesson": "pl03",
+"ru": "Хороший день.",
+"correct": "Dobry dzień.",
+"alternatives": [],
+"extra": [
+"dobra",
+"dobre"
+]
+},
+{
+"id": "pls0088",
+"lesson": "pl03",
+"ru": "Красивая музыка.",
+"correct": "Piękna muzyka.",
+"alternatives": [],
+"extra": [
+"piękny",
+"piękne"
+]
+},
+{
+"id": "pls0089",
+"lesson": "pl03",
+"ru": "Это мой новый телефон.",
+"correct": "To jest mój nowy telefon.",
+"alternatives": [
+"To mój nowy telefon."
+],
+"extra": [
+"moja",
+"nowa"
+]
+},
+{
+"id": "pls0090",
+"lesson": "pl03",
+"ru": "Эта собака большая.",
+"correct": "Ten pies jest duży.",
+"alternatives": [],
+"extra": [
+"ta",
+"duża"
+]
+},
+{
+"id": "pls0091",
+"lesson": "pl04",
+"ru": "Я пишу письмо.",
+"correct": "Piszę list.",
+"alternatives": [],
+"extra": [
+"piszesz",
+"pisze"
+]
+},
+{
+"id": "pls0092",
+"lesson": "pl04",
+"ru": "Ты пишешь очень красиво.",
+"correct": "Piszesz bardzo ładnie.",
+"alternatives": [],
+"extra": [
+"piszę",
+"pisać"
+]
+},
+{
+"id": "pls0093",
+"lesson": "pl04",
+"ru": "Я иду домой.",
+"correct": "Idę do domu.",
+"alternatives": [],
+"extra": [
+"idziesz",
+"iść"
+]
+},
+{
+"id": "pls0094",
+"lesson": "pl04",
+"ru": "Куда ты идёшь?",
+"correct": "Dokąd idziesz?",
+"alternatives": [],
+"extra": [
+"idę",
+"idzie"
+]
+},
+{
+"id": "pls0095",
+"lesson": "pl04",
+"ru": "Он идёт в школу.",
+"correct": "On idzie do szkoły.",
+"alternatives": [],
+"extra": [
+"idę",
+"iść"
+]
+},
+{
+"id": "pls0096",
+"lesson": "pl04",
+"ru": "Я еду в Краков.",
+"correct": "Jadę do Krakowa.",
+"alternatives": [],
+"extra": [
+"jedziesz",
+"idę"
+]
+},
+{
+"id": "pls0097",
+"lesson": "pl04",
+"ru": "Мы едем на море.",
+"correct": "Jedziemy nad morze.",
+"alternatives": [],
+"extra": [
+"jadę",
+"na"
+]
+},
+{
+"id": "pls0098",
+"lesson": "pl04",
+"ru": "Я пью чай.",
+"correct": "Piję herbatę.",
+"alternatives": [],
+"extra": [
+"pijesz",
+"herbata"
+]
+},
+{
+"id": "pls0099",
+"lesson": "pl04",
+"ru": "Что ты пьёшь?",
+"correct": "Co pijesz?",
+"alternatives": [],
+"extra": [
+"piję",
+"pije"
+]
+},
+{
+"id": "pls0100",
+"lesson": "pl04",
+"ru": "Я хочу пить.",
+"correct": "Chcę pić.",
+"alternatives": [],
+"extra": [
+"chcesz",
+"piję"
+]
+},
+{
+"id": "pls0101",
+"lesson": "pl04",
+"ru": "Ты хочешь есть?",
+"correct": "Chcesz jeść?",
+"alternatives": [],
+"extra": [
+"chcę",
+"je"
+]
+},
+{
+"id": "pls0102",
+"lesson": "pl04",
+"ru": "Я могу тебе помочь.",
+"correct": "Mogę ci pomóc.",
+"alternatives": [],
+"extra": [
+"możesz",
+"cię"
+]
+},
+{
+"id": "pls0103",
+"lesson": "pl04",
+"ru": "Ты можешь прийти?",
+"correct": "Możesz przyjść?",
+"alternatives": [],
+"extra": [
+"mogę",
+"idę"
+]
+},
+{
+"id": "pls0104",
+"lesson": "pl04",
+"ru": "Я говорю по-русски.",
+"correct": "Mówię po rosyjsku.",
+"alternatives": [],
+"extra": [
+"mówisz",
+"rosyjski"
+]
+},
+{
+"id": "pls0105",
+"lesson": "pl04",
+"ru": "Ты говоришь по-польски?",
+"correct": "Mówisz po polsku?",
+"alternatives": [],
+"extra": [
+"mówię",
+"polski"
+]
+},
+{
+"id": "pls0106",
+"lesson": "pl04",
+"ru": "Я учу польский.",
+"correct": "Uczę się polskiego.",
+"alternatives": [],
+"extra": [
+"uczysz",
+"polski"
+]
+},
+{
+"id": "pls0107",
+"lesson": "pl04",
+"ru": "Мы учим английский.",
+"correct": "Uczymy się angielskiego.",
+"alternatives": [],
+"extra": [
+"uczę",
+"angielski"
+]
+},
+{
+"id": "pls0108",
+"lesson": "pl04",
+"ru": "Я несу сумку.",
+"correct": "Niosę torbę.",
+"alternatives": [],
+"extra": [
+"niesiesz",
+"torba"
+]
+},
+{
+"id": "pls0109",
+"lesson": "pl04",
+"ru": "Я вижу море.",
+"correct": "Widzę morze.",
+"alternatives": [],
+"extra": [
+"widzisz",
+"morza"
+]
+},
+{
+"id": "pls0110",
+"lesson": "pl04",
+"ru": "Я слышу музыку.",
+"correct": "Słyszę muzykę.",
+"alternatives": [],
+"extra": [
+"słyszysz",
+"muzyka"
+]
+},
+{
+"id": "pls0111",
+"lesson": "pl04",
+"ru": "Я думаю о тебе.",
+"correct": "Myślę o tobie.",
+"alternatives": [],
+"extra": [
+"myślisz",
+"ciebie"
+]
+},
+{
+"id": "pls0112",
+"lesson": "pl04",
+"ru": "Он пишет книгу.",
+"correct": "On pisze książkę.",
+"alternatives": [],
+"extra": [
+"piszę",
+"książka"
+]
+},
+{
+"id": "pls0113",
+"lesson": "pl04",
+"ru": "Мы пьём воду.",
+"correct": "Pijemy wodę.",
+"alternatives": [],
+"extra": [
+"piję",
+"woda"
+]
+},
+{
+"id": "pls0114",
+"lesson": "pl04",
+"ru": "Что ты делаешь?",
+"correct": "Co robisz?",
+"alternatives": [],
+"extra": [
+"robię",
+"robi"
+]
+},
+{
+"id": "pls0115",
+"lesson": "pl04",
+"ru": "Я делаю бутерброд.",
+"correct": "Robię kanapkę.",
+"alternatives": [],
+"extra": [
+"robisz",
+"kanapka"
+]
+},
+{
+"id": "pls0116",
+"lesson": "pl04",
+"ru": "Ты много работаешь.",
+"correct": "Dużo pracujesz.",
+"alternatives": [
+"Pracujesz dużo."
+],
+"extra": [
+"pracuję",
+"pracować"
+]
+},
+{
+"id": "pls0117",
+"lesson": "pl04",
+"ru": "Я работаю в офисе.",
+"correct": "Pracuję w biurze.",
+"alternatives": [],
+"extra": [
+"pracujesz",
+"biuro"
+]
+},
+{
+"id": "pls0118",
+"lesson": "pl04",
+"ru": "Я покупаю хлеб.",
+"correct": "Kupuję chleb.",
+"alternatives": [],
+"extra": [
+"kupujesz",
+"kupić"
+]
+},
+{
+"id": "pls0119",
+"lesson": "pl04",
+"ru": "Они пьют сок.",
+"correct": "Oni piją sok.",
+"alternatives": [],
+"extra": [
+"pije",
+"piję"
+]
+},
+{
+"id": "pls0120",
+"lesson": "pl04",
+"ru": "Мы идём в кино.",
+"correct": "Idziemy do kina.",
+"alternatives": [],
+"extra": [
+"idę",
+"kino"
+]
+},
+{
+"id": "pls0121",
+"lesson": "pl04",
+"ru": "Я сплю восемь часов.",
+"correct": "Śpię osiem godzin.",
+"alternatives": [],
+"extra": [
+"śpisz",
+"godziny"
+]
+},
+{
+"id": "pls0122",
+"lesson": "pl05",
+"ru": "Я живу в Варшаве.",
+"correct": "Mieszkam w Warszawie.",
+"alternatives": [],
+"extra": [
+"mieszkasz",
+"Warszawa"
+]
+},
+{
+"id": "pls0123",
+"lesson": "pl05",
+"ru": "Где ты живёшь?",
+"correct": "Gdzie mieszkasz?",
+"alternatives": [],
+"extra": [
+"mieszkam",
+"mieszka"
+]
+},
+{
+"id": "pls0124",
+"lesson": "pl05",
+"ru": "У меня есть кот.",
+"correct": "Mam kota.",
+"alternatives": [],
+"extra": [
+"masz",
+"kot"
+]
+},
+{
+"id": "pls0125",
+"lesson": "pl05",
+"ru": "У тебя есть брат?",
+"correct": "Masz brata?",
+"alternatives": [],
+"extra": [
+"mam",
+"brat"
+]
+},
+{
+"id": "pls0126",
+"lesson": "pl05",
+"ru": "Я читаю книгу.",
+"correct": "Czytam książkę.",
+"alternatives": [],
+"extra": [
+"czytasz",
+"książka"
+]
+},
+{
+"id": "pls0127",
+"lesson": "pl05",
+"ru": "Что ты читаешь?",
+"correct": "Co czytasz?",
+"alternatives": [],
+"extra": [
+"czytam",
+"czyta"
+]
+},
+{
+"id": "pls0128",
+"lesson": "pl05",
+"ru": "Я люблю свою маму.",
+"correct": "Kocham swoją mamę.",
+"alternatives": [],
+"extra": [
+"kochasz",
+"mama"
+]
+},
+{
+"id": "pls0129",
+"lesson": "pl05",
+"ru": "Я слушаю музыку.",
+"correct": "Słucham muzyki.",
+"alternatives": [],
+"extra": [
+"słuchasz",
+"muzyka"
+]
+},
+{
+"id": "pls0130",
+"lesson": "pl05",
+"ru": "Я жду автобус.",
+"correct": "Czekam na autobus.",
+"alternatives": [],
+"extra": [
+"czekasz",
+"autobusu"
+]
+},
+{
+"id": "pls0131",
+"lesson": "pl05",
+"ru": "Ты меня понимаешь?",
+"correct": "Rozumiesz mnie?",
+"alternatives": [],
+"extra": [
+"rozumiem",
+"mi"
+]
+},
+{
+"id": "pls0132",
+"lesson": "pl05",
+"ru": "Я понимаю.",
+"correct": "Rozumiem.",
+"alternatives": [],
+"extra": [
+"rozumiesz",
+"rozumie"
+]
+},
+{
+"id": "pls0133",
+"lesson": "pl05",
+"ru": "Я знаю.",
+"correct": "Wiem.",
+"alternatives": [],
+"extra": [
+"wiesz",
+"wie"
+]
+},
+{
+"id": "pls0134",
+"lesson": "pl05",
+"ru": "Ты знаешь, где банк?",
+"correct": "Wiesz, gdzie jest bank?",
+"alternatives": [],
+"extra": [
+"wiem",
+"banku"
+]
+},
+{
+"id": "pls0135",
+"lesson": "pl05",
+"ru": "Я ем яблоко.",
+"correct": "Jem jabłko.",
+"alternatives": [],
+"extra": [
+"jesz",
+"je"
+]
+},
+{
+"id": "pls0136",
+"lesson": "pl05",
+"ru": "Что ты ешь?",
+"correct": "Co jesz?",
+"alternatives": [],
+"extra": [
+"jem",
+"je"
+]
+},
+{
+"id": "pls0137",
+"lesson": "pl05",
+"ru": "Мы обедаем дома.",
+"correct": "Jemy obiad w domu.",
+"alternatives": [
+"W domu jemy obiad."
+],
+"extra": [
+"jem",
+"dom"
+]
+},
+{
+"id": "pls0138",
+"lesson": "pl05",
+"ru": "Она знает это слово.",
+"correct": "Ona zna to słowo.",
+"alternatives": [],
+"extra": [
+"znam",
+"znasz"
+]
+},
+{
+"id": "pls0139",
+"lesson": "pl05",
+"ru": "Я знаю Томека.",
+"correct": "Znam Tomka.",
+"alternatives": [],
+"extra": [
+"znasz",
+"Tomek"
+]
+},
+{
+"id": "pls0140",
+"lesson": "pl05",
+"ru": "Я смотрю фильм.",
+"correct": "Oglądam film.",
+"alternatives": [],
+"extra": [
+"oglądasz",
+"filmu"
+]
+},
+{
+"id": "pls0141",
+"lesson": "pl05",
+"ru": "Мы смотрим телевизор.",
+"correct": "Oglądamy telewizję.",
+"alternatives": [],
+"extra": [
+"oglądam",
+"telewizja"
+]
+},
+{
+"id": "pls0142",
+"lesson": "pl05",
+"ru": "Ты играешь в футбол?",
+"correct": "Grasz w piłkę nożną?",
+"alternatives": [],
+"extra": [
+"gram",
+"gra"
+]
+},
+{
+"id": "pls0143",
+"lesson": "pl05",
+"ru": "Я играю на гитаре.",
+"correct": "Gram na gitarze.",
+"alternatives": [],
+"extra": [
+"grasz",
+"gitara"
+]
+},
+{
+"id": "pls0144",
+"lesson": "pl05",
+"ru": "Я отвечаю на вопрос.",
+"correct": "Odpowiadam na pytanie.",
+"alternatives": [],
+"extra": [
+"odpowiadasz",
+"pytania"
+]
+},
+{
+"id": "pls0145",
+"lesson": "pl05",
+"ru": "Я убираю комнату.",
+"correct": "Sprzątam pokój.",
+"alternatives": [],
+"extra": [
+"sprzątasz",
+"pokoju"
+]
+},
+{
+"id": "pls0146",
+"lesson": "pl05",
+"ru": "Они живут в Кракове.",
+"correct": "Oni mieszkają w Krakowie.",
+"alternatives": [],
+"extra": [
+"mieszka",
+"Kraków"
+]
+},
+{
+"id": "pls0147",
+"lesson": "pl05",
+"ru": "Вы живёте здесь?",
+"correct": "Mieszkacie tutaj?",
+"alternatives": [
+"Tutaj mieszkacie?"
+],
+"extra": [
+"mieszkamy",
+"mieszka"
+]
+},
+{
+"id": "pls0148",
+"lesson": "pl05",
+"ru": "У нас есть собака.",
+"correct": "Mamy psa.",
+"alternatives": [],
+"extra": [
+"mam",
+"pies"
+]
+},
+{
+"id": "pls0149",
+"lesson": "pl05",
+"ru": "У них двое детей.",
+"correct": "Mają dwoje dzieci.",
+"alternatives": [],
+"extra": [
+"ma",
+"dwa"
+]
+},
+{
+"id": "pls0150",
+"lesson": "pl05",
+"ru": "Я помогаю маме.",
+"correct": "Pomagam mamie.",
+"alternatives": [],
+"extra": [
+"pomagasz",
+"mama"
+]
+},
+{
+"id": "pls0151",
+"lesson": "pl05",
+"ru": "Я жду тебя.",
+"correct": "Czekam na ciebie.",
+"alternatives": [],
+"extra": [
+"czekasz",
+"tobie"
+]
+},
+{
+"id": "pls0152",
+"lesson": "pl06",
+"ru": "Я не знаю.",
+"correct": "Nie wiem.",
+"alternatives": [],
+"extra": [
+"wiesz",
+"wie"
+]
+},
+{
+"id": "pls0153",
+"lesson": "pl06",
+"ru": "Я не понимаю.",
+"correct": "Nie rozumiem.",
+"alternatives": [],
+"extra": [
+"rozumiesz",
+"tak"
+]
+},
+{
+"id": "pls0154",
+"lesson": "pl06",
+"ru": "Я не голодна.",
+"correct": "Nie jestem głodna.",
+"alternatives": [],
+"extra": [
+"jest",
+"głodny"
+]
+},
+{
+"id": "pls0155",
+"lesson": "pl06",
+"ru": "У меня нет времени.",
+"correct": "Nie mam czasu.",
+"alternatives": [],
+"extra": [
+"czas",
+"masz"
+]
+},
+{
+"id": "pls0156",
+"lesson": "pl06",
+"ru": "У меня нет кота.",
+"correct": "Nie mam kota.",
+"alternatives": [],
+"extra": [
+"kot",
+"masz"
+]
+},
+{
+"id": "pls0157",
+"lesson": "pl06",
+"ru": "Я не пью кофе.",
+"correct": "Nie piję kawy.",
+"alternatives": [],
+"extra": [
+"kawę",
+"pijesz"
+]
+},
+{
+"id": "pls0158",
+"lesson": "pl06",
+"ru": "Я не ем мясо.",
+"correct": "Nie jem mięsa.",
+"alternatives": [],
+"extra": [
+"mięso",
+"jesz"
+]
+},
+{
+"id": "pls0159",
+"lesson": "pl06",
+"ru": "Он не говорит по-русски.",
+"correct": "On nie mówi po rosyjsku.",
+"alternatives": [],
+"extra": [
+"mówię",
+"rosyjski"
+]
+},
+{
+"id": "pls0160",
+"lesson": "pl06",
+"ru": "Мы здесь не живём.",
+"correct": "Nie mieszkamy tutaj.",
+"alternatives": [
+"Tutaj nie mieszkamy."
+],
+"extra": [
+"mieszkam",
+"tak"
+]
+},
+{
+"id": "pls0161",
+"lesson": "pl06",
+"ru": "Это не моя сумка.",
+"correct": "To nie jest moja torba.",
+"alternatives": [
+"To nie moja torba."
+],
+"extra": [
+"mój",
+"są"
+]
+},
+{
+"id": "pls0162",
+"lesson": "pl06",
+"ru": "Я не устала.",
+"correct": "Nie jestem zmęczona.",
+"alternatives": [],
+"extra": [
+"zmęczony",
+"jest"
+]
+},
+{
+"id": "pls0163",
+"lesson": "pl06",
+"ru": "Сегодня не холодно.",
+"correct": "Dzisiaj nie jest zimno.",
+"alternatives": [],
+"extra": [
+"zimna",
+"tak"
+]
+},
+{
+"id": "pls0164",
+"lesson": "pl06",
+"ru": "Не плачь.",
+"correct": "Nie płacz.",
+"alternatives": [],
+"extra": [
+"płaczę",
+"tak"
+]
+},
+{
+"id": "pls0165",
+"lesson": "pl06",
+"ru": "Не волнуйся!",
+"correct": "Nie martw się!",
+"alternatives": [],
+"extra": [
+"martwię",
+"tak"
+]
+},
+{
+"id": "pls0166",
+"lesson": "pl06",
+"ru": "У нас нет хлеба.",
+"correct": "Nie mamy chleba.",
+"alternatives": [],
+"extra": [
+"chleb",
+"mam"
+]
+},
+{
+"id": "pls0167",
+"lesson": "pl06",
+"ru": "Я тебя не вижу.",
+"correct": "Nie widzę cię.",
+"alternatives": [],
+"extra": [
+"widzisz",
+"ty"
+]
+},
+{
+"id": "pls0168",
+"lesson": "pl06",
+"ru": "Я тебя не слышу.",
+"correct": "Nie słyszę cię.",
+"alternatives": [],
+"extra": [
+"słyszysz",
+"ty"
+]
+},
+{
+"id": "pls0169",
+"lesson": "pl06",
+"ru": "Она не любит рыбу.",
+"correct": "Ona nie lubi ryby.",
+"alternatives": [],
+"extra": [
+"rybę",
+"lubię"
+]
+},
+{
+"id": "pls0170",
+"lesson": "pl06",
+"ru": "Ты сегодня не работаешь?",
+"correct": "Nie pracujesz dzisiaj?",
+"alternatives": [
+"Dzisiaj nie pracujesz?"
+],
+"extra": [
+"pracuję",
+"tak"
+]
+},
+{
+"id": "pls0171",
+"lesson": "pl06",
+"ru": "Магазин не открыт.",
+"correct": "Sklep nie jest otwarty.",
+"alternatives": [],
+"extra": [
+"otwarta",
+"są"
+]
+},
+{
+"id": "pls0172",
+"lesson": "pl06",
+"ru": "Я не хочу спать.",
+"correct": "Nie chcę spać.",
+"alternatives": [],
+"extra": [
+"chcesz",
+"śpię"
+]
+},
+{
+"id": "pls0173",
+"lesson": "pl06",
+"ru": "Нет, спасибо.",
+"correct": "Nie, dziękuję.",
+"alternatives": [],
+"extra": [
+"tak",
+"proszę"
+]
+},
+{
+"id": "pls0174",
+"lesson": "pl06",
+"ru": "Я не помню.",
+"correct": "Nie pamiętam.",
+"alternatives": [],
+"extra": [
+"pamiętasz",
+"tak"
+]
+},
+{
+"id": "pls0175",
+"lesson": "pl06",
+"ru": "Мы не можем прийти.",
+"correct": "Nie możemy przyjść.",
+"alternatives": [],
+"extra": [
+"mogę",
+"tak"
+]
+},
+{
+"id": "pls0176",
+"lesson": "pl06",
+"ru": "У меня нет денег.",
+"correct": "Nie mam pieniędzy.",
+"alternatives": [],
+"extra": [
+"pieniądze",
+"masz"
+]
+},
+{
+"id": "pls0177",
+"lesson": "pl06",
+"ru": "Это не проблема.",
+"correct": "To nie jest problem.",
+"alternatives": [
+"To nie problem."
+],
+"extra": [
+"problemu",
+"są"
+]
+},
+{
+"id": "pls0178",
+"lesson": "pl06",
+"ru": "Его нет дома.",
+"correct": "Nie ma go w domu.",
+"alternatives": [],
+"extra": [
+"jest",
+"on"
+]
+},
+{
+"id": "pls0179",
+"lesson": "pl06",
+"ru": "Я не курю.",
+"correct": "Nie palę.",
+"alternatives": [],
+"extra": [
+"palisz",
+"tak"
+]
+},
+{
+"id": "pls0180",
+"lesson": "pl06",
+"ru": "Не открывай окно.",
+"correct": "Nie otwieraj okna.",
+"alternatives": [],
+"extra": [
+"okno",
+"otwieram"
+]
+},
+{
+"id": "pls0181",
+"lesson": "pl06",
+"ru": "Я не люблю зиму.",
+"correct": "Nie lubię zimy.",
+"alternatives": [],
+"extra": [
+"zimę",
+"lubisz"
+]
+},
+{
+"id": "pls0182",
+"lesson": "pl07",
+"ru": "У тебя есть кот?",
+"correct": "Czy masz kota?",
+"alternatives": [],
+"extra": [
+"mam",
+"kot"
+]
+},
+{
+"id": "pls0183",
+"lesson": "pl07",
+"ru": "Ты говоришь по-польски?",
+"correct": "Czy mówisz po polsku?",
+"alternatives": [],
+"extra": [
+"mówię",
+"polski"
+]
+},
+{
+"id": "pls0184",
+"lesson": "pl07",
+"ru": "Ты студентка?",
+"correct": "Czy jesteś studentką?",
+"alternatives": [],
+"extra": [
+"jestem",
+"studentka"
+]
+},
+{
+"id": "pls0185",
+"lesson": "pl07",
+"ru": "Это твоя сумка?",
+"correct": "Czy to twoja torba?",
+"alternatives": [],
+"extra": [
+"twój",
+"torby"
+]
+},
+{
+"id": "pls0186",
+"lesson": "pl07",
+"ru": "Ты любишь кофе?",
+"correct": "Czy lubisz kawę?",
+"alternatives": [],
+"extra": [
+"lubię",
+"kawa"
+]
+},
+{
+"id": "pls0187",
+"lesson": "pl07",
+"ru": "Вы здесь живёте?",
+"correct": "Czy mieszkacie tutaj?",
+"alternatives": [
+"Czy tutaj mieszkacie?"
+],
+"extra": [
+"mieszkamy",
+"mieszka"
+]
+},
+{
+"id": "pls0188",
+"lesson": "pl07",
+"ru": "Ты меня понимаешь?",
+"correct": "Czy rozumiesz mnie?",
+"alternatives": [
+"Czy mnie rozumiesz?"
+],
+"extra": [
+"rozumiem",
+"mi"
+]
+},
+{
+"id": "pls0189",
+"lesson": "pl07",
+"ru": "Ты голодна?",
+"correct": "Czy jesteś głodna?",
+"alternatives": [],
+"extra": [
+"jestem",
+"głodny"
+]
+},
+{
+"id": "pls0190",
+"lesson": "pl07",
+"ru": "Можешь мне помочь?",
+"correct": "Czy możesz mi pomóc?",
+"alternatives": [],
+"extra": [
+"mogę",
+"mnie"
+]
+},
+{
+"id": "pls0191",
+"lesson": "pl07",
+"ru": "Где вокзал?",
+"correct": "Gdzie jest dworzec?",
+"alternatives": [],
+"extra": [
+"czy",
+"dworca"
+]
+},
+{
+"id": "pls0192",
+"lesson": "pl07",
+"ru": "Что это?",
+"correct": "Co to jest?",
+"alternatives": [],
+"extra": [
+"czy",
+"kto"
+]
+},
+{
+"id": "pls0193",
+"lesson": "pl07",
+"ru": "Кто это?",
+"correct": "Kto to jest?",
+"alternatives": [],
+"extra": [
+"co",
+"czy"
+]
+},
+{
+"id": "pls0194",
+"lesson": "pl07",
+"ru": "Когда урок?",
+"correct": "Kiedy jest lekcja?",
+"alternatives": [],
+"extra": [
+"czy",
+"lekcji"
+]
+},
+{
+"id": "pls0195",
+"lesson": "pl07",
+"ru": "Почему ты грустная?",
+"correct": "Dlaczego jesteś smutna?",
+"alternatives": [],
+"extra": [
+"czy",
+"smutny"
+]
+},
+{
+"id": "pls0196",
+"lesson": "pl07",
+"ru": "Как дела?",
+"correct": "Jak się masz?",
+"alternatives": [],
+"extra": [
+"czy",
+"mam"
+]
+},
+{
+"id": "pls0197",
+"lesson": "pl07",
+"ru": "Сколько это стоит?",
+"correct": "Ile to kosztuje?",
+"alternatives": [],
+"extra": [
+"czy",
+"kosztować"
+]
+},
+{
+"id": "pls0198",
+"lesson": "pl07",
+"ru": "Который час?",
+"correct": "Która jest godzina?",
+"alternatives": [],
+"extra": [
+"który",
+"czy"
+]
+},
+{
+"id": "pls0199",
+"lesson": "pl07",
+"ru": "Ты сегодня свободна?",
+"correct": "Czy jesteś dzisiaj wolna?",
+"alternatives": [
+"Czy dzisiaj jesteś wolna?"
+],
+"extra": [
+"jestem",
+"wolny"
+]
+},
+{
+"id": "pls0200",
+"lesson": "pl07",
+"ru": "У вас есть дети?",
+"correct": "Czy macie dzieci?",
+"alternatives": [],
+"extra": [
+"mamy",
+"dziecko"
+]
+},
+{
+"id": "pls0201",
+"lesson": "pl07",
+"ru": "Ты знаешь Анну?",
+"correct": "Czy znasz Annę?",
+"alternatives": [],
+"extra": [
+"znam",
+"Anna"
+]
+},
+{
+"id": "pls0202",
+"lesson": "pl07",
+"ru": "Хочешь чаю?",
+"correct": "Czy chcesz herbaty?",
+"alternatives": [],
+"extra": [
+"chcę",
+"herbata"
+]
+},
+{
+"id": "pls0203",
+"lesson": "pl07",
+"ru": "Это далеко?",
+"correct": "Czy to daleko?",
+"alternatives": [],
+"extra": [
+"blisko",
+"daleki"
+]
+},
+{
+"id": "pls0204",
+"lesson": "pl07",
+"ru": "Где ты работаешь?",
+"correct": "Gdzie pracujesz?",
+"alternatives": [],
+"extra": [
+"czy",
+"pracuję"
+]
+},
+{
+"id": "pls0205",
+"lesson": "pl07",
+"ru": "Что ты любишь?",
+"correct": "Co lubisz?",
+"alternatives": [],
+"extra": [
+"lubię",
+"czy"
+]
+},
+{
+"id": "pls0206",
+"lesson": "pl07",
+"ru": "Куда мы идём?",
+"correct": "Dokąd idziemy?",
+"alternatives": [],
+"extra": [
+"idę",
+"czy"
+]
+},
+{
+"id": "pls0207",
+"lesson": "pl07",
+"ru": "Откуда ты?",
+"correct": "Skąd jesteś?",
+"alternatives": [],
+"extra": [
+"gdzie",
+"jestem"
+]
+},
+{
+"id": "pls0208",
+"lesson": "pl07",
+"ru": "Ты устала?",
+"correct": "Czy jesteś zmęczona?",
+"alternatives": [],
+"extra": [
+"jestem",
+"zmęczony"
+]
+},
+{
+"id": "pls0209",
+"lesson": "pl07",
+"ru": "Там есть магазин?",
+"correct": "Czy tam jest sklep?",
+"alternatives": [],
+"extra": [
+"sklepu",
+"są"
+]
+},
+{
+"id": "pls0210",
+"lesson": "pl07",
+"ru": "Сколько тебе лет?",
+"correct": "Ile masz lat?",
+"alternatives": [],
+"extra": [
+"czy",
+"jesteś"
+]
+},
+{
+"id": "pls0211",
+"lesson": "pl07",
+"ru": "Можно войти?",
+"correct": "Czy mogę wejść?",
+"alternatives": [],
+"extra": [
+"możesz",
+"iść"
+]
+},
+{
+"id": "pls0212",
+"lesson": "pl08",
+"ru": "Я пью воду.",
+"correct": "Piję wodę.",
+"alternatives": [],
+"extra": [
+"woda",
+"pijesz"
+]
+},
+{
+"id": "pls0213",
+"lesson": "pl08",
+"ru": "Я ем суп.",
+"correct": "Jem zupę.",
+"alternatives": [],
+"extra": [
+"zupa",
+"zupy"
+]
+},
+{
+"id": "pls0214",
+"lesson": "pl08",
+"ru": "Я люблю маму.",
+"correct": "Kocham mamę.",
+"alternatives": [],
+"extra": [
+"mama",
+"mamy"
+]
+},
+{
+"id": "pls0215",
+"lesson": "pl08",
+"ru": "Я вижу кота.",
+"correct": "Widzę kota.",
+"alternatives": [],
+"extra": [
+"kot",
+"kotem"
+]
+},
+{
+"id": "pls0216",
+"lesson": "pl08",
+"ru": "У меня есть брат.",
+"correct": "Mam brata.",
+"alternatives": [],
+"extra": [
+"brat",
+"bratem"
+]
+},
+{
+"id": "pls0217",
+"lesson": "pl08",
+"ru": "У меня есть сестра.",
+"correct": "Mam siostrę.",
+"alternatives": [],
+"extra": [
+"siostra",
+"siostry"
+]
+},
+{
+"id": "pls0218",
+"lesson": "pl08",
+"ru": "Я покупаю молоко.",
+"correct": "Kupuję mleko.",
+"alternatives": [],
+"extra": [
+"kupujesz",
+"mlekiem"
+]
+},
+{
+"id": "pls0219",
+"lesson": "pl08",
+"ru": "Я читаю газету.",
+"correct": "Czytam gazetę.",
+"alternatives": [],
+"extra": [
+"gazeta",
+"gazety"
+]
+},
+{
+"id": "pls0220",
+"lesson": "pl08",
+"ru": "Я жду маму.",
+"correct": "Czekam na mamę.",
+"alternatives": [],
+"extra": [
+"mama",
+"mamy"
+]
+},
+{
+"id": "pls0221",
+"lesson": "pl08",
+"ru": "Я знаю Анну.",
+"correct": "Znam Annę.",
+"alternatives": [],
+"extra": [
+"Anna",
+"Anny"
+]
+},
+{
+"id": "pls0222",
+"lesson": "pl08",
+"ru": "Я пишу сообщение.",
+"correct": "Piszę wiadomość.",
+"alternatives": [],
+"extra": [
+"wiadomości",
+"wiadomością"
+]
+},
+{
+"id": "pls0223",
+"lesson": "pl08",
+"ru": "Мы заказываем пиццу.",
+"correct": "Zamawiamy pizzę.",
+"alternatives": [],
+"extra": [
+"pizza",
+"pizzy"
+]
+},
+{
+"id": "pls0224",
+"lesson": "pl08",
+"ru": "Возьми зонт.",
+"correct": "Weź parasol.",
+"alternatives": [],
+"extra": [
+"parasola",
+"parasolem"
+]
+},
+{
+"id": "pls0225",
+"lesson": "pl08",
+"ru": "Я знаю этого мужчину.",
+"correct": "Znam tego mężczyznę.",
+"alternatives": [],
+"extra": [
+"ten",
+"mężczyzna"
+]
+},
+{
+"id": "pls0226",
+"lesson": "pl08",
+"ru": "У меня есть собака.",
+"correct": "Mam psa.",
+"alternatives": [],
+"extra": [
+"pies",
+"psem"
+]
+},
+{
+"id": "pls0227",
+"lesson": "pl08",
+"ru": "Я вижу маленькую девочку.",
+"correct": "Widzę małą dziewczynkę.",
+"alternatives": [],
+"extra": [
+"mała",
+"dziewczynka"
+]
+},
+{
+"id": "pls0228",
+"lesson": "pl08",
+"ru": "Я люблю свою работу.",
+"correct": "Kocham swoją pracę.",
+"alternatives": [],
+"extra": [
+"praca",
+"swoja"
+]
+},
+{
+"id": "pls0229",
+"lesson": "pl08",
+"ru": "Я ем яйцо.",
+"correct": "Jem jajko.",
+"alternatives": [],
+"extra": [
+"jajkiem",
+"jesz"
+]
+},
+{
+"id": "pls0230",
+"lesson": "pl08",
+"ru": "Я покупаю новую сумку.",
+"correct": "Kupuję nową torbę.",
+"alternatives": [],
+"extra": [
+"nowa",
+"torba"
+]
+},
+{
+"id": "pls0231",
+"lesson": "pl08",
+"ru": "Я знаю это слово.",
+"correct": "Znam to słowo.",
+"alternatives": [],
+"extra": [
+"ten",
+"słowa"
+]
+},
+{
+"id": "pls0232",
+"lesson": "pl08",
+"ru": "Мы навещаем бабушку.",
+"correct": "Odwiedzamy babcię.",
+"alternatives": [],
+"extra": [
+"babcia",
+"babci"
+]
+},
+{
+"id": "pls0233",
+"lesson": "pl08",
+"ru": "Я надеваю куртку.",
+"correct": "Zakładam kurtkę.",
+"alternatives": [],
+"extra": [
+"kurtka",
+"kurtki"
+]
+},
+{
+"id": "pls0234",
+"lesson": "pl08",
+"ru": "Он любит Олю.",
+"correct": "On kocha Olę.",
+"alternatives": [],
+"extra": [
+"Ola",
+"Oli"
+]
+},
+{
+"id": "pls0235",
+"lesson": "pl08",
+"ru": "Я беру такси.",
+"correct": "Biorę taksówkę.",
+"alternatives": [],
+"extra": [
+"taksówka",
+"taksówki"
+]
+},
+{
+"id": "pls0236",
+"lesson": "pl08",
+"ru": "У неё есть муж.",
+"correct": "Ona ma męża.",
+"alternatives": [],
+"extra": [
+"mąż",
+"mężem"
+]
+},
+{
+"id": "pls0237",
+"lesson": "pl08",
+"ru": "Я вижу красивую птицу.",
+"correct": "Widzę pięknego ptaka.",
+"alternatives": [],
+"extra": [
+"piękny",
+"ptak"
+]
+},
+{
+"id": "pls0238",
+"lesson": "pl08",
+"ru": "Я пью горячий чай.",
+"correct": "Piję gorącą herbatę.",
+"alternatives": [],
+"extra": [
+"gorąca",
+"herbata"
+]
+},
+{
+"id": "pls0239",
+"lesson": "pl08",
+"ru": "Я открываю дверь.",
+"correct": "Otwieram drzwi.",
+"alternatives": [],
+"extra": [
+"drzwiami",
+"otwierasz"
+]
+},
+{
+"id": "pls0240",
+"lesson": "pl08",
+"ru": "Я делаю домашнее задание.",
+"correct": "Robię zadanie domowe.",
+"alternatives": [],
+"extra": [
+"zadania",
+"domowego"
+]
+},
+{
+"id": "pls0241",
+"lesson": "pl08",
+"ru": "Мы пьём кофе.",
+"correct": "Pijemy kawę.",
+"alternatives": [],
+"extra": [
+"kawa",
+"kawy"
+]
+},
+{
+"id": "pls0242",
+"lesson": "pl09",
+"ru": "Нет хлеба.",
+"correct": "Nie ma chleba.",
+"alternatives": [],
+"extra": [
+"chleb",
+"jest"
+]
+},
+{
+"id": "pls0243",
+"lesson": "pl09",
+"ru": "Кофе без сахара.",
+"correct": "Kawa bez cukru.",
+"alternatives": [],
+"extra": [
+"cukier",
+"cukrem"
+]
+},
+{
+"id": "pls0244",
+"lesson": "pl09",
+"ru": "Чай без лимона.",
+"correct": "Herbata bez cytryny.",
+"alternatives": [],
+"extra": [
+"cytryna",
+"cytryną"
+]
+},
+{
+"id": "pls0245",
+"lesson": "pl09",
+"ru": "Я иду в школу.",
+"correct": "Idę do szkoły.",
+"alternatives": [],
+"extra": [
+"szkoła",
+"szkole"
+]
+},
+{
+"id": "pls0246",
+"lesson": "pl09",
+"ru": "Я еду в Варшаву.",
+"correct": "Jadę do Warszawy.",
+"alternatives": [],
+"extra": [
+"Warszawa",
+"Warszawie"
+]
+},
+{
+"id": "pls0247",
+"lesson": "pl09",
+"ru": "Я из Москвы.",
+"correct": "Jestem z Moskwy.",
+"alternatives": [],
+"extra": [
+"Moskwa",
+"Moskwie"
+]
+},
+{
+"id": "pls0248",
+"lesson": "pl09",
+"ru": "Стакан воды, пожалуйста.",
+"correct": "Szklankę wody, proszę.",
+"alternatives": [],
+"extra": [
+"woda",
+"wodę"
+]
+},
+{
+"id": "pls0249",
+"lesson": "pl09",
+"ru": "Килограмм яблок.",
+"correct": "Kilogram jabłek.",
+"alternatives": [],
+"extra": [
+"jabłka",
+"jabłko"
+]
+},
+{
+"id": "pls0250",
+"lesson": "pl09",
+"ru": "У меня много работы.",
+"correct": "Mam dużo pracy.",
+"alternatives": [],
+"extra": [
+"praca",
+"pracę"
+]
+},
+{
+"id": "pls0251",
+"lesson": "pl09",
+"ru": "Я ищу телефон.",
+"correct": "Szukam telefonu.",
+"alternatives": [],
+"extra": [
+"telefon",
+"telefonem"
+]
+},
+{
+"id": "pls0252",
+"lesson": "pl09",
+"ru": "Я ищу работу.",
+"correct": "Szukam pracy.",
+"alternatives": [],
+"extra": [
+"pracę",
+"praca"
+]
+},
+{
+"id": "pls0253",
+"lesson": "pl09",
+"ru": "Нет проблем!",
+"correct": "Nie ma problemu!",
+"alternatives": [],
+"extra": [
+"problem",
+"jest"
+]
+},
+{
+"id": "pls0254",
+"lesson": "pl09",
+"ru": "Мамы нет дома.",
+"correct": "Mamy nie ma w domu.",
+"alternatives": [],
+"extra": [
+"mama",
+"jest"
+]
+},
+{
+"id": "pls0255",
+"lesson": "pl09",
+"ru": "Чашка чая.",
+"correct": "Filiżanka herbaty.",
+"alternatives": [],
+"extra": [
+"herbata",
+"herbatę"
+]
+},
+{
+"id": "pls0256",
+"lesson": "pl09",
+"ru": "Бутылка вина.",
+"correct": "Butelka wina.",
+"alternatives": [],
+"extra": [
+"wino",
+"winem"
+]
+},
+{
+"id": "pls0257",
+"lesson": "pl09",
+"ru": "Мне нужна помощь.",
+"correct": "Potrzebuję pomocy.",
+"alternatives": [],
+"extra": [
+"pomoc",
+"pomocą"
+]
+},
+{
+"id": "pls0258",
+"lesson": "pl09",
+"ru": "Я иду к врачу.",
+"correct": "Idę do lekarza.",
+"alternatives": [],
+"extra": [
+"lekarz",
+"lekarzem"
+]
+},
+{
+"id": "pls0259",
+"lesson": "pl09",
+"ru": "Дом моего брата.",
+"correct": "Dom mojego brata.",
+"alternatives": [],
+"extra": [
+"mój",
+"brat"
+]
+},
+{
+"id": "pls0260",
+"lesson": "pl09",
+"ru": "Машина моей мамы.",
+"correct": "Samochód mojej mamy.",
+"alternatives": [],
+"extra": [
+"moja",
+"mama"
+]
+},
+{
+"id": "pls0261",
+"lesson": "pl09",
+"ru": "Я боюсь собак.",
+"correct": "Boję się psów.",
+"alternatives": [],
+"extra": [
+"psy",
+"pies"
+]
+},
+{
+"id": "pls0262",
+"lesson": "pl09",
+"ru": "У меня нет брата.",
+"correct": "Nie mam brata.",
+"alternatives": [],
+"extra": [
+"brat",
+"bratem"
+]
+},
+{
+"id": "pls0263",
+"lesson": "pl09",
+"ru": "Много людей.",
+"correct": "Dużo ludzi.",
+"alternatives": [],
+"extra": [
+"ludzie",
+"ludźmi"
+]
+},
+{
+"id": "pls0264",
+"lesson": "pl09",
+"ru": "Мало времени.",
+"correct": "Mało czasu.",
+"alternatives": [],
+"extra": [
+"czas",
+"czasem"
+]
+},
+{
+"id": "pls0265",
+"lesson": "pl09",
+"ru": "Я не пью молоко.",
+"correct": "Nie piję mleka.",
+"alternatives": [],
+"extra": [
+"mleko",
+"mlekiem"
+]
+},
+{
+"id": "pls0266",
+"lesson": "pl09",
+"ru": "Я слушаю музыку.",
+"correct": "Słucham muzyki.",
+"alternatives": [],
+"extra": [
+"muzykę",
+"muzyka"
+]
+},
+{
+"id": "pls0267",
+"lesson": "pl09",
+"ru": "Я иду домой.",
+"correct": "Idę do domu.",
+"alternatives": [],
+"extra": [
+"dom",
+"domem"
+]
+},
+{
+"id": "pls0268",
+"lesson": "pl09",
+"ru": "Подарок от мамы.",
+"correct": "Prezent od mamy.",
+"alternatives": [],
+"extra": [
+"mama",
+"mamę"
+]
+},
+{
+"id": "pls0269",
+"lesson": "pl09",
+"ru": "Парк рядом с домом.",
+"correct": "Park jest obok domu.",
+"alternatives": [],
+"extra": [
+"dom",
+"domem"
+]
+},
+{
+"id": "pls0270",
+"lesson": "pl09",
+"ru": "Пять яблок.",
+"correct": "Pięć jabłek.",
+"alternatives": [],
+"extra": [
+"jabłka",
+"jabłko"
+]
+},
+{
+"id": "pls0271",
+"lesson": "pl09",
+"ru": "Десять минут.",
+"correct": "Dziesięć minut.",
+"alternatives": [],
+"extra": [
+"minuty",
+"minuta"
+]
+},
+{
+"id": "pls0272",
+"lesson": "pl10",
+"ru": "Мы живём в Кракове.",
+"correct": "Mieszkamy w Krakowie.",
+"alternatives": [],
+"extra": [
+"Kraków",
+"Krakowa"
+]
+},
+{
+"id": "pls0273",
+"lesson": "pl10",
+"ru": "Я в школе.",
+"correct": "Jestem w szkole.",
+"alternatives": [],
+"extra": [
+"szkoła",
+"szkoły"
+]
+},
+{
+"id": "pls0274",
+"lesson": "pl10",
+"ru": "Книга на столе.",
+"correct": "Książka jest na stole.",
+"alternatives": [],
+"extra": [
+"stół",
+"stołu"
+]
+},
+{
+"id": "pls0275",
+"lesson": "pl10",
+"ru": "Кот на диване.",
+"correct": "Kot jest na kanapie.",
+"alternatives": [],
+"extra": [
+"kanapa",
+"kanapę"
+]
+},
+{
+"id": "pls0276",
+"lesson": "pl10",
+"ru": "Я работаю в банке.",
+"correct": "Pracuję w banku.",
+"alternatives": [],
+"extra": [
+"bank",
+"bankiem"
+]
+},
+{
+"id": "pls0277",
+"lesson": "pl10",
+"ru": "Мы в парке.",
+"correct": "Jesteśmy w parku.",
+"alternatives": [],
+"extra": [
+"park",
+"parkiem"
+]
+},
+{
+"id": "pls0278",
+"lesson": "pl10",
+"ru": "Я думаю о маме.",
+"correct": "Myślę o mamie.",
+"alternatives": [],
+"extra": [
+"mama",
+"mamę"
+]
+},
+{
+"id": "pls0279",
+"lesson": "pl10",
+"ru": "Мы говорим о фильме.",
+"correct": "Rozmawiamy o filmie.",
+"alternatives": [],
+"extra": [
+"film",
+"filmu"
+]
+},
+{
+"id": "pls0280",
+"lesson": "pl10",
+"ru": "Телефон в сумке.",
+"correct": "Telefon jest w torbie.",
+"alternatives": [],
+"extra": [
+"torba",
+"torbę"
+]
+},
+{
+"id": "pls0281",
+"lesson": "pl10",
+"ru": "Молоко в холодильнике.",
+"correct": "Mleko jest w lodówce.",
+"alternatives": [],
+"extra": [
+"lodówka",
+"lodówki"
+]
+},
+{
+"id": "pls0282",
+"lesson": "pl10",
+"ru": "Я сижу у окна.",
+"correct": "Siedzę przy oknie.",
+"alternatives": [],
+"extra": [
+"okno",
+"okna"
+]
+},
+{
+"id": "pls0283",
+"lesson": "pl10",
+"ru": "Мы гуляем по городу.",
+"correct": "Spacerujemy po mieście.",
+"alternatives": [],
+"extra": [
+"miasto",
+"miasta"
+]
+},
+{
+"id": "pls0284",
+"lesson": "pl10",
+"ru": "Я живу на третьем этаже.",
+"correct": "Mieszkam na trzecim piętrze.",
+"alternatives": [],
+"extra": [
+"trzecie",
+"piętro"
+]
+},
+{
+"id": "pls0285",
+"lesson": "pl10",
+"ru": "Он в больнице.",
+"correct": "On jest w szpitalu.",
+"alternatives": [],
+"extra": [
+"szpital",
+"szpitala"
+]
+},
+{
+"id": "pls0286",
+"lesson": "pl10",
+"ru": "Я на работе.",
+"correct": "Jestem w pracy.",
+"alternatives": [],
+"extra": [
+"praca",
+"pracę"
+]
+},
+{
+"id": "pls0287",
+"lesson": "pl10",
+"ru": "Мы в кино.",
+"correct": "Jesteśmy w kinie.",
+"alternatives": [],
+"extra": [
+"kino",
+"kina"
+]
+},
+{
+"id": "pls0288",
+"lesson": "pl10",
+"ru": "Ключи в кармане.",
+"correct": "Klucze są w kieszeni.",
+"alternatives": [],
+"extra": [
+"kieszeń",
+"kieszenią"
+]
+},
+{
+"id": "pls0289",
+"lesson": "pl10",
+"ru": "Я в Польше.",
+"correct": "Jestem w Polsce.",
+"alternatives": [],
+"extra": [
+"Polska",
+"Polski"
+]
+},
+{
+"id": "pls0290",
+"lesson": "pl10",
+"ru": "Фото на стене.",
+"correct": "Zdjęcie jest na ścianie.",
+"alternatives": [],
+"extra": [
+"ściana",
+"ścianę"
+]
+},
+{
+"id": "pls0291",
+"lesson": "pl10",
+"ru": "Он играет на гитаре.",
+"correct": "On gra na gitarze.",
+"alternatives": [],
+"extra": [
+"gitara",
+"gitarę"
+]
+},
+{
+"id": "pls0292",
+"lesson": "pl10",
+"ru": "Кот на крыше.",
+"correct": "Kot jest na dachu.",
+"alternatives": [],
+"extra": [
+"dach",
+"dachem"
+]
+},
+{
+"id": "pls0293",
+"lesson": "pl10",
+"ru": "Мы на пляже.",
+"correct": "Jesteśmy na plaży.",
+"alternatives": [],
+"extra": [
+"plaża",
+"plażę"
+]
+},
+{
+"id": "pls0294",
+"lesson": "pl10",
+"ru": "Цветы в саду.",
+"correct": "Kwiaty są w ogrodzie.",
+"alternatives": [],
+"extra": [
+"ogród",
+"ogrodu"
+]
+},
+{
+"id": "pls0295",
+"lesson": "pl10",
+"ru": "Я сплю в спальне.",
+"correct": "Śpię w sypialni.",
+"alternatives": [],
+"extra": [
+"sypialnia",
+"sypialnię"
+]
+},
+{
+"id": "pls0296",
+"lesson": "pl10",
+"ru": "Я в магазине.",
+"correct": "Jestem w sklepie.",
+"alternatives": [],
+"extra": [
+"sklep",
+"sklepu"
+]
+},
+{
+"id": "pls0297",
+"lesson": "pl10",
+"ru": "Мы встречаемся в кафе.",
+"correct": "Spotykamy się w kawiarni.",
+"alternatives": [],
+"extra": [
+"kawiarnia",
+"kawiarnię"
+]
+},
+{
+"id": "pls0298",
+"lesson": "pl10",
+"ru": "Я живу в маленьком городе.",
+"correct": "Mieszkam w małym mieście.",
+"alternatives": [],
+"extra": [
+"małe",
+"miasto"
+]
+},
+{
+"id": "pls0299",
+"lesson": "pl10",
+"ru": "Он работает в офисе.",
+"correct": "On pracuje w biurze.",
+"alternatives": [],
+"extra": [
+"biuro",
+"biura"
+]
+},
+{
+"id": "pls0300",
+"lesson": "pl10",
+"ru": "Я читаю о Польше.",
+"correct": "Czytam o Polsce.",
+"alternatives": [],
+"extra": [
+"Polska",
+"Polskę"
+]
+},
+{
+"id": "pls0301",
+"lesson": "pl10",
+"ru": "Книги на полке.",
+"correct": "Książki są na półce.",
+"alternatives": [],
+"extra": [
+"półka",
+"półkę"
+]
+},
+{
+"id": "pls0302",
+"lesson": "pl11",
+"ru": "Чай с молоком.",
+"correct": "Herbata z mlekiem.",
+"alternatives": [],
+"extra": [
+"mleko",
+"mleka"
+]
+},
+{
+"id": "pls0303",
+"lesson": "pl11",
+"ru": "Кофе с сахаром.",
+"correct": "Kawa z cukrem.",
+"alternatives": [],
+"extra": [
+"cukier",
+"cukru"
+]
+},
+{
+"id": "pls0304",
+"lesson": "pl11",
+"ru": "Я врач.",
+"correct": "Jestem lekarką.",
+"alternatives": [],
+"extra": [
+"lekarka",
+"lekarz"
+]
+},
+{
+"id": "pls0305",
+"lesson": "pl11",
+"ru": "Он учитель.",
+"correct": "On jest nauczycielem.",
+"alternatives": [],
+"extra": [
+"nauczyciel",
+"nauczyciela"
+]
+},
+{
+"id": "pls0306",
+"lesson": "pl11",
+"ru": "Она медсестра.",
+"correct": "Ona jest pielęgniarką.",
+"alternatives": [],
+"extra": [
+"pielęgniarka",
+"pielęgniarki"
+]
+},
+{
+"id": "pls0307",
+"lesson": "pl11",
+"ru": "Я еду на автобусе.",
+"correct": "Jadę autobusem.",
+"alternatives": [],
+"extra": [
+"autobus",
+"autobusu"
+]
+},
+{
+"id": "pls0308",
+"lesson": "pl11",
+"ru": "Мы едем на поезде.",
+"correct": "Jedziemy pociągiem.",
+"alternatives": [],
+"extra": [
+"pociąg",
+"pociągu"
+]
+},
+{
+"id": "pls0309",
+"lesson": "pl11",
+"ru": "Я езжу на работу на трамвае.",
+"correct": "Jeżdżę do pracy tramwajem.",
+"alternatives": [
+"Jeżdżę tramwajem do pracy."
+],
+"extra": [
+"tramwaj",
+"tramwaju"
+]
+},
+{
+"id": "pls0310",
+"lesson": "pl11",
+"ru": "Я гуляю с собакой.",
+"correct": "Spaceruję z psem.",
+"alternatives": [],
+"extra": [
+"pies",
+"psa"
+]
+},
+{
+"id": "pls0311",
+"lesson": "pl11",
+"ru": "Я живу с мамой.",
+"correct": "Mieszkam z mamą.",
+"alternatives": [],
+"extra": [
+"mama",
+"mamę"
+]
+},
+{
+"id": "pls0312",
+"lesson": "pl11",
+"ru": "Я разговариваю с подругой.",
+"correct": "Rozmawiam z przyjaciółką.",
+"alternatives": [],
+"extra": [
+"przyjaciółka",
+"przyjaciółkę"
+]
+},
+{
+"id": "pls0313",
+"lesson": "pl11",
+"ru": "Бутерброд с сыром.",
+"correct": "Kanapka z serem.",
+"alternatives": [],
+"extra": [
+"ser",
+"sera"
+]
+},
+{
+"id": "pls0314",
+"lesson": "pl11",
+"ru": "Вареники с мясом.",
+"correct": "Pierogi z mięsem.",
+"alternatives": [],
+"extra": [
+"mięso",
+"mięsa"
+]
+},
+{
+"id": "pls0315",
+"lesson": "pl11",
+"ru": "Я пишу ручкой.",
+"correct": "Piszę długopisem.",
+"alternatives": [],
+"extra": [
+"długopis",
+"długopisu"
+]
+},
+{
+"id": "pls0316",
+"lesson": "pl11",
+"ru": "Мы едим ложкой.",
+"correct": "Jemy łyżką.",
+"alternatives": [],
+"extra": [
+"łyżka",
+"łyżkę"
+]
+},
+{
+"id": "pls0317",
+"lesson": "pl11",
+"ru": "Он хороший человек.",
+"correct": "On jest dobrym człowiekiem.",
+"alternatives": [],
+"extra": [
+"dobry",
+"człowiek"
+]
+},
+{
+"id": "pls0318",
+"lesson": "pl11",
+"ru": "Она моя подруга.",
+"correct": "Ona jest moją przyjaciółką.",
+"alternatives": [],
+"extra": [
+"moja",
+"przyjaciółka"
+]
+},
+{
+"id": "pls0319",
+"lesson": "pl11",
+"ru": "Я иду в кино с Томеком.",
+"correct": "Idę do kina z Tomkiem.",
+"alternatives": [
+"Idę z Tomkiem do kina."
+],
+"extra": [
+"Tomek",
+"Tomka"
+]
+},
+{
+"id": "pls0320",
+"lesson": "pl11",
+"ru": "Мы пьём кофе с молоком.",
+"correct": "Pijemy kawę z mlekiem.",
+"alternatives": [],
+"extra": [
+"mleko",
+"mleka"
+]
+},
+{
+"id": "pls0321",
+"lesson": "pl11",
+"ru": "Я интересуюсь музыкой.",
+"correct": "Interesuję się muzyką.",
+"alternatives": [],
+"extra": [
+"muzyka",
+"muzyki"
+]
+},
+{
+"id": "pls0322",
+"lesson": "pl11",
+"ru": "Я лечу самолётом.",
+"correct": "Lecę samolotem.",
+"alternatives": [],
+"extra": [
+"samolot",
+"samolotu"
+]
+},
+{
+"id": "pls0323",
+"lesson": "pl11",
+"ru": "Суп с грибами.",
+"correct": "Zupa z grzybami.",
+"alternatives": [],
+"extra": [
+"grzyby",
+"grzybów"
+]
+},
+{
+"id": "pls0324",
+"lesson": "pl11",
+"ru": "Я встречаюсь с подругой.",
+"correct": "Spotykam się z przyjaciółką.",
+"alternatives": [],
+"extra": [
+"przyjaciółka",
+"przyjaciółki"
+]
+},
+{
+"id": "pls0325",
+"lesson": "pl11",
+"ru": "Мой папа — повар.",
+"correct": "Mój tata jest kucharzem.",
+"alternatives": [],
+"extra": [
+"kucharz",
+"kucharza"
+]
+},
+{
+"id": "pls0326",
+"lesson": "pl11",
+"ru": "Я хочу быть учительницей.",
+"correct": "Chcę być nauczycielką.",
+"alternatives": [],
+"extra": [
+"nauczycielka",
+"nauczycielki"
+]
+},
+{
+"id": "pls0327",
+"lesson": "pl11",
+"ru": "Мы говорим с учителем.",
+"correct": "Rozmawiamy z nauczycielem.",
+"alternatives": [],
+"extra": [
+"nauczyciel",
+"nauczyciela"
+]
+},
+{
+"id": "pls0328",
+"lesson": "pl11",
+"ru": "Чай с лимоном.",
+"correct": "Herbata z cytryną.",
+"alternatives": [],
+"extra": [
+"cytryna",
+"cytryny"
+]
+},
+{
+"id": "pls0329",
+"lesson": "pl11",
+"ru": "Я еду на такси.",
+"correct": "Jadę taksówką.",
+"alternatives": [],
+"extra": [
+"taksówka",
+"taksówki"
+]
+},
+{
+"id": "pls0330",
+"lesson": "pl11",
+"ru": "Я с тобой.",
+"correct": "Jestem z tobą.",
+"alternatives": [],
+"extra": [
+"ty",
+"ciebie"
+]
+},
+{
+"id": "pls0331",
+"lesson": "pl11",
+"ru": "Кот под столом.",
+"correct": "Kot jest pod stołem.",
+"alternatives": [],
+"extra": [
+"stół",
+"stole"
+]
+},
+{
+"id": "pls0332",
+"lesson": "pl12",
+"ru": "Я была дома.",
+"correct": "Byłam w domu.",
+"alternatives": [],
+"extra": [
+"byłem",
+"była"
+]
+},
+{
+"id": "pls0333",
+"lesson": "pl12",
+"ru": "Вчера я была в кино.",
+"correct": "Wczoraj byłam w kinie.",
+"alternatives": [
+"Byłam wczoraj w kinie."
+],
+"extra": [
+"byłem",
+"kino"
+]
+},
+{
+"id": "pls0334",
+"lesson": "pl12",
+"ru": "Он был на работе.",
+"correct": "On był w pracy.",
+"alternatives": [],
+"extra": [
+"była",
+"byłam"
+]
+},
+{
+"id": "pls0335",
+"lesson": "pl12",
+"ru": "Мы были в Париже.",
+"correct": "Byliśmy w Paryżu.",
+"alternatives": [],
+"extra": [
+"byłyśmy",
+"był"
+]
+},
+{
+"id": "pls0336",
+"lesson": "pl12",
+"ru": "Я посмотрела фильм.",
+"correct": "Obejrzałam film.",
+"alternatives": [],
+"extra": [
+"oglądam",
+"obejrzał"
+]
+},
+{
+"id": "pls0337",
+"lesson": "pl12",
+"ru": "Я читала книгу.",
+"correct": "Czytałam książkę.",
+"alternatives": [],
+"extra": [
+"czytałem",
+"czytam"
+]
+},
+{
+"id": "pls0338",
+"lesson": "pl12",
+"ru": "Что ты делала вчера?",
+"correct": "Co robiłaś wczoraj?",
+"alternatives": [
+"Co wczoraj robiłaś?"
+],
+"extra": [
+"robiłeś",
+"robisz"
+]
+},
+{
+"id": "pls0339",
+"lesson": "pl12",
+"ru": "Я готовила ужин.",
+"correct": "Gotowałam kolację.",
+"alternatives": [],
+"extra": [
+"gotowałem",
+"gotuję"
+]
+},
+{
+"id": "pls0340",
+"lesson": "pl12",
+"ru": "Она пила кофе.",
+"correct": "Ona piła kawę.",
+"alternatives": [],
+"extra": [
+"pił",
+"piję"
+]
+},
+{
+"id": "pls0341",
+"lesson": "pl12",
+"ru": "Он купил машину.",
+"correct": "On kupił samochód.",
+"alternatives": [],
+"extra": [
+"kupiła",
+"kupuje"
+]
+},
+{
+"id": "pls0342",
+"lesson": "pl12",
+"ru": "Я потеряла ключи.",
+"correct": "Zgubiłam klucze.",
+"alternatives": [],
+"extra": [
+"zgubiłem",
+"gubię"
+]
+},
+{
+"id": "pls0343",
+"lesson": "pl12",
+"ru": "Мы ели пиццу.",
+"correct": "Jedliśmy pizzę.",
+"alternatives": [],
+"extra": [
+"jadłam",
+"jemy"
+]
+},
+{
+"id": "pls0344",
+"lesson": "pl12",
+"ru": "Я забыла.",
+"correct": "Zapomniałam.",
+"alternatives": [],
+"extra": [
+"zapomniałem",
+"zapominam"
+]
+},
+{
+"id": "pls0345",
+"lesson": "pl12",
+"ru": "Где ты была?",
+"correct": "Gdzie byłaś?",
+"alternatives": [],
+"extra": [
+"byłeś",
+"jesteś"
+]
+},
+{
+"id": "pls0346",
+"lesson": "pl12",
+"ru": "Было холодно.",
+"correct": "Było zimno.",
+"alternatives": [],
+"extra": [
+"była",
+"jest"
+]
+},
+{
+"id": "pls0347",
+"lesson": "pl12",
+"ru": "Я не спала ночью.",
+"correct": "Nie spałam w nocy.",
+"alternatives": [],
+"extra": [
+"spałem",
+"śpię"
+]
+},
+{
+"id": "pls0348",
+"lesson": "pl12",
+"ru": "Они приехали вчера.",
+"correct": "Oni przyjechali wczoraj.",
+"alternatives": [
+"Oni wczoraj przyjechali."
+],
+"extra": [
+"przyjechały",
+"przyjechał"
+]
+},
+{
+"id": "pls0349",
+"lesson": "pl12",
+"ru": "Мне понравился фильм.",
+"correct": "Film mi się podobał.",
+"alternatives": [],
+"extra": [
+"podobała",
+"podoba"
+]
+},
+{
+"id": "pls0350",
+"lesson": "pl12",
+"ru": "Я позвонила маме.",
+"correct": "Zadzwoniłam do mamy.",
+"alternatives": [],
+"extra": [
+"zadzwoniłem",
+"mama"
+]
+},
+{
+"id": "pls0351",
+"lesson": "pl12",
+"ru": "Он ничего не сказал.",
+"correct": "On nic nie powiedział.",
+"alternatives": [],
+"extra": [
+"powiedziała",
+"mówi"
+]
+},
+{
+"id": "pls0352",
+"lesson": "pl12",
+"ru": "Я написала письмо.",
+"correct": "Napisałam list.",
+"alternatives": [],
+"extra": [
+"napisałem",
+"piszę"
+]
+},
+{
+"id": "pls0353",
+"lesson": "pl12",
+"ru": "Мы танцевали всю ночь.",
+"correct": "Tańczyliśmy całą noc.",
+"alternatives": [],
+"extra": [
+"tańczyłam",
+"tańczymy"
+]
+},
+{
+"id": "pls0354",
+"lesson": "pl12",
+"ru": "Я работала в банке.",
+"correct": "Pracowałam w banku.",
+"alternatives": [],
+"extra": [
+"pracowałem",
+"pracuję"
+]
+},
+{
+"id": "pls0355",
+"lesson": "pl12",
+"ru": "Ты видела Томека?",
+"correct": "Czy widziałaś Tomka?",
+"alternatives": [],
+"extra": [
+"widziałeś",
+"widzisz"
+]
+},
+{
+"id": "pls0356",
+"lesson": "pl12",
+"ru": "Вчера шёл дождь.",
+"correct": "Wczoraj padał deszcz.",
+"alternatives": [],
+"extra": [
+"pada",
+"padało"
+]
+},
+{
+"id": "pls0357",
+"lesson": "pl12",
+"ru": "Я жила в Москве.",
+"correct": "Mieszkałam w Moskwie.",
+"alternatives": [],
+"extra": [
+"mieszkałem",
+"mieszkam"
+]
+},
+{
+"id": "pls0358",
+"lesson": "pl12",
+"ru": "Мы были счастливы.",
+"correct": "Byliśmy szczęśliwi.",
+"alternatives": [],
+"extra": [
+"byli",
+"była"
+]
+},
+{
+"id": "pls0359",
+"lesson": "pl12",
+"ru": "Он пришёл поздно.",
+"correct": "On przyszedł późno.",
+"alternatives": [],
+"extra": [
+"przyszła",
+"przychodzi"
+]
+},
+{
+"id": "pls0360",
+"lesson": "pl12",
+"ru": "Я пошла в магазин.",
+"correct": "Poszłam do sklepu.",
+"alternatives": [],
+"extra": [
+"poszedłem",
+"idę"
+]
+},
+{
+"id": "pls0361",
+"lesson": "pl12",
+"ru": "Я сделала домашнее задание.",
+"correct": "Zrobiłam zadanie domowe.",
+"alternatives": [],
+"extra": [
+"zrobiłem",
+"robię"
+]
+},
+{
+"id": "pls0362",
+"lesson": "pl13",
+"ru": "Я буду дома.",
+"correct": "Będę w domu.",
+"alternatives": [],
+"extra": [
+"byłam",
+"jestem"
+]
+},
+{
+"id": "pls0363",
+"lesson": "pl13",
+"ru": "Завтра будет холодно.",
+"correct": "Jutro będzie zimno.",
+"alternatives": [],
+"extra": [
+"było",
+"jest"
+]
+},
+{
+"id": "pls0364",
+"lesson": "pl13",
+"ru": "Я позвоню тебе завтра.",
+"correct": "Zadzwonię do ciebie jutro.",
+"alternatives": [
+"Jutro do ciebie zadzwonię.",
+"Jutro zadzwonię do ciebie."
+],
+"extra": [
+"dzwonię",
+"zadzwoniłam"
+]
+},
+{
+"id": "pls0365",
+"lesson": "pl13",
+"ru": "Мы будем смотреть фильм.",
+"correct": "Będziemy oglądać film.",
+"alternatives": [],
+"extra": [
+"będę",
+"oglądamy"
+]
+},
+{
+"id": "pls0366",
+"lesson": "pl13",
+"ru": "Я буду учить польский.",
+"correct": "Będę uczyć się polskiego.",
+"alternatives": [
+"Będę się uczyć polskiego."
+],
+"extra": [
+"uczę",
+"będzie"
+]
+},
+{
+"id": "pls0367",
+"lesson": "pl13",
+"ru": "Он будет работать.",
+"correct": "On będzie pracować.",
+"alternatives": [],
+"extra": [
+"będę",
+"pracuje"
+]
+},
+{
+"id": "pls0368",
+"lesson": "pl13",
+"ru": "Что ты будешь делать?",
+"correct": "Co będziesz robić?",
+"alternatives": [],
+"extra": [
+"będę",
+"robisz"
+]
+},
+{
+"id": "pls0369",
+"lesson": "pl13",
+"ru": "Я куплю хлеб.",
+"correct": "Kupię chleb.",
+"alternatives": [],
+"extra": [
+"kupuję",
+"kupiłam"
+]
+},
+{
+"id": "pls0370",
+"lesson": "pl13",
+"ru": "Я сделаю это завтра.",
+"correct": "Zrobię to jutro.",
+"alternatives": [
+"Jutro to zrobię."
+],
+"extra": [
+"robię",
+"zrobiłam"
+]
+},
+{
+"id": "pls0371",
+"lesson": "pl13",
+"ru": "Мы поедем на море.",
+"correct": "Pojedziemy nad morze.",
+"alternatives": [],
+"extra": [
+"jedziemy",
+"pojechaliśmy"
+]
+},
+{
+"id": "pls0372",
+"lesson": "pl13",
+"ru": "Ты придёшь?",
+"correct": "Przyjdziesz?",
+"alternatives": [],
+"extra": [
+"przychodzisz",
+"przyszłaś"
+]
+},
+{
+"id": "pls0373",
+"lesson": "pl13",
+"ru": "Я тебе помогу.",
+"correct": "Pomogę ci.",
+"alternatives": [],
+"extra": [
+"pomagam",
+"pomogłam"
+]
+},
+{
+"id": "pls0374",
+"lesson": "pl13",
+"ru": "Будет дождь.",
+"correct": "Będzie padać.",
+"alternatives": [],
+"extra": [
+"pada",
+"padało"
+]
+},
+{
+"id": "pls0375",
+"lesson": "pl13",
+"ru": "Я тебе напишу.",
+"correct": "Napiszę do ciebie.",
+"alternatives": [],
+"extra": [
+"piszę",
+"napisałam"
+]
+},
+{
+"id": "pls0376",
+"lesson": "pl13",
+"ru": "Они приедут в субботу.",
+"correct": "Oni przyjadą w sobotę.",
+"alternatives": [],
+"extra": [
+"przyjeżdżają",
+"przyjechali"
+]
+},
+{
+"id": "pls0377",
+"lesson": "pl13",
+"ru": "Мы встретимся в шесть.",
+"correct": "Spotkamy się o szóstej.",
+"alternatives": [],
+"extra": [
+"spotykamy",
+"spotkaliśmy"
+]
+},
+{
+"id": "pls0378",
+"lesson": "pl13",
+"ru": "Я вернусь в восемь.",
+"correct": "Wrócę o ósmej.",
+"alternatives": [],
+"extra": [
+"wracam",
+"wróciłam"
+]
+},
+{
+"id": "pls0379",
+"lesson": "pl13",
+"ru": "Я буду тебя ждать.",
+"correct": "Będę na ciebie czekać.",
+"alternatives": [
+"Będę czekać na ciebie."
+],
+"extra": [
+"czekam",
+"czekałam"
+]
+},
+{
+"id": "pls0380",
+"lesson": "pl13",
+"ru": "Всё будет хорошо.",
+"correct": "Wszystko będzie dobrze.",
+"alternatives": [],
+"extra": [
+"było",
+"jest"
+]
+},
+{
+"id": "pls0381",
+"lesson": "pl13",
+"ru": "Я приготовлю ужин.",
+"correct": "Zrobię kolację.",
+"alternatives": [],
+"extra": [
+"robię",
+"zrobiłam"
+]
+},
+{
+"id": "pls0382",
+"lesson": "pl13",
+"ru": "Завтра я буду занята.",
+"correct": "Jutro będę zajęta.",
+"alternatives": [
+"Będę jutro zajęta."
+],
+"extra": [
+"jestem",
+"byłam"
+]
+},
+{
+"id": "pls0383",
+"lesson": "pl13",
+"ru": "Будешь чай?",
+"correct": "Będziesz pić herbatę?",
+"alternatives": [],
+"extra": [
+"pijesz",
+"będę"
+]
+},
+{
+"id": "pls0384",
+"lesson": "pl13",
+"ru": "В следующем году я поеду в Польшу.",
+"correct": "W przyszłym roku pojadę do Polski.",
+"alternatives": [],
+"extra": [
+"jadę",
+"pojechałam"
+]
+},
+{
+"id": "pls0385",
+"lesson": "pl13",
+"ru": "Я выпью кофе.",
+"correct": "Wypiję kawę.",
+"alternatives": [],
+"extra": [
+"piję",
+"wypiłam"
+]
+},
+{
+"id": "pls0386",
+"lesson": "pl13",
+"ru": "Я тебе покажу.",
+"correct": "Pokażę ci.",
+"alternatives": [],
+"extra": [
+"pokazuję",
+"pokazałam"
+]
+},
+{
+"id": "pls0387",
+"lesson": "pl13",
+"ru": "Мы будем жить в Варшаве.",
+"correct": "Będziemy mieszkać w Warszawie.",
+"alternatives": [],
+"extra": [
+"mieszkamy",
+"będę"
+]
+},
+{
+"id": "pls0388",
+"lesson": "pl13",
+"ru": "Я никогда не забуду.",
+"correct": "Nigdy nie zapomnę.",
+"alternatives": [],
+"extra": [
+"zapominam",
+"zapomniałam"
+]
+},
+{
+"id": "pls0389",
+"lesson": "pl13",
+"ru": "Скоро будет зима.",
+"correct": "Wkrótce będzie zima.",
+"alternatives": [],
+"extra": [
+"była",
+"jest"
+]
+},
+{
+"id": "pls0390",
+"lesson": "pl13",
+"ru": "Я буду тренироваться каждый день.",
+"correct": "Będę ćwiczyć codziennie.",
+"alternatives": [
+"Codziennie będę ćwiczyć."
+],
+"extra": [
+"ćwiczę",
+"ćwiczyłam"
+]
+},
+{
+"id": "pls0391",
+"lesson": "pl13",
+"ru": "Я увижу тебя завтра.",
+"correct": "Zobaczę cię jutro.",
+"alternatives": [
+"Jutro cię zobaczę."
+],
+"extra": [
+"widzę",
+"zobaczyłam"
+]
+}
+]
